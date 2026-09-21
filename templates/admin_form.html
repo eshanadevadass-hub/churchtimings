@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if timing else 'Add' }} Mass Timing{% endblock %}
+{% block content %}
+  <h1>{{ 'Edit' if timing else 'Add' }} Mass Timing</h1>
+  <form class="admin-form" method="post">
+    <div class="field">
+      <label for="day_of_week">Day</label>
+      <select id="day_of_week" name="day_of_week" required>
+        {% for d in days %}
+          <option value="{{ d }}" {% if timing and timing.day_of_week == d %}selected{% endif %}>{{ d }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="time">Time</label>
+      <input type="time" id="time" name="time" required
+             value="{{ timing.time.strftime('%H:%M') if timing else '' }}">
+    </div>
+    <div class="field">
+      <label for="date">Date <span class="optional">(optional)</span></label>
+      <input type="date" id="date" name="date"
+             value="{{ timing.date.strftime('%Y-%m-%d') if timing and timing.date else '' }}">
+    </div>
+    <div class="field">
+      <label for="mass_type">Type</label>
+      <input type="text" id="mass_type" name="mass_type" placeholder="e.g. Regular Mass, Vigil, Feast Day"
+             value="{{ timing.mass_type if timing else 'Regular Mass' }}">
+    </div>
+    <div class="field">
+      <label for="language">Language</label>
+      <select id="language" name="language">
+        {% for l in languages %}
+          <option value="{{ l }}" {% if timing and timing.language == l or (not timing and l == 'English') %}selected{% endif %}>{{ l }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="location">Location <span class="optional">(optional)</span></label>
+      <input type="text" id="location" name="location" placeholder="e.g. Main Church, Adoration Chapel"
+             value="{{ timing.location if timing and timing.location else '' }}">
+    </div>
+    <div class="field">
+      <label for="notes">Notes <span class="optional">(optional)</span></label>
+      <input type="text" id="notes" name="notes" placeholder="e.g. Livestreamed, Youth Mass"
+             value="{{ timing.notes if timing and timing.notes else '' }}">
+    </div>
+    <div class="field field-actions">
+      <button type="submit">{{ 'Save Changes' if timing else 'Add Timing' }}</button>
+      <a class="clear-link" href="{{ url_for('admin_list') }}">Cancel</a>
+    </div>
+  </form>
+{% endblock %}

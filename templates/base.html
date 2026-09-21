@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ church.name }} — Mass Timings{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="{{ url_for('index') }}">{{ church.name }}</a>
+      <nav>
+        {% if session.get('is_admin') %}
+          <a href="{{ url_for('admin_list') }}">Admin</a>
+          <a href="{{ url_for('admin_logout') }}">Log out</a>
+        {% else %}
+          <a href="{{ url_for('admin_login') }}">Admin</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-list">
+          {% for category, message in messages %}
+            <div class="flash flash-{{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>{{ church.name }}{% if church.address %} &middot; {{ church.address }}{% endif %}</p>
+      {% if church.phone or church.email %}
+        <p>
+          {% if church.phone %}{{ church.phone }}{% endif %}
+          {% if church.phone and church.email %} &middot; {% endif %}
+          {% if church.email %}{{ church.email }}{% endif %}
+        </p>
+      {% endif %}
+    </div>
+  </footer>
+</body>
+</html>
