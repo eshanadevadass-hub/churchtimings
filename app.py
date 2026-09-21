@@ -46,6 +46,14 @@ def admin_required(view):
 
 
 def register_routes(app):
+    @app.route("/debug/dbinfo")
+    def debug_dbinfo():
+        return {
+            "dialect": db.engine.dialect.name,
+            "has_database_url_env": bool(os.environ.get("DATABASE_URL")),
+            "timing_count": MassTiming.query.count(),
+        }
+
     @app.route("/")
     def index():
         day = request.args.get("day", "").strip()
