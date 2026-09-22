@@ -2,7 +2,7 @@
 {% block title %}Find Mass Near Me{% endblock %}
 {% block content %}
   <h1>Find Mass Near Me</h1>
-  <p class="subtitle">We'll use your device's location to find the closest churches, ordered nearest first.</p>
+  <p class="subtitle">We'll use your device's location to find the 3 closest churches and their next Mass.</p>
 
   <div class="locate-box" id="locate-box">
     <button type="button" id="locate-btn" class="button">Use My Location</button>
@@ -24,28 +24,12 @@
               <span class="next-mass-when">{{ r.next_label }}</span>
               <span class="type">{{ r.next_timing.mass_type }}</span>
               <span class="language-tag">{{ r.next_timing.language }}</span>
+              {% if r.next_timing.notes %}<span class="notes">{{ r.next_timing.notes }}</span>{% endif %}
             </div>
-          {% endif %}
-          {% if r.grouped %}
-            {% for day, timings in r.grouped %}
-              <div class="day-group">
-                <h3>{{ day }}</h3>
-                <ul class="timing-list">
-                  {% for t in timings %}
-                    <li class="timing-item">
-                      {% if t.date %}<span class="date">{{ t.date.strftime('%d %b %Y') }}</span>{% endif %}
-                      <span class="time">{{ t.time.strftime('%I:%M %p').lstrip('0') }}</span>
-                      <span class="type">{{ t.mass_type }}</span>
-                      <span class="language-tag">{{ t.language }}</span>
-                      {% if t.notes %}<span class="notes">{{ t.notes }}</span>{% endif %}
-                    </li>
-                  {% endfor %}
-                </ul>
-              </div>
-            {% endfor %}
           {% else %}
             <p class="empty-state">No mass timings listed for this church yet.</p>
           {% endif %}
+          <a class="clear-link" href="{{ url_for('index', church_id=r.church.id) }}">View full schedule</a>
         </section>
       {% endfor %}
     {% else %}

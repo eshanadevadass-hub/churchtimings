@@ -106,23 +106,18 @@ def register_routes(app):
             results = []
             for c in churches:
                 distance = haversine_km(lat, lng, c.latitude, c.longitude)
-                timings = sorted(c.timings, key=lambda t: t.sort_key())
-                grouped = {}
-                for t in timings:
-                    grouped.setdefault(t.day_of_week, []).append(t)
-                ordered_grouped = [(d, grouped[d]) for d in DAYS_OF_WEEK if d in grouped]
                 next_at, next_timing = next_mass(c.timings, now)
                 results.append(
                     {
                         "church": c,
                         "distance_km": distance,
-                        "grouped": ordered_grouped,
                         "next_at": next_at,
                         "next_timing": next_timing,
                         "next_label": format_relative(next_at, now),
                     }
                 )
             results.sort(key=lambda r: r["distance_km"])
+            results = results[:3]
 
         return render_template("nearby.html", church=CHURCH, results=results)
 
