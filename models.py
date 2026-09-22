@@ -15,13 +15,25 @@ DAYS_OF_WEEK = [
 ]
 
 
+class Church(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(150), nullable=False, unique=True)
+    address = db.Column(db.String(255), nullable=True)
+    latitude = db.Column(db.Float, nullable=False)
+    longitude = db.Column(db.Float, nullable=False)
+    phone = db.Column(db.String(50), nullable=True)
+    website = db.Column(db.String(255), nullable=True)
+
+    timings = db.relationship("MassTiming", backref="church", lazy=True)
+
+
 class MassTiming(db.Model):
     id = db.Column(db.Integer, primary_key=True)
+    church_id = db.Column(db.Integer, db.ForeignKey("church.id"), nullable=True)
     day_of_week = db.Column(db.String(20), nullable=False)
     time = db.Column(db.Time, nullable=False)
     mass_type = db.Column(db.String(100), nullable=False, default="Regular Mass")
     language = db.Column(db.String(50), nullable=False, default="English")
-    location = db.Column(db.String(120), nullable=True)
     notes = db.Column(db.String(255), nullable=True)
     date = db.Column(db.Date, nullable=True)
 

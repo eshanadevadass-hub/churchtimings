@@ -35,9 +35,14 @@
       </select>
     </div>
     <div class="field">
-      <label for="location">Location <span class="optional">(optional)</span></label>
-      <input type="text" id="location" name="location" placeholder="e.g. Main Church, Adoration Chapel"
-             value="{{ timing.location if timing and timing.location else '' }}">
+      <label for="church_id">Church <span class="optional">(optional)</span></label>
+      <select id="church_id" name="church_id">
+        <option value="">&mdash; None &mdash;</option>
+        {% for c in churches %}
+          <option value="{{ c.id }}" {% if timing and timing.church_id == c.id %}selected{% endif %}>{{ c.name }}</option>
+        {% endfor %}
+      </select>
+      <a class="clear-link" href="{{ url_for('admin_church_add') }}">+ Add a new church</a>
     </div>
     <div class="field">
       <label for="notes">Notes <span class="optional">(optional)</span></label>

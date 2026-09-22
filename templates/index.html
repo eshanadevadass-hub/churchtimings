@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 {% block content %}
-  <h1>Mass Timings</h1>
-  <p class="subtitle">Find and search mass schedules across parishes in Kuala Lumpur.</p>
+  <div class="page-header-row">
+    <div>
+      <h1>Mass Timings</h1>
+      <p class="subtitle">Find and search mass schedules across parishes in Kuala Lumpur.</p>
+    </div>
+    <a class="button" href="{{ url_for('nearby') }}">Find Mass Near Me</a>
+  </div>
 
   <form class="search-form" method="get" action="{{ url_for('index') }}">
     <div class="field">
@@ -23,6 +28,15 @@
         <option value="">Any language</option>
         {% for l in languages %}
           <option value="{{ l }}" {% if l == selected_language %}selected{% endif %}>{{ l }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="church_id">Church</label>
+      <select id="church_id" name="church_id">
+        <option value="">Any church</option>
+        {% for c in churches %}
+          <option value="{{ c.id }}" {% if selected_church_id == c.id|string %}selected{% endif %}>{{ c.name }}</option>
         {% endfor %}
       </select>
     </div>
@@ -49,7 +63,7 @@
               <span class="time">{{ t.time.strftime('%I:%M %p').lstrip('0') }}</span>
               <span class="type">{{ t.mass_type }}</span>
               <span class="language-tag">{{ t.language }}</span>
-              {% if t.location %}<span class="location">{{ t.location }}</span>{% endif %}
+              {% if t.church %}<span class="location">{{ t.church.name }}</span>{% endif %}
               {% if t.notes %}<span class="notes">{{ t.notes }}</span>{% endif %}
             </li>
           {% endfor %}

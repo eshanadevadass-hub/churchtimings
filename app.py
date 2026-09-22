@@ -4,7 +4,8 @@ from functools import wraps
 
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 
-from models import db, MassTiming, DAYS_OF_WEEK
+from geo import haversine_km
+from models import db, MassTiming, Church, DAYS_OF_WEEK
 
 CHURCH = {
     "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
@@ -50,6 +51,7 @@ def register_routes(app):
     def index():
         day = request.args.get("day", "").strip()
         language = request.args.get("language", "").strip()
+        church_id = request.args.get("church_id", "").strip()
         query_text = request.args.get("q", "").strip()
 
         query = MassTiming.query
@@ -57,13 +59,15 @@ def register_routes(app):
             query = query.filter(MassTiming.day_of_week == day)
         if language:
             query = query.filter(MassTiming.language == language)
+        if church_id:
+            query = query.filter(MassTiming.church_id == int(church_id))
         if query_text:
             like = f"%{query_text}%"
-            query = query.filter(
+            query = query.outerjoin(Church).filter(
                 db.or_(
                     MassTiming.mass_type.ilike(like),
                     MassTiming.notes.ilike(like),
-                    MassTiming.location.ilike(like),
+                    Church.name.ilike(like),
                 )
             )
 
@@ -79,13 +83,42 @@ def register_routes(app):
             church=CHURCH,
             days=DAYS_OF_WEEK,
             languages=LANGUAGES,
+            churches=Church.query.order_by(Church.name).all(),
             grouped=ordered_grouped,
             selected_day=day,
             selected_language=language,
+            selected_church_id=church_id,
             query_text=query_text,
-            has_filters=bool(day or language or query_text),
+            has_filters=bool(day or language or church_id or query_text),
             result_count=len(timings),
         )
+
+    @app.route("/nearby")
+    def nearby():
+        lat = request.args.get("lat", type=float)
+        lng = request.args.get("lng", type=float)
+
+        results = None
+        if lat is not None and lng is not None:
+            churches = Church.query.all()
+            results = []
+            for c in churches:
+                distance = haversine_km(lat, lng, c.latitude, c.longitude)
+                timings = sorted(c.timings, key=lambda t: t.sort_key())
+                grouped = {}
+                for t in timings:
+                    grouped.setdefault(t.day_of_week, []).append(t)
+                ordered_grouped = [(d, grouped[d]) for d in DAYS_OF_WEEK if d in grouped]
+                results.append(
+                    {
+                        "church": c,
+                        "distance_km": distance,
+                        "grouped": ordered_grouped,
+                    }
+                )
+            results.sort(key=lambda r: r["distance_km"])
+
+        return render_template("nearby.html", church=CHURCH, results=results)
 
     @app.route("/admin/login", methods=["GET", "POST"])
     def admin_login():
@@ -117,7 +150,12 @@ def register_routes(app):
             _save_timing(MassTiming())
             return redirect(url_for("admin_list"))
         return render_template(
-            "admin_form.html", timing=None, days=DAYS_OF_WEEK, languages=LANGUAGES, church=CHURCH
+            "admin_form.html",
+            timing=None,
+            days=DAYS_OF_WEEK,
+            languages=LANGUAGES,
+            churches=Church.query.order_by(Church.name).all(),
+            church=CHURCH,
         )
 
     @app.route("/admin/edit/<int:timing_id>", methods=["GET", "POST"])
@@ -128,7 +166,12 @@ def register_routes(app):
             _save_timing(timing)
             return redirect(url_for("admin_list"))
         return render_template(
-            "admin_form.html", timing=timing, days=DAYS_OF_WEEK, languages=LANGUAGES, church=CHURCH
+            "admin_form.html",
+            timing=timing,
+            days=DAYS_OF_WEEK,
+            languages=LANGUAGES,
+            churches=Church.query.order_by(Church.name).all(),
+            church=CHURCH,
         )
 
     @app.route("/admin/delete/<int:timing_id>", methods=["POST"])
@@ -139,17 +182,60 @@ def register_routes(app):
         db.session.commit()
         return redirect(url_for("admin_list"))
 
+    @app.route("/admin/churches")
+    @admin_required
+    def admin_church_list():
+        churches = Church.query.order_by(Church.name).all()
+        return render_template("admin_church_list.html", churches=churches, church=CHURCH)
+
+    @app.route("/admin/churches/add", methods=["GET", "POST"])
+    @admin_required
+    def admin_church_add():
+        if request.method == "POST":
+            _save_church(Church())
+            return redirect(url_for("admin_church_list"))
+        return render_template("admin_church_form.html", church_record=None, church=CHURCH)
+
+    @app.route("/admin/churches/edit/<int:church_id>", methods=["GET", "POST"])
+    @admin_required
+    def admin_church_edit(church_id):
+        church_record = Church.query.get_or_404(church_id)
+        if request.method == "POST":
+            _save_church(church_record)
+            return redirect(url_for("admin_church_list"))
+        return render_template("admin_church_form.html", church_record=church_record, church=CHURCH)
+
+    @app.route("/admin/churches/delete/<int:church_id>", methods=["POST"])
+    @admin_required
+    def admin_church_delete(church_id):
+        church_record = Church.query.get_or_404(church_id)
+        db.session.delete(church_record)
+        db.session.commit()
+        return redirect(url_for("admin_church_list"))
+
 
 def _save_timing(timing: MassTiming):
     timing.day_of_week = request.form["day_of_week"]
     timing.time = datetime.strptime(request.form["time"], "%H:%M").time()
     timing.mass_type = request.form.get("mass_type", "Regular Mass").strip() or "Regular Mass"
     timing.language = request.form.get("language", "English").strip() or "English"
-    timing.location = request.form.get("location", "").strip() or None
+    church_id = request.form.get("church_id", "").strip()
+    timing.church_id = int(church_id) if church_id else None
     timing.notes = request.form.get("notes", "").strip() or None
     date_str = request.form.get("date", "").strip()
     timing.date = datetime.strptime(date_str, "%Y-%m-%d").date() if date_str else None
     db.session.add(timing)
+    db.session.commit()
+
+
+def _save_church(church_record: Church):
+    church_record.name = request.form["name"].strip()
+    church_record.address = request.form.get("address", "").strip() or None
+    church_record.latitude = float(request.form["latitude"])
+    church_record.longitude = float(request.form["longitude"])
+    church_record.phone = request.form.get("phone", "").strip() or None
+    church_record.website = request.form.get("website", "").strip() or None
+    db.session.add(church_record)
     db.session.commit()
 
 

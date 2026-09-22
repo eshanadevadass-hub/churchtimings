@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Find Mass Near Me{% endblock %}
+{% block content %}
+  <h1>Find Mass Near Me</h1>
+  <p class="subtitle">We'll use your device's location to find the closest churches, ordered nearest first.</p>
+
+  <div class="locate-box" id="locate-box">
+    <button type="button" id="locate-btn" class="button">Use My Location</button>
+    <p id="locate-status" class="locate-status" hidden></p>
+  </div>
+
+  {% if results is not none %}
+    {% if results %}
+      {% for r in results %}
+        <section class="church-card">
+          <div class="church-card-header">
+            <h2>{{ r.church.name }}</h2>
+            <span class="distance-tag">{{ "%.1f"|format(r.distance_km) }} km away</span>
+          </div>
+          {% if r.church.address %}<p class="church-address">{{ r.church.address }}</p>{% endif %}
+          {% if r.grouped %}
+            {% for day, timings in r.grouped %}
+              <div class="day-group">
+                <h3>{{ day }}</h3>
+                <ul class="timing-list">
+                  {% for t in timings %}
+                    <li class="timing-item">
+                      {% if t.date %}<span class="date">{{ t.date.strftime('%d %b %Y') }}</span>{% endif %}
+                      <span class="time">{{ t.time.strftime('%I:%M %p').lstrip('0') }}</span>
+                      <span class="type">{{ t.mass_type }}</span>
+                      <span class="language-tag">{{ t.language }}</span>
+                      {% if t.notes %}<span class="notes">{{ t.notes }}</span>{% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              </div>
+            {% endfor %}
+          {% else %}
+            <p class="empty-state">No mass timings listed for this church yet.</p>
+          {% endif %}
+        </section>
+      {% endfor %}
+    {% else %}
+      <p class="empty-state">No churches have been added yet.</p>
+    {% endif %}
+  {% endif %}
+
+  <script>
+    (function () {
+      var btn = document.getElementById("locate-btn");
+      var status = document.getElementById("locate-status");
+
+      function showStatus(message) {
+        status.hidden = false;
+        status.textContent = message;
+      }
+
+      btn.addEventListener("click", function () {
+        if (!("geolocation" in navigator)) {
+          showStatus("Your browser doesn't support location.");
+          return;
+        }
+        showStatus("Getting your location...");
+        navigator.geolocation.getCurrentPosition(
+          function (position) {
+            var lat = position.coords.latitude;
+            var lng = position.coords.longitude;
+            window.location.href =
+              "{{ url_for('nearby') }}?lat=" + encodeURIComponent(lat) + "&lng=" + encodeURIComponent(lng);
+          },
+          function () {
+            showStatus("Couldn't get your location. Please allow location access and try again.");
+          }
+        );
+      });
+    })();
+  </script>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if church_record else 'Add' }} Church{% endblock %}
+{% block content %}
+  <h1>{{ 'Edit' if church_record else 'Add' }} Church</h1>
+  <form class="admin-form" method="post">
+    <div class="field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="e.g. Cathedral of St. John the Evangelist"
+             value="{{ church_record.name if church_record else '' }}">
+    </div>
+    <div class="field">
+      <label for="address">Address <span class="optional">(optional)</span></label>
+      <input type="text" id="address" name="address" placeholder="e.g. Jalan Bukit Nanas, 50450 Kuala Lumpur"
+             value="{{ church_record.address if church_record and church_record.address else '' }}">
+    </div>
+    <div class="field">
+      <label for="latitude">Latitude</label>
+      <input type="number" step="any" id="latitude" name="latitude" required placeholder="e.g. 3.1498"
+             value="{{ church_record.latitude if church_record else '' }}">
+    </div>
+    <div class="field">
+      <label for="longitude">Longitude</label>
+      <input type="number" step="any" id="longitude" name="longitude" required placeholder="e.g. 101.6994"
+             value="{{ church_record.longitude if church_record else '' }}">
+    </div>
+    <p class="field-hint">Tip: find coordinates by right-clicking the location on Google Maps and copying the numbers shown.</p>
+    <div class="field">
+      <label for="phone">Phone <span class="optional">(optional)</span></label>
+      <input type="text" id="phone" name="phone"
+             value="{{ church_record.phone if church_record and church_record.phone else '' }}">
+    </div>
+    <div class="field">
+      <label for="website">Website <span class="optional">(optional)</span></label>
+      <input type="text" id="website" name="website" placeholder="https://..."
+             value="{{ church_record.website if church_record and church_record.website else '' }}">
+    </div>
+    <div class="field field-actions">
+      <button type="submit">{{ 'Save Changes' if church_record else 'Add Church' }}</button>
+      <a class="clear-link" href="{{ url_for('admin_church_list') }}">Cancel</a>
+    </div>
+  </form>
+{% endblock %}

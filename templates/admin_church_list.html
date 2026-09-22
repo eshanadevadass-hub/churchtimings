@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Manage Churches{% endblock %}
+{% block content %}
+  <div class="admin-header">
+    <h1>Manage Churches</h1>
+    <div class="admin-header-actions">
+      <a class="button-outline" href="{{ url_for('admin_list') }}">Back to Timings</a>
+      <a class="button" href="{{ url_for('admin_church_add') }}">+ Add Church</a>
+    </div>
+  </div>
+
+  {% if churches %}
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Address</th>
+          <th>Latitude</th>
+          <th>Longitude</th>
+          <th>Phone</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in churches %}
+          <tr>
+            <td>{{ c.name }}</td>
+            <td>{{ c.address or '' }}</td>
+            <td>{{ c.latitude }}</td>
+            <td>{{ c.longitude }}</td>
+            <td>{{ c.phone or '' }}</td>
+            <td class="admin-actions">
+              <a href="{{ url_for('admin_church_edit', church_id=c.id) }}">Edit</a>
+              <form method="post" action="{{ url_for('admin_church_delete', church_id=c.id) }}" onsubmit="return confirm('Delete this church? Its mass timings will lose their church reference.');">
+                <button type="submit" class="link-button">Delete</button>
+              </form>
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p class="empty-state">No churches yet. Add the first one.</p>
+  {% endif %}
+{% endblock %}
