@@ -7,8 +7,8 @@ from flask import Flask, render_template, request, redirect, url_for, session, f
 from models import db, MassTiming, DAYS_OF_WEEK
 
 CHURCH = {
-    "name": os.environ.get("CHURCH_NAME", "St. Mary's Church"),
-    "address": os.environ.get("CHURCH_ADDRESS", "123 Main Street, Your City"),
+    "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
+    "address": os.environ.get("CHURCH_ADDRESS", "Kuala Lumpur, Malaysia"),
     "phone": os.environ.get("CHURCH_PHONE", ""),
     "email": os.environ.get("CHURCH_EMAIL", ""),
 }
