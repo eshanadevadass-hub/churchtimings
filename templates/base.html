@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}{{ church.name }} — Mass Timings{% endblock %}</title>
+  <title>{% block title %}Mass Finder — Kuala Lumpur{% endblock %}</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
@@ -36,14 +36,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>{{ church.name }}{% if church.address %} &middot; {{ church.address }}{% endif %}</p>
-      {% if church.phone or church.email %}
-        <p>
-          {% if church.phone %}{{ church.phone }}{% endif %}
-          {% if church.phone and church.email %} &middot; {% endif %}
-          {% if church.email %}{{ church.email }}{% endif %}
-        </p>
-      {% endif %}
+      <p>Mass Finder &middot; Kuala Lumpur</p>
     </div>
   </footer>
 </body>
