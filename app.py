@@ -98,6 +98,7 @@ def register_routes(app):
     def nearby():
         lat = request.args.get("lat", type=float)
         lng = request.args.get("lng", type=float)
+        show_all = request.args.get("all") == "1"
 
         results = None
         if lat is not None and lng is not None:
@@ -117,9 +118,19 @@ def register_routes(app):
                     }
                 )
             results.sort(key=lambda r: r["distance_km"])
-            results = results[:3]
+            total_count = len(results)
+            if not show_all:
+                results = results[:3]
 
-        return render_template("nearby.html", church=CHURCH, results=results)
+        return render_template(
+            "nearby.html",
+            church=CHURCH,
+            results=results,
+            show_all=show_all,
+            total_count=total_count if lat is not None and lng is not None else 0,
+            lat=lat,
+            lng=lng,
+        )
 
     @app.route("/admin/login", methods=["GET", "POST"])
     def admin_login():

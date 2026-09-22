@@ -32,6 +32,11 @@
           <a class="clear-link" href="{{ url_for('index', church_id=r.church.id) }}">View full schedule</a>
         </section>
       {% endfor %}
+      {% if not show_all and total_count > 3 %}
+        <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, all=1) }}">Show all {{ total_count }} churches</a>
+      {% elif show_all and total_count > 3 %}
+        <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng) }}">Show top 3 only</a>
+      {% endif %}
     {% else %}
       <p class="empty-state">No churches have been added yet.</p>
     {% endif %}
