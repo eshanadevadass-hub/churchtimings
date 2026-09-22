@@ -9,7 +9,7 @@
 <body>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="{{ url_for('index') }}">{{ church.name }}</a>
+      <a class="brand" href="{{ url_for('index') }}">Mass Finder</a>
       <nav>
         {% if session.get('is_admin') %}
           <a href="{{ url_for('admin_list') }}">Admin</a>
