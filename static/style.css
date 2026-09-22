@@ -410,6 +410,10 @@ button:hover,
   box-shadow: var(--shadow);
 }
 
+.nearby-toggle {
+  margin-bottom: 16px;
+}
+
 .locate-status {
   margin: 12px 0 0;
   color: var(--color-text-muted);
