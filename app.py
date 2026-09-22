@@ -15,7 +15,7 @@ CHURCH = {
     "email": os.environ.get("CHURCH_EMAIL", ""),
 }
 
-LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Other"]
+LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Tagalog", "Other"]
 
 
 def create_app():
