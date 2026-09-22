@@ -455,6 +455,31 @@ button:hover,
   margin-top: 4px;
 }
 
+.next-mass {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-top: 12px;
+}
+
+.next-mass-label {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.next-mass-when {
+  font-weight: 700;
+  color: var(--color-text);
+}
+
 .church-card .day-group h3 {
   font-size: 1rem;
   color: var(--color-primary);

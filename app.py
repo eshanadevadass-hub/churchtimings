@@ -6,6 +6,7 @@ from flask import Flask, render_template, request, redirect, url_for, session, f
 
 from geo import haversine_km
 from models import db, MassTiming, Church, DAYS_OF_WEEK
+from scheduling import next_mass, now_local, format_relative
 
 CHURCH = {
     "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
@@ -100,6 +101,7 @@ def register_routes(app):
 
         results = None
         if lat is not None and lng is not None:
+            now = now_local()
             churches = Church.query.all()
             results = []
             for c in churches:
@@ -109,11 +111,15 @@ def register_routes(app):
                 for t in timings:
                     grouped.setdefault(t.day_of_week, []).append(t)
                 ordered_grouped = [(d, grouped[d]) for d in DAYS_OF_WEEK if d in grouped]
+                next_at, next_timing = next_mass(c.timings, now)
                 results.append(
                     {
                         "church": c,
                         "distance_km": distance,
                         "grouped": ordered_grouped,
+                        "next_at": next_at,
+                        "next_timing": next_timing,
+                        "next_label": format_relative(next_at, now),
                     }
                 )
             results.sort(key=lambda r: r["distance_km"])

@@ -18,6 +18,14 @@
             <span class="distance-tag">{{ "%.1f"|format(r.distance_km) }} km away</span>
           </div>
           {% if r.church.address %}<p class="church-address">{{ r.church.address }}</p>{% endif %}
+          {% if r.next_timing %}
+            <div class="next-mass">
+              <span class="next-mass-label">Next Mass</span>
+              <span class="next-mass-when">{{ r.next_label }}</span>
+              <span class="type">{{ r.next_timing.mass_type }}</span>
+              <span class="language-tag">{{ r.next_timing.language }}</span>
+            </div>
+          {% endif %}
           {% if r.grouped %}
             {% for day, timings in r.grouped %}
               <div class="day-group">
