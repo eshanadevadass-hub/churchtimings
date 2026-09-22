@@ -5,21 +5,19 @@
   <p class="subtitle">We'll use your device's location to find the 3 closest churches and their next Mass.</p>
 
   <div class="locate-box" id="locate-box">
-    <button type="button" id="locate-btn" class="button">Use My Location</button>
+    <div class="locate-actions">
+      <button type="button" id="locate-btn" class="button">Use My Location</button>
+      {% if results and not show_all and total_count > 3 %}
+        <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, all=1) }}">Show all</a>
+      {% elif results and show_all and total_count > 3 %}
+        <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng) }}">Show top 3</a>
+      {% endif %}
+    </div>
     <p id="locate-status" class="locate-status" hidden></p>
   </div>
 
   {% if results is not none %}
     {% if results %}
-      {% if not show_all and total_count > 3 %}
-        <div class="nearby-toggle">
-          <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, all=1) }}">Show all {{ total_count }} churches</a>
-        </div>
-      {% elif show_all and total_count > 3 %}
-        <div class="nearby-toggle">
-          <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng) }}">Show top 3 only</a>
-        </div>
-      {% endif %}
       {% for r in results %}
         <section class="church-card">
           <div class="church-card-header">

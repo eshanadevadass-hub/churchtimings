@@ -410,8 +410,11 @@ button:hover,
   box-shadow: var(--shadow);
 }
 
-.nearby-toggle {
-  margin-bottom: 16px;
+.locate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
 
 .locate-status {
