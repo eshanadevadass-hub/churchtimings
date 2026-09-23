@@ -62,41 +62,6 @@ def admin_required(view):
 
 
 def register_routes(app):
-    @app.route("/timings")
-    def index():
-        day = request.args.get("day", "").strip()
-        language = request.args.get("language", "").strip()
-        church_id = request.args.get("church_id", "").strip()
-
-        query = MassTiming.query
-        if day:
-            query = query.filter(MassTiming.day_of_week == day)
-        if language:
-            query = query.filter(MassTiming.language == language)
-        if church_id:
-            query = query.filter(MassTiming.church_id == int(church_id))
-
-        timings = sorted(query.all(), key=lambda t: t.sort_key())
-
-        grouped = {}
-        for t in timings:
-            grouped.setdefault(t.day_of_week, []).append(t)
-        ordered_grouped = [(d, grouped[d]) for d in DAYS_OF_WEEK if d in grouped]
-
-        return render_template(
-            "index.html",
-            church=CHURCH,
-            days=DAYS_OF_WEEK,
-            languages=LANGUAGES,
-            churches=Church.query.order_by(Church.name).all(),
-            grouped=ordered_grouped,
-            selected_day=day,
-            selected_language=language,
-            selected_church_id=church_id,
-            has_filters=bool(day or language or church_id),
-            result_count=len(timings),
-        )
-
     @app.route("/")
     def nearby():
         lat = request.args.get("lat", type=float)

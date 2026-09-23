@@ -86,7 +86,6 @@
             </div>
             <div class="church-card-actions">
               <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Directions</a>
-              <a class="button-outline" href="{{ url_for('index', church_id=r.church.id) }}">Full schedule</a>
             </div>
           </section>
         {% endfor %}
