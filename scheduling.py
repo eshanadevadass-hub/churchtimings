@@ -10,13 +10,27 @@ def now_local():
     return datetime.now(LOCAL_TZ)
 
 
-def _next_occurrence(timing, now):
+def _occurrence_for_mode(timing, now, when):
     if timing.date:
         occurrence = datetime.combine(timing.date, timing.time, tzinfo=now.tzinfo)
+        if when == "today" and occurrence.date() != now.date():
+            return None
+        if when == "sunday" and occurrence.weekday() != 6:
+            return None
         return occurrence if occurrence >= now else None
 
     day_index = DAYS_OF_WEEK.index(timing.day_of_week)
+    if when == "sunday" and day_index != 0:
+        return None
+
     today_index = (now.weekday() + 1) % 7  # Python: Mon=0..Sun=6 -> ours: Sun=0..Sat=6
+
+    if when == "today":
+        if day_index != today_index:
+            return None
+        occurrence = datetime.combine(now.date(), timing.time, tzinfo=now.tzinfo)
+        return occurrence if occurrence >= now else None
+
     days_ahead = (day_index - today_index) % 7
     occurrence = datetime.combine(now.date() + timedelta(days=days_ahead), timing.time, tzinfo=now.tzinfo)
     if occurrence < now:
@@ -24,11 +38,14 @@ def _next_occurrence(timing, now):
     return occurrence
 
 
-def next_mass(timings, now=None):
+def next_mass(timings, now=None, language=None, when="any"):
     now = now or now_local()
+    candidates = timings
+    if language:
+        candidates = [t for t in candidates if t.language.lower() == language.lower()]
     upcoming = []
-    for t in timings:
-        occurrence = _next_occurrence(t, now)
+    for t in candidates:
+        occurrence = _occurrence_for_mode(t, now, when)
         if occurrence is not None:
             upcoming.append((occurrence, t))
     if not upcoming:

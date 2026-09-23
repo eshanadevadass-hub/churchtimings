@@ -78,6 +78,10 @@ h2 {
   color: var(--color-primary);
 }
 
+.brand-icon {
+  color: var(--color-primary);
+}
+
 .site-header .brand:hover {
   text-decoration: none;
   color: var(--color-primary-hover);
@@ -507,20 +511,18 @@ button:hover,
 }
 
 .church-address {
+  display: inline-block;
   color: var(--color-text-muted);
   font-size: 0.9rem;
   margin-top: 4px;
+  text-decoration: underline;
 }
 
 .next-mass {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
   background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
-  padding: 10px 14px;
+  padding: 12px 14px;
   margin-top: 12px;
 }
 
@@ -529,18 +531,208 @@ button:hover,
   letter-spacing: 0.03em;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--color-text-muted);
+}
+
+.next-mass-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
 }
 
 .next-mass-when {
   font-weight: 700;
+  font-size: 1.1rem;
   color: var(--color-text);
+}
+
+.countdown {
+  color: var(--color-success);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.mass-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.mass-tag {
+  display: inline-block;
+  padding: 3px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+.church-card .notes {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin: 8px 0 0;
 }
 
 .church-card .day-group h3 {
   font-size: 1rem;
   color: var(--color-primary);
   margin: 16px 0 4px;
+}
+
+/* Find Near Me: location button, place search, filters, view toggle */
+.button-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.or-divider {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  margin: 18px 0 8px;
+}
+
+.place-search-form {
+  margin-bottom: 20px;
+}
+
+.search-input-wrap {
+  position: relative;
+}
+
+.search-input-wrap input[type="text"] {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+}
+
+.search-icon-btn {
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 6px;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  min-width: 70px;
+}
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+.chip:hover {
+  text-decoration: none;
+  border-color: var(--color-accent);
+}
+
+.chip.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.results-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.results-header-row h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  font-size: 1.1rem;
+}
+
+.view-toggle {
+  display: flex;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.view-btn {
+  padding: 6px 16px;
+  background: transparent;
+  color: var(--color-text-muted);
+  border: none;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+#map {
+  height: 360px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  margin-bottom: 20px;
+}
+
+.nearby-footer {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.nearby-footer p {
+  margin: 0 0 6px;
 }
 
 /* Footer */
@@ -591,5 +783,13 @@ button:hover,
   .admin-header-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .filter-row {
+    align-items: flex-start;
+  }
+
+  .results-header-row {
+    flex-wrap: wrap;
   }
 }

@@ -5,8 +5,12 @@ from functools import wraps
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 
 from geo import haversine_km
+from geocoding import geocode
 from models import db, MassTiming, Church, DAYS_OF_WEEK
 from scheduling import next_mass, now_local, format_relative
+
+NEARBY_LANGUAGES = ["English", "Bahasa Malaysia", "Tamil", "Mandarin"]
+WHEN_OPTIONS = ["today", "sunday", "any"]
 
 CHURCH = {
     "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
@@ -87,16 +91,30 @@ def register_routes(app):
     def nearby():
         lat = request.args.get("lat", type=float)
         lng = request.args.get("lng", type=float)
+        place_query = request.args.get("q", "").strip()
         show_all = request.args.get("all") == "1"
+        language = request.args.get("language", "").strip()
+        when = request.args.get("when", "any").strip()
+        if when not in WHEN_OPTIONS:
+            when = "any"
+
+        geocode_error = None
+        if lat is None and lng is None and place_query:
+            coords = geocode(place_query)
+            if coords:
+                lat, lng = coords
+            else:
+                geocode_error = "Couldn't find that place. Try a nearby town or postcode instead."
 
         results = None
+        total_count = 0
         if lat is not None and lng is not None:
             now = now_local()
             churches = Church.query.all()
             results = []
             for c in churches:
                 distance = haversine_km(lat, lng, c.latitude, c.longitude)
-                next_at, next_timing = next_mass(c.timings, now)
+                next_at, next_timing = next_mass(c.timings, now, language=language or None, when=when)
                 results.append(
                     {
                         "church": c,
@@ -104,6 +122,7 @@ def register_routes(app):
                         "next_at": next_at,
                         "next_timing": next_timing,
                         "next_label": format_relative(next_at, now),
+                        "countdown_iso": next_at.isoformat() if next_at else None,
                     }
                 )
             results.sort(key=lambda r: r["distance_km"])
@@ -116,9 +135,16 @@ def register_routes(app):
             church=CHURCH,
             results=results,
             show_all=show_all,
-            total_count=total_count if lat is not None and lng is not None else 0,
+            total_count=total_count,
             lat=lat,
             lng=lng,
+            place_query=place_query,
+            geocode_error=geocode_error,
+            nearby_languages=NEARBY_LANGUAGES,
+            selected_language=language,
+            selected_when=when,
+            schedules_updated=os.environ.get("SCHEDULES_UPDATED_LABEL", datetime.now().strftime("%B %Y")),
+            feedback_email=os.environ.get("FEEDBACK_EMAIL") or os.environ.get("CHURCH_EMAIL", ""),
         )
 
     @app.route("/admin/login", methods=["GET", "POST"])
