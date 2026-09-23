@@ -50,7 +50,7 @@ def admin_required(view):
 
 
 def register_routes(app):
-    @app.route("/")
+    @app.route("/timings")
     def index():
         day = request.args.get("day", "").strip()
         language = request.args.get("language", "").strip()
@@ -85,7 +85,7 @@ def register_routes(app):
             result_count=len(timings),
         )
 
-    @app.route("/nearby")
+    @app.route("/")
     def nearby():
         lat = request.args.get("lat", type=float)
         lng = request.args.get("lng", type=float)
@@ -104,34 +104,35 @@ def register_routes(app):
             else:
                 geocode_error = "Couldn't find that place. Try a nearby town or postcode instead."
 
-        results = None
-        total_count = 0
-        if lat is not None and lng is not None:
-            now = now_local()
-            churches = Church.query.all()
-            results = []
-            for c in churches:
-                distance = haversine_km(lat, lng, c.latitude, c.longitude)
-                next_at, next_timing = next_mass(c.timings, now, language=language or None, when=when)
-                results.append(
-                    {
-                        "church": c,
-                        "distance_km": distance,
-                        "next_at": next_at,
-                        "next_timing": next_timing,
-                        "next_label": format_relative(next_at, now),
-                        "countdown_iso": next_at.isoformat() if next_at else None,
-                    }
-                )
+        has_location = lat is not None and lng is not None
+
+        now = now_local()
+        churches = Church.query.order_by(Church.name).all()
+        results = []
+        for c in churches:
+            distance = haversine_km(lat, lng, c.latitude, c.longitude) if has_location else None
+            next_at, next_timing = next_mass(c.timings, now, language=language or None, when=when)
+            results.append(
+                {
+                    "church": c,
+                    "distance_km": distance,
+                    "next_at": next_at,
+                    "next_timing": next_timing,
+                    "next_label": format_relative(next_at, now),
+                    "countdown_iso": next_at.isoformat() if next_at else None,
+                }
+            )
+        if has_location:
             results.sort(key=lambda r: r["distance_km"])
-            total_count = len(results)
-            if not show_all:
-                results = results[:3]
+        total_count = len(results)
+        if has_location and not show_all:
+            results = results[:3]
 
         return render_template(
             "nearby.html",
             church=CHURCH,
             results=results,
+            has_location=has_location,
             show_all=show_all,
             total_count=total_count,
             lat=lat,
@@ -161,7 +162,7 @@ def register_routes(app):
     @app.route("/admin/logout")
     def admin_logout():
         session.pop("is_admin", None)
-        return redirect(url_for("index"))
+        return redirect(url_for("nearby"))
 
     @app.route("/admin")
     @admin_required

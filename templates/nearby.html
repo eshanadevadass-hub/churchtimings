@@ -46,9 +46,12 @@
     <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
   </form>
 
-  {% if results is not none %}
     <div class="results-header-row">
-      <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
+      {% if has_location %}
+        <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
+      {% else %}
+        <h2>All churches</h2>
+      {% endif %}
     </div>
 
     <div id="list-view">
@@ -57,7 +60,9 @@
           <section class="church-card">
             <div class="church-card-header">
               <h2>{{ r.church.name }}</h2>
-              <span class="distance-tag">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km</span>
+              {% if r.distance_km is not none %}
+                <span class="distance-tag">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km</span>
+              {% endif %}
             </div>
             {% if r.church.address %}
               <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
@@ -84,14 +89,16 @@
             </div>
           </section>
         {% endfor %}
-        {% if not show_all and total_count > 3 %}
-          <div class="nearby-toggle">
-            <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, all=1) }}">Show all {{ total_count }}</a>
-          </div>
-        {% elif show_all and total_count > 3 %}
-          <div class="nearby-toggle">
-            <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when) }}">Show top 3</a>
-          </div>
+        {% if has_location %}
+          {% if not show_all and total_count > 3 %}
+            <div class="nearby-toggle">
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, all=1) }}">Show all {{ total_count }}</a>
+            </div>
+          {% elif show_all and total_count > 3 %}
+            <div class="nearby-toggle">
+              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when) }}">Show top 3</a>
+            </div>
+          {% endif %}
         {% endif %}
       {% else %}
         <p class="empty-state">No churches have been added yet.</p>
@@ -104,7 +111,6 @@
         <a href="mailto:{{ feedback_email }}?subject=Mass%20Finder%20-%20Incorrect%20timing">Spotted a wrong time? Let us know</a>
       {% endif %}
     </footer>
-  {% endif %}
 
   <script>
     (function () {
