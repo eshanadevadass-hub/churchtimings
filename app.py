@@ -17,7 +17,7 @@ CHURCH = {
     "email": os.environ.get("CHURCH_EMAIL", ""),
 }
 
-LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Tagalog", "Other"]
+LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
