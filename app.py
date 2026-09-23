@@ -1,4 +1,5 @@
 import os
+import re
 from datetime import datetime
 from functools import wraps
 
@@ -18,6 +19,17 @@ CHURCH = {
 
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Tagalog", "Other"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
+
+AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
+
+
+def known_areas():
+    areas = set()
+    for (address,) in db.session.query(Church.address).filter(Church.address.isnot(None)):
+        match = AREA_PATTERN.search(address)
+        if match:
+            areas.add(match.group(1).strip())
+    return sorted(areas)
 
 
 def create_app():
@@ -140,6 +152,7 @@ def register_routes(app):
             lng=lng,
             place_query=place_query,
             geocode_error=geocode_error,
+            areas=known_areas(),
             languages=LANGUAGES,
             days=DAYS_OF_WEEK,
             selected_language=language,

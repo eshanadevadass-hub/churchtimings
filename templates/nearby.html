@@ -13,7 +13,12 @@
   <form class="place-search-form" method="get" action="{{ url_for('nearby') }}">
     <div class="search-input-wrap">
       <button type="submit" class="search-icon-btn" aria-label="Search">&#128269;</button>
-      <input type="text" name="q" placeholder="e.g. Petaling Jaya, 47301" value="{{ place_query }}">
+      <input type="text" name="q" list="area-list" placeholder="e.g. Petaling Jaya, 47301" value="{{ place_query }}" autocomplete="off">
+      <datalist id="area-list">
+        {% for area in areas %}
+          <option value="{{ area }}">
+        {% endfor %}
+      </datalist>
     </div>
   </form>
   {% if geocode_error %}<p class="flash flash-error">{{ geocode_error }}</p>{% endif %}
