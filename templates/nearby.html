@@ -42,14 +42,6 @@
   {% if results is not none %}
     <div class="results-header-row">
       <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
-      <div class="view-toggle">
-        <button type="button" class="view-btn active" id="view-list-btn">List</button>
-        <button type="button" class="view-btn" id="view-map-btn">Map</button>
-      </div>
-    </div>
-
-    <div id="map-view" hidden>
-      <div id="map"></div>
     </div>
 
     <div id="list-view">
@@ -107,8 +99,6 @@
     </footer>
   {% endif %}
 
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
     (function () {
       var btn = document.getElementById("locate-btn");
@@ -161,69 +151,6 @@
       }
       updateCountdowns();
       setInterval(updateCountdowns, 60000);
-
-      // List / Map toggle
-      var listBtn = document.getElementById("view-list-btn");
-      var mapBtn = document.getElementById("view-map-btn");
-      var listView = document.getElementById("list-view");
-      var mapView = document.getElementById("map-view");
-      var leafletMap = null;
-
-      var churches = [];
-      {% if results %}
-        {% for r in results %}
-          churches.push({
-            name: {{ r.church.name|tojson }},
-            lat: {{ r.church.latitude }},
-            lng: {{ r.church.longitude }},
-            nextLabel: {{ r.next_label|tojson if r.next_label else 'null' }},
-            directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=" + {{ r.church.latitude }} + "," + {{ r.church.longitude }}
-          });
-        {% endfor %}
-      {% endif %}
-
-      function initMap() {
-        if (leafletMap || typeof L === "undefined") return;
-        var centerLat = {{ lat if lat is not none else 3.139 }};
-        var centerLng = {{ lng if lng is not none else 101.6869 }};
-        leafletMap = L.map("map").setView([centerLat, centerLng], 12);
-        L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          attribution: "&copy; OpenStreetMap contributors",
-          maxZoom: 19
-        }).addTo(leafletMap);
-
-        {% if lat is not none and lng is not none %}
-          L.circleMarker([{{ lat }}, {{ lng }}], {
-            radius: 8, color: "#7a3b2e", fillColor: "#7a3b2e", fillOpacity: 0.9
-          }).addTo(leafletMap).bindPopup("You are here");
-        {% endif %}
-
-        churches.forEach(function (c) {
-          var popup = "<strong>" + c.name + "</strong>";
-          if (c.nextLabel) popup += "<br>Next Mass: " + c.nextLabel;
-          popup += '<br><a href="' + c.directionsUrl + '" target="_blank" rel="noopener">Directions</a>';
-          L.marker([c.lat, c.lng]).addTo(leafletMap).bindPopup(popup);
-        });
-      }
-
-      if (listBtn && mapBtn) {
-        listBtn.addEventListener("click", function () {
-          listView.hidden = false;
-          mapView.hidden = true;
-          listBtn.classList.add("active");
-          mapBtn.classList.remove("active");
-        });
-        mapBtn.addEventListener("click", function () {
-          listView.hidden = true;
-          mapView.hidden = false;
-          mapBtn.classList.add("active");
-          listBtn.classList.remove("active");
-          initMap();
-          setTimeout(function () {
-            if (leafletMap) leafletMap.invalidateSize();
-          }, 50);
-        });
-      }
     })();
   </script>
 {% endblock %}

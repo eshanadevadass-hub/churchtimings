@@ -690,38 +690,6 @@ button:hover,
   font-size: 1.1rem;
 }
 
-.view-toggle {
-  display: flex;
-  background: var(--color-bg);
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  padding: 3px;
-}
-
-.view-btn {
-  padding: 6px 16px;
-  background: transparent;
-  color: var(--color-text-muted);
-  border: none;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.view-btn.active {
-  background: var(--color-primary);
-  color: #fff;
-}
-
-#map {
-  height: 360px;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--color-border);
-  margin-bottom: 20px;
-}
-
 .nearby-footer {
   text-align: center;
   margin-top: 32px;
