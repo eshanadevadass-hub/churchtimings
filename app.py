@@ -122,6 +122,7 @@ def register_routes(app):
                     "countdown_iso": next_at.isoformat() if next_at else None,
                 }
             )
+        results = [r for r in results if r["next_timing"] is not None]
         if has_location:
             results.sort(key=lambda r: r["distance_km"])
         total_count = len(results)

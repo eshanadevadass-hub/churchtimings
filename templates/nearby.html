@@ -67,22 +67,18 @@
             {% if r.church.address %}
               <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
             {% endif %}
-            {% if r.next_timing %}
-              <div class="next-mass">
-                <span class="next-mass-label">Next Mass</span>
-                <div class="next-mass-row">
-                  <span class="next-mass-when">{{ r.next_label }}</span>
-                  <span class="countdown" data-mass-at="{{ r.countdown_iso }}"></span>
-                </div>
-                <div class="mass-tags">
-                  <span class="mass-tag">{{ r.next_timing.mass_type }}</span>
-                  <span class="mass-tag">{{ r.next_timing.language }}</span>
-                </div>
-                {% if r.next_timing.notes %}<p class="notes">{{ r.next_timing.notes }}</p>{% endif %}
+            <div class="next-mass">
+              <span class="next-mass-label">Next Mass</span>
+              <div class="next-mass-row">
+                <span class="next-mass-when">{{ r.next_label }}</span>
+                <span class="countdown" data-mass-at="{{ r.countdown_iso }}"></span>
               </div>
-            {% else %}
-              <p class="empty-state">No mass matches your filters for this church.</p>
-            {% endif %}
+              <div class="mass-tags">
+                <span class="mass-tag">{{ r.next_timing.mass_type }}</span>
+                <span class="mass-tag">{{ r.next_timing.language }}</span>
+              </div>
+              {% if r.next_timing.notes %}<p class="notes">{{ r.next_timing.notes }}</p>{% endif %}
+            </div>
             <div class="church-card-actions">
               <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Directions</a>
               <a class="button-outline" href="{{ url_for('index', church_id=r.church.id) }}">Full schedule</a>
@@ -101,7 +97,13 @@
           {% endif %}
         {% endif %}
       {% else %}
-        <p class="empty-state">No churches have been added yet.</p>
+        <p class="empty-state">
+          {% if selected_language or selected_when != 'any' %}
+            No churches match your filters.
+          {% else %}
+            No churches have been added yet.
+          {% endif %}
+        </p>
       {% endif %}
     </div>
 
