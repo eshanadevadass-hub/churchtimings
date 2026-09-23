@@ -53,7 +53,6 @@ def register_routes(app):
         day = request.args.get("day", "").strip()
         language = request.args.get("language", "").strip()
         church_id = request.args.get("church_id", "").strip()
-        query_text = request.args.get("q", "").strip()
 
         query = MassTiming.query
         if day:
@@ -62,15 +61,6 @@ def register_routes(app):
             query = query.filter(MassTiming.language == language)
         if church_id:
             query = query.filter(MassTiming.church_id == int(church_id))
-        if query_text:
-            like = f"%{query_text}%"
-            query = query.outerjoin(Church).filter(
-                db.or_(
-                    MassTiming.mass_type.ilike(like),
-                    MassTiming.notes.ilike(like),
-                    Church.name.ilike(like),
-                )
-            )
 
         timings = sorted(query.all(), key=lambda t: t.sort_key())
 
@@ -89,8 +79,7 @@ def register_routes(app):
             selected_day=day,
             selected_language=language,
             selected_church_id=church_id,
-            query_text=query_text,
-            has_filters=bool(day or language or church_id or query_text),
+            has_filters=bool(day or language or church_id),
             result_count=len(timings),
         )
 
