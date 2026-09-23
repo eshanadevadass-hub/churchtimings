@@ -499,7 +499,11 @@ button:hover,
 }
 
 .filter-row select {
-  min-width: 180px;
+  width: 220px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .results-header-row {
