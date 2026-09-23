@@ -9,11 +9,11 @@
   </button>
   <p id="locate-status" class="locate-status" hidden></p>
 
-  <p class="or-divider">Or search an area or postcode</p>
+  <p class="or-divider">Or search an area</p>
   <form class="place-search-form" method="get" action="{{ url_for('nearby') }}">
     <div class="search-input-wrap">
       <button type="submit" class="search-icon-btn" aria-label="Search">&#128269;</button>
-      <input type="text" name="q" list="area-list" placeholder="e.g. Petaling Jaya, 47301" value="{{ place_query }}" autocomplete="off">
+      <input type="text" name="q" list="area-list" placeholder="e.g. Kuala Lumpur" value="{{ place_query }}" autocomplete="off">
       <datalist id="area-list">
         {% for area in areas %}
           <option value="{{ area }}">
