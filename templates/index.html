@@ -64,7 +64,10 @@
               <span class="time">{{ t.time.strftime('%I:%M %p').lstrip('0') }}</span>
               <span class="type">{{ t.mass_type }}</span>
               <span class="language-tag">{{ t.language }}</span>
-              {% if t.church %}<span class="location">{{ t.church.name }}</span>{% endif %}
+              {% if t.church %}
+                <span class="location">{{ t.church.name }}</span>
+                <a class="directions-link" href="https://www.google.com/maps/dir/?api=1&destination={{ t.church.latitude }},{{ t.church.longitude }}" target="_blank" rel="noopener">Directions</a>
+              {% endif %}
               {% if t.notes %}<span class="notes">{{ t.notes }}</span>{% endif %}
             </li>
           {% endfor %}

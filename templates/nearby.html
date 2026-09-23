@@ -36,7 +36,10 @@
           {% else %}
             <p class="empty-state">No mass timings listed for this church yet.</p>
           {% endif %}
-          <a class="clear-link" href="{{ url_for('index', church_id=r.church.id) }}">View full schedule</a>
+          <div class="church-card-actions">
+            <a class="button-outline" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">Get Directions</a>
+            <a class="clear-link" href="{{ url_for('index', church_id=r.church.id) }}">View full schedule</a>
+          </div>
         </section>
       {% endfor %}
     {% else %}

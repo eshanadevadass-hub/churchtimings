@@ -328,6 +328,24 @@ button:hover,
   font-size: 0.9rem;
 }
 
+.directions-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.directions-link::before {
+  content: "\1F4CD\FE0E ";
+}
+
+.church-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
 .timing-item .notes::before {
   content: "\2013";
   margin-right: 6px;
