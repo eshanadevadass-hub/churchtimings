@@ -10,15 +10,6 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="{{ url_for('index') }}">Mass Finder</a>
-      <nav>
-        <a href="{{ url_for('nearby') }}">Near Me</a>
-        {% if session.get('is_admin') %}
-          <a href="{{ url_for('admin_list') }}">Admin</a>
-          <a href="{{ url_for('admin_logout') }}">Log out</a>
-        {% else %}
-          <a href="{{ url_for('admin_login') }}">Admin</a>
-        {% endif %}
-      </nav>
     </div>
   </header>
 
