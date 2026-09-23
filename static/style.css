@@ -214,12 +214,19 @@ button:hover,
   font-size: 0.9rem;
 }
 
+.navigate-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin: 14px 0 6px;
+}
+
 .church-card-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 14px;
-  margin-top: 14px;
+  margin-top: 0;
 }
 
 .empty-state {
