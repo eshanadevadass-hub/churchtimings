@@ -5,10 +5,15 @@
       <h1>Mass Timings</h1>
       <p class="subtitle">Find and search mass schedules across parishes in Kuala Lumpur.</p>
     </div>
-    <a class="button" href="{{ url_for('nearby') }}">Find Mass Near Me</a>
   </div>
 
-  <form class="search-form" method="get" action="{{ url_for('index') }}">
+  <div class="search-tabs">
+    <button type="button" class="tab-btn active" id="tab-search">Search</button>
+    <button type="button" class="tab-btn" id="tab-nearby">Find Near Me</button>
+  </div>
+  <p id="nearby-status" class="locate-status" hidden></p>
+
+  <form class="search-form" id="search-panel" method="get" action="{{ url_for('index') }}" {% if not has_filters %}hidden{% endif %}>
     <div class="field">
       <label for="day">Day</label>
       <select id="day" name="day">
@@ -75,4 +80,48 @@
       {% endif %}
     </p>
   {% endif %}
+
+  <script>
+    (function () {
+      var tabSearch = document.getElementById("tab-search");
+      var tabNearby = document.getElementById("tab-nearby");
+      var panel = document.getElementById("search-panel");
+      var status = document.getElementById("nearby-status");
+
+      function showStatus(message) {
+        status.hidden = false;
+        status.textContent = message;
+      }
+
+      tabSearch.addEventListener("click", function () {
+        panel.hidden = !panel.hidden;
+        tabSearch.classList.toggle("active", !panel.hidden);
+        tabNearby.classList.remove("active");
+        status.hidden = true;
+      });
+
+      tabNearby.addEventListener("click", function () {
+        panel.hidden = true;
+        tabSearch.classList.remove("active");
+        tabNearby.classList.add("active");
+
+        if (!("geolocation" in navigator)) {
+          showStatus("Your browser doesn't support location.");
+          return;
+        }
+        showStatus("Getting your location...");
+        navigator.geolocation.getCurrentPosition(
+          function (position) {
+            var lat = position.coords.latitude;
+            var lng = position.coords.longitude;
+            window.location.href =
+              "{{ url_for('nearby') }}?lat=" + encodeURIComponent(lat) + "&lng=" + encodeURIComponent(lng);
+          },
+          function () {
+            showStatus("Couldn't get your location. Please allow location access and try again.");
+          }
+        );
+      });
+    })();
+  </script>
 {% endblock %}
