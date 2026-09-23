@@ -13,7 +13,7 @@
   </div>
   <p id="nearby-status" class="locate-status" hidden></p>
 
-  <form class="search-form" id="search-panel" method="get" action="{{ url_for('index') }}" {% if not has_filters %}hidden{% endif %}>
+  <form class="search-form" id="search-panel" method="get" action="{{ url_for('index') }}">
     <div class="field">
       <label for="day">Day</label>
       <select id="day" name="day">
