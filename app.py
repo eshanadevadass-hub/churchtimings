@@ -9,9 +9,6 @@ from geocoding import geocode
 from models import db, MassTiming, Church, DAYS_OF_WEEK
 from scheduling import next_mass, now_local, format_relative
 
-NEARBY_LANGUAGES = ["English", "Bahasa Malaysia", "Tamil", "Mandarin"]
-WHEN_OPTIONS = ["today", "sunday", "any"]
-
 CHURCH = {
     "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
     "address": os.environ.get("CHURCH_ADDRESS", "Kuala Lumpur, Malaysia"),
@@ -20,6 +17,7 @@ CHURCH = {
 }
 
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Tagalog", "Other"]
+WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 
 
 def create_app():
@@ -140,7 +138,8 @@ def register_routes(app):
             lng=lng,
             place_query=place_query,
             geocode_error=geocode_error,
-            nearby_languages=NEARBY_LANGUAGES,
+            languages=LANGUAGES,
+            days=DAYS_OF_WEEK,
             selected_language=language,
             selected_when=when,
             schedules_updated=os.environ.get("SCHEDULES_UPDATED_LABEL", datetime.now().strftime("%B %Y")),

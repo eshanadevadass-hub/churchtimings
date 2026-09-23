@@ -18,26 +18,33 @@
   </form>
   {% if geocode_error %}<p class="flash flash-error">{{ geocode_error }}</p>{% endif %}
 
-  <div class="filter-row">
-    <span class="filter-label">Language</span>
-    <div class="chip-group">
-      {% for l in nearby_languages %}
-        <a class="chip {% if selected_language == l %}active{% endif %}"
-           href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, all=1 if show_all else None, when=selected_when, language=(None if selected_language == l else l)) }}">{{ 'BM' if l == 'Bahasa Malaysia' else l }}</a>
-      {% endfor %}
+  <form class="nearby-filters-form" method="get" action="{{ url_for('nearby') }}">
+    {% if lat is not none %}<input type="hidden" name="lat" value="{{ lat }}">{% endif %}
+    {% if lng is not none %}<input type="hidden" name="lng" value="{{ lng }}">{% endif %}
+    {% if place_query %}<input type="hidden" name="q" value="{{ place_query }}">{% endif %}
+    {% if show_all %}<input type="hidden" name="all" value="1">{% endif %}
+
+    <div class="filter-row">
+      <label class="filter-label" for="language-select">Language</label>
+      <select id="language-select" name="language" onchange="this.form.submit()">
+        <option value="">Any language</option>
+        {% for l in languages %}
+          <option value="{{ l }}" {% if selected_language == l %}selected{% endif %}>{{ l }}</option>
+        {% endfor %}
+      </select>
     </div>
-  </div>
-  <div class="filter-row">
-    <span class="filter-label">When</span>
-    <div class="chip-group">
-      <a class="chip {% if selected_when == 'today' %}active{% endif %}"
-         href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, all=1 if show_all else None, language=selected_language or None, when='today') }}">Today</a>
-      <a class="chip {% if selected_when == 'sunday' %}active{% endif %}"
-         href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, all=1 if show_all else None, language=selected_language or None, when='sunday') }}">Sunday</a>
-      <a class="chip {% if selected_when == 'any' %}active{% endif %}"
-         href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, all=1 if show_all else None, language=selected_language or None, when='any') }}">Any day</a>
+    <div class="filter-row">
+      <label class="filter-label" for="when-select">When</label>
+      <select id="when-select" name="when" onchange="this.form.submit()">
+        <option value="any" {% if selected_when == 'any' %}selected{% endif %}>Any day</option>
+        <option value="today" {% if selected_when == 'today' %}selected{% endif %}>Today</option>
+        {% for d in days %}
+          <option value="{{ d }}" {% if selected_when == d %}selected{% endif %}>{{ d }}</option>
+        {% endfor %}
+      </select>
     </div>
-  </div>
+    <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
+  </form>
 
   {% if results is not none %}
     <div class="results-header-row">

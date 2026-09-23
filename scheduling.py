@@ -13,16 +13,15 @@ def now_local():
 def _occurrence_for_mode(timing, now, when):
     if timing.date:
         occurrence = datetime.combine(timing.date, timing.time, tzinfo=now.tzinfo)
-        if when == "today" and occurrence.date() != now.date():
-            return None
-        if when == "sunday" and occurrence.weekday() != 6:
-            return None
+        if when == "today":
+            if occurrence.date() != now.date():
+                return None
+        elif when != "any":
+            if DAYS_OF_WEEK[(occurrence.weekday() + 1) % 7] != when:
+                return None
         return occurrence if occurrence >= now else None
 
     day_index = DAYS_OF_WEEK.index(timing.day_of_week)
-    if when == "sunday" and day_index != 0:
-        return None
-
     today_index = (now.weekday() + 1) % 7  # Python: Mon=0..Sun=6 -> ours: Sun=0..Sat=6
 
     if when == "today":
@@ -30,6 +29,9 @@ def _occurrence_for_mode(timing, now, when):
             return None
         occurrence = datetime.combine(now.date(), timing.time, tzinfo=now.tzinfo)
         return occurrence if occurrence >= now else None
+
+    if when != "any" and timing.day_of_week != when:
+        return None
 
     days_ahead = (day_index - today_index) % 7
     occurrence = datetime.combine(now.date() + timedelta(days=days_ahead), timing.time, tzinfo=now.tzinfo)
