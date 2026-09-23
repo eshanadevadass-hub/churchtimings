@@ -1,16 +1,16 @@
 :root {
-  --color-bg: #faf8f5;
+  --color-bg: #f2f8f7;
   --color-surface: #ffffff;
-  --color-text: #2b2620;
-  --color-text-muted: #746b5e;
-  --color-border: #e6dfd4;
-  --color-primary: #7a3b2e;
-  --color-primary-hover: #5f2d23;
-  --color-accent: #b08a4f;
+  --color-text: #1b2e2c;
+  --color-text-muted: #55706c;
+  --color-border: #d6e6e1;
+  --color-primary: #12647a;
+  --color-primary-hover: #0d4d61;
+  --color-accent: #3f8f6f;
   --color-danger: #a4342a;
-  --color-success: #2f6b3f;
+  --color-success: #2f8f5b;
   --radius: 8px;
-  --shadow: 0 1px 3px rgba(43, 38, 32, 0.08);
+  --shadow: 0 1px 3px rgba(18, 40, 38, 0.08);
 }
 
 * {
@@ -171,7 +171,7 @@ input:focus,
 select:focus {
   outline: none;
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(176, 138, 79, 0.2);
+  box-shadow: 0 0 0 3px rgba(63, 143, 111, 0.2);
 }
 
 button,
@@ -255,7 +255,7 @@ button:hover,
 }
 
 .admin-table th {
-  background: #f4efe6;
+  background: #e9f2ef;
   color: var(--color-text-muted);
   font-size: 0.8rem;
   text-transform: uppercase;
@@ -359,7 +359,7 @@ button:hover,
 }
 
 .distance-tag {
-  background: #f1e8da;
+  background: #dff0ea;
   color: var(--color-accent);
   border-radius: 999px;
   padding: 3px 12px;
