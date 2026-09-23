@@ -73,6 +73,7 @@
     <div id="list-view">
       {% if results %}
         {% for r in results %}
+          {% set destination_query = r.church.name ~ (", " ~ r.church.address if r.church.address else "") %}
           <section class="church-card">
             <div class="church-card-header">
               <h2>{{ r.church.name }}</h2>
@@ -81,7 +82,7 @@
               {% endif %}
             </div>
             {% if r.church.address %}
-              <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
+              <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ destination_query|urlencode }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
             {% endif %}
             <div class="next-mass">
               <span class="next-mass-label">Next Mass</span>
@@ -97,8 +98,8 @@
             </div>
             <p class="navigate-label">Navigate using:</p>
             <div class="church-card-actions">
-              <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Google Maps</a>
-              <a class="button-outline" href="https://waze.com/ul?ll={{ r.church.latitude }},{{ r.church.longitude }}&navigate=yes" target="_blank" rel="noopener">&#10151;&#xFE0E; Waze</a>
+              <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ destination_query|urlencode }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Google Maps</a>
+              <a class="button-outline" href="https://waze.com/ul?q={{ destination_query|urlencode }}&navigate=yes" target="_blank" rel="noopener">&#10151;&#xFE0E; Waze</a>
             </div>
           </section>
         {% endfor %}
