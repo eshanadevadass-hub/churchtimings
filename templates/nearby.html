@@ -96,7 +96,8 @@
               {% if r.next_timing.notes %}<p class="notes">{{ r.next_timing.notes }}</p>{% endif %}
             </div>
             <div class="church-card-actions">
-              <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Directions</a>
+              <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ r.church.latitude }},{{ r.church.longitude }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Google Maps</a>
+              <a class="button-outline" href="https://waze.com/ul?ll={{ r.church.latitude }},{{ r.church.longitude }}&navigate=yes" target="_blank" rel="noopener">&#10151;&#xFE0E; Waze</a>
             </div>
           </section>
         {% endfor %}
