@@ -48,12 +48,23 @@
         {% endfor %}
       </select>
     </div>
+    <div class="filter-row">
+      <label class="filter-label" for="church-select">Church</label>
+      <select id="church-select" name="church_id" onchange="this.form.submit()">
+        <option value="">Any church</option>
+        {% for c in all_churches %}
+          <option value="{{ c.id }}" {% if selected_church_id == c.id|string %}selected{% endif %}>{{ c.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
     <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
   </form>
 
     <div class="results-header-row">
       {% if has_location %}
         <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
+      {% elif selected_church_id or selected_language or selected_when != 'any' %}
+        <h2>{{ results|length }} matching church{{ '' if results|length == 1 else 'es' }}</h2>
       {% else %}
         <h2>All churches</h2>
       {% endif %}
@@ -92,17 +103,17 @@
         {% if has_location %}
           {% if not show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, all=1) }}">Show all {{ total_count }}</a>
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, all=1) }}">Show all {{ total_count }}</a>
             </div>
           {% elif show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when) }}">Show top 3</a>
+              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None) }}">Show top 3</a>
             </div>
           {% endif %}
         {% endif %}
       {% else %}
         <p class="empty-state">
-          {% if selected_language or selected_when != 'any' %}
+          {% if selected_language or selected_when != 'any' or selected_church_id %}
             No churches match your filters.
           {% else %}
             No churches have been added yet.
@@ -143,6 +154,7 @@
             params.set("lng", lng);
             {% if selected_language %}params.set("language", {{ selected_language|tojson }});{% endif %}
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
+            {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {

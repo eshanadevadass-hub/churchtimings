@@ -72,6 +72,7 @@ def register_routes(app):
         when = request.args.get("when", "any").strip()
         if when not in WHEN_OPTIONS:
             when = "any"
+        church_id = request.args.get("church_id", "").strip()
 
         geocode_error = None
         if lat is None and lng is None and place_query:
@@ -84,7 +85,10 @@ def register_routes(app):
         has_location = lat is not None and lng is not None
 
         now = now_local()
-        churches = Church.query.order_by(Church.name).all()
+        all_churches = Church.query.order_by(Church.name).all()
+        churches = all_churches
+        if church_id:
+            churches = [c for c in churches if c.id == int(church_id)]
         results = []
         for c in churches:
             distance = haversine_km(lat, lng, c.latitude, c.longitude) if has_location else None
@@ -120,8 +124,10 @@ def register_routes(app):
             areas=known_areas(),
             languages=LANGUAGES,
             days=DAYS_OF_WEEK,
+            all_churches=all_churches,
             selected_language=language,
             selected_when=when,
+            selected_church_id=church_id,
             schedules_updated=os.environ.get("SCHEDULES_UPDATED_LABEL", datetime.now().strftime("%B %Y")),
             feedback_email=os.environ.get("FEEDBACK_EMAIL") or os.environ.get("CHURCH_EMAIL", ""),
         )
