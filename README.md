@@ -10,6 +10,16 @@ venv/Scripts/python.exe app.py
 
 Opens at http://localhost:5000 using a local SQLite file (`instance/masses.db`), separate from the live database.
 
+## Tests
+
+```bash
+venv/Scripts/python.exe -m unittest discover tests
+```
+
+## Area search
+
+Typing an area uses, in order: towns already in church addresses (instant, no network), a cached result, then OpenStreetMap Nominatim (throttled to 1 request/second, results cached). If Nominatim is down the page says so instead of reporting "place not found". Set `GEOCODER_USER_AGENT` to identify your site to Nominatim (e.g. include a contact email); if traffic grows beyond their usage policy, swap in a paid geocoder inside `geocoding.py`.
+
 ## Data backup and restore
 
 All churches and Mass timings are backed up in `data/churches.json`.

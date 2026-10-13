@@ -6,7 +6,7 @@ from functools import wraps
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 
 from geo import haversine_km
-from geocoding import geocode
+from geocoding import GeocodeUnavailable, geocode
 from models import db, MassTiming, Church, DAYS_OF_WEEK
 from scheduling import next_mass, now_local, format_relative
 
@@ -30,13 +30,28 @@ def weekly_schedule(timings):
     return [(day, grouped[day]) for day in DAYS_OF_WEEK if day in grouped]
 
 
-def known_areas():
-    areas = set()
-    for (address,) in db.session.query(Church.address).filter(Church.address.isnot(None)):
+def area_centroids():
+    """Map each town found in church addresses to the average position of its churches."""
+    points = {}
+    rows = db.session.query(Church.address, Church.latitude, Church.longitude).filter(
+        Church.address.isnot(None)
+    )
+    for address, lat, lng in rows:
         match = AREA_PATTERN.search(address)
         if match:
-            areas.add(match.group(1).strip())
-    return sorted(areas)
+            points.setdefault(match.group(1).strip(), []).append((lat, lng))
+    return {
+        area: (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+        for area, pts in points.items()
+    }
+
+
+def local_area_coords(query, centroids):
+    wanted = " ".join(query.casefold().split())
+    for area, coords in centroids.items():
+        if area.casefold() == wanted:
+            return coords
+    return None
 
 
 def create_app():
@@ -81,13 +96,24 @@ def register_routes(app):
             when = "any"
         church_id = request.args.get("church_id", "").strip()
 
+        centroids = area_centroids()
+
         geocode_error = None
         if lat is None and lng is None and place_query:
-            coords = geocode(place_query)
+            coords = local_area_coords(place_query, centroids)
+            if coords is None:
+                try:
+                    coords = geocode(place_query)
+                except GeocodeUnavailable:
+                    geocode_error = (
+                        "Area search is temporarily unavailable. "
+                        "Pick an area from the list, or use \"Use my location\"."
+                    )
+                else:
+                    if coords is None:
+                        geocode_error = "Couldn't find that place. Try a nearby town or postcode instead."
             if coords:
                 lat, lng = coords
-            else:
-                geocode_error = "Couldn't find that place. Try a nearby town or postcode instead."
 
         has_location = lat is not None and lng is not None
 
@@ -129,7 +155,7 @@ def register_routes(app):
             lng=lng,
             place_query=place_query,
             geocode_error=geocode_error,
-            areas=known_areas(),
+            areas=sorted(centroids),
             languages=LANGUAGES,
             days=DAYS_OF_WEEK,
             all_churches=all_churches,
