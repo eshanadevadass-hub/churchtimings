@@ -23,6 +23,13 @@ WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
 
 
+def weekly_schedule(timings):
+    grouped = {}
+    for t in sorted(timings, key=lambda t: t.sort_key()):
+        grouped.setdefault(t.day_of_week, []).append(t)
+    return [(day, grouped[day]) for day in DAYS_OF_WEEK if day in grouped]
+
+
 def known_areas():
     areas = set()
     for (address,) in db.session.query(Church.address).filter(Church.address.isnot(None)):
@@ -101,6 +108,7 @@ def register_routes(app):
                     "next_timing": next_timing,
                     "next_label": format_relative(next_at, now),
                     "countdown_iso": next_at.isoformat() if next_at else None,
+                    "schedule": weekly_schedule(c.timings),
                 }
             )
         results = [r for r in results if r["next_timing"] is not None]

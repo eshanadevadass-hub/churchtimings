@@ -442,6 +442,78 @@ button:hover,
   background: var(--color-surface);
 }
 
+.full-schedule {
+  margin-top: 12px;
+}
+
+.full-schedule summary {
+  cursor: pointer;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.full-schedule summary:hover {
+  color: var(--color-primary-hover);
+}
+
+.schedule-days {
+  margin-top: 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  padding: 4px 14px;
+}
+
+.schedule-day {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.schedule-day:last-child {
+  border-bottom: none;
+}
+
+.schedule-day h3 {
+  margin: 0 0 4px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
+}
+
+.schedule-day ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.schedule-day li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 2px 0;
+  font-size: 0.9rem;
+}
+
+.schedule-time {
+  min-width: 72px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.schedule-detail {
+  color: var(--color-text);
+}
+
+.schedule-notes {
+  flex-basis: 100%;
+  padding-left: 84px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
 .church-card .notes {
   color: var(--color-text-muted);
   font-size: 0.85rem;

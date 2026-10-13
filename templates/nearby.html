@@ -96,6 +96,25 @@
               </div>
               {% if r.next_timing.notes %}<p class="notes">{{ r.next_timing.notes }}</p>{% endif %}
             </div>
+            <details class="full-schedule">
+              <summary>Full weekly schedule</summary>
+              <div class="schedule-days">
+                {% for day, day_timings in r.schedule %}
+                  <div class="schedule-day">
+                    <h3>{{ day }}</h3>
+                    <ul>
+                      {% for t in day_timings %}
+                        <li>
+                          <span class="schedule-time">{{ t.time.strftime('%I:%M %p').lstrip('0') }}</span>
+                          <span class="schedule-detail">{{ t.mass_type }} &middot; {{ t.language }}</span>
+                          {% if t.notes %}<span class="schedule-notes">{{ t.notes }}</span>{% endif %}
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                {% endfor %}
+              </div>
+            </details>
             <p class="navigate-label">Navigate using:</p>
             <div class="church-card-actions">
               <a class="button" href="https://www.google.com/maps/dir/?api=1&destination={{ destination_query|urlencode }}" target="_blank" rel="noopener">&#10151;&#xFE0E; Google Maps</a>
