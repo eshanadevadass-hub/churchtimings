@@ -1,0 +1,2749 @@
+{
+  "churches": [
+    {
+      "name": "Cathedral of St. John the Evangelist",
+      "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
+      "latitude": 3.1498505,
+      "longitude": 101.6994264,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Rosary at 10:30 am; 2nd Sunday also in Tagalog",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "14:00",
+          "mass_type": "Myanmar Mass",
+          "language": "Burmese",
+          "notes": "1st & 3rd Sunday only",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 5:30 pm",
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "10:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "10:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "10:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "10:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Preceded by Rosary & Novena at 5:15 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Catholic Mission, Kuala Terengganu",
+      "address": "382, Jalan Sultan Omar, Kampung Mengadang Akar, 20300 Kuala Terengganu, Terengganu",
+      "latitude": 5.3156667,
+      "longitude": 103.1460867,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Daily Mass pattern; some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Second Friday Mass at 9:00 am",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some days celebrated at 6:00 pm instead — please confirm locally",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of Kristus Aman, TTDI",
+      "address": "58, Lorong Rahim Kajai 14, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "latitude": 3.156439,
+      "longitude": 101.6235838,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of Mary, Mother of God, Bahau",
+      "address": "Bahau, Negeri Sembilan",
+      "latitude": 2.8100055,
+      "longitude": 102.4004282,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of Our Lady of Good Health, Assam Jawa",
+      "address": "Assam Jawa, Kuala Selangor, Selangor",
+      "latitude": 3.3000663,
+      "longitude": 101.2893798,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of St Christopher, Gemas",
+      "address": "Gemas, Negeri Sembilan",
+      "latitude": 2.5797487,
+      "longitude": 102.6138452,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of St Joseph, Kuala Pilah",
+      "address": "Kuala Pilah, Negeri Sembilan",
+      "latitude": 2.738649,
+      "longitude": 102.2470576,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "10:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of St Joseph, Serendah",
+      "address": "Sungei Choh, Serendah, Selangor",
+      "latitude": 3.3651433,
+      "longitude": 101.6033076,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "3rd Wednesday of the month only",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of St Michael, Batu Arang",
+      "address": "Jalan Banglo, 48100 Batu Arang, Selangor",
+      "latitude": 3.3187753,
+      "longitude": 101.4721423,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "20:30",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Also celebrated in Tamil",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Chapel of St. Anthony, Coalfields Estate",
+      "address": "Bandar Seri Coalfields, Kuala Selangor, Selangor",
+      "latitude": 3.2441796,
+      "longitude": 101.4815966,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Christ the Light, Desa Jaya",
+      "address": "36, Jalan 53, Pekan Kepong, 52100 Kuala Lumpur",
+      "latitude": 3.2149508,
+      "longitude": 101.6316088,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Burmese",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Jesus Caritas, Kepong",
+      "address": "Jalan Burung Hantu, Taman Kepong, 52100 Kuala Lumpur",
+      "latitude": 3.2049238,
+      "longitude": 101.6418724,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Fatima",
+      "address": "16, Jalan Sultan Abdul Samad, Brickfields, 50470 Kuala Lumpur",
+      "latitude": 3.1281543,
+      "longitude": 101.6843195,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "06:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "11:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "First Friday Mass",
+          "language": "English",
+          "notes": "1st Friday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Guadalupe, Puchong",
+      "address": "8437, Jalan Industri PBP 1/2, Taman Industri, 47100 Puchong, Selangor",
+      "latitude": 3.0132044,
+      "longitude": 101.6172099,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Lourdes, Klang",
+      "address": "114, Jalan Tengku Kelana, Kawasan 1, 41000 Klang, Selangor",
+      "latitude": 3.0444953,
+      "longitude": 101.4483983,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "06:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "2nd & 4th Friday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:30",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": "1st & 3rd Friday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Mount Carmel, Cameron Highlands",
+      "address": "1, Jalan Gereja, Tanah Rata, 39000 Tanah Rata, Pahang",
+      "latitude": 4.4694748,
+      "longitude": 101.3721194,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Perpetual Help, Mentakab",
+      "address": "Jalan Tanjong Kerayong, 28400 Mentakab, Pahang",
+      "latitude": 3.486451,
+      "longitude": 102.3514872,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St Francis Xavier, PJ",
+      "address": "135, Jalan Gasing, PJS 10, 46000 Petaling Jaya, Selangor",
+      "latitude": 3.1085435,
+      "longitude": 101.652434,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "06:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St John Marie Vianney, Tampin",
+      "address": "Jalan Seremban, Batu Satu, Tampin Village, 78000 Tampin, Negeri Sembilan",
+      "latitude": 2.4721537,
+      "longitude": 102.2323504,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St Thomas the Apostle, Kuantan",
+      "address": "36-48, Jalan Gambut, Sri Dagangan Business Centre, 25000 Kuantan, Pahang",
+      "latitude": 3.8134479,
+      "longitude": 103.3274099,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Malay",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Also celebrated in Tamil; preceded by Novena at 5:30 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Aloysius, Mantin",
+      "address": "Jalan Besar, Kampung Atap, 71700 Mantin, Negeri Sembilan",
+      "latitude": 2.8221004,
+      "longitude": 101.897284,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Bajau",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Anne, Port Klang",
+      "address": "Jalan Tengku Badar, Kawasan 13, 42000 Pelabuhan Klang, Selangor",
+      "latitude": 3.0092878,
+      "longitude": 101.4026149,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Bahasa Malaysia",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Also celebrated in Tamil",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Anthony",
+      "address": "5, Jalan Robertson, Bukit Bintang, 50150 Kuala Lumpur",
+      "latitude": 3.1437268,
+      "longitude": 101.7035753,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:15",
+          "mass_type": "Sunday Mass",
+          "language": "Burmese",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Burmese Mass",
+          "language": "Burmese",
+          "notes": "1st Sunday only",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Novena Mass",
+          "language": "English",
+          "notes": "Novena to St. Anthony followed by Mass",
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "8:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "8:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "8:00 am on public holidays",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "First Friday Holy Hour Mass",
+          "language": "English",
+          "notes": "1st Friday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "8:00 am on public holidays",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Francis of Assisi, Cheras",
+      "address": "7th Miles, Jalan Cheras, 43200 Cheras, Selangor",
+      "latitude": 3.0794485,
+      "longitude": 101.7514066,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Adoration at 9:00 am",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 5:30 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Ignatius, PJ",
+      "address": "2, Jalan SS 25/23, Taman Plaza, 47301 Petaling Jaya, Selangor",
+      "latitude": 3.116139,
+      "longitude": 101.6221639,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "06:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "1st Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Joseph, Sentul",
+      "address": "Jalan Sentul, Sentul, 51000 Kuala Lumpur",
+      "latitude": 3.1858932,
+      "longitude": 101.690987,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:00",
+          "mass_type": "Burmese Mass",
+          "language": "Burmese",
+          "notes": "2nd & 4th Sunday only",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Jude, Rawang",
+      "address": "Jalan Lim Kak, Bandar Baru Rawang, 48000 Rawang, Selangor",
+      "latitude": 3.3232865,
+      "longitude": 101.5779819,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Malay",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 5:30 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Paul the Apostle, KKB",
+      "address": "Jalan Rasathurai, 44000 Kuala Kubu Bharu, Selangor",
+      "latitude": 3.5649381,
+      "longitude": 101.6611381,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Chapel Mass — Batang Kali",
+          "language": "English",
+          "notes": "2nd & 4th Thursday of the month only, at Batang Kali",
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "This parish has no separate Sunday Mass",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Paul the Hermit, Bestari Jaya",
+      "address": "Pekan Batang Berjuntai, 45000 Bestari Jaya, Selangor",
+      "latitude": 3.3754222,
+      "longitude": 101.4057231,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Theresa, Nilai",
+      "address": "Lot 2850, Jalan Besar, Pekan Nilai, 71800 Nilai, Negeri Sembilan",
+      "latitude": 2.802079,
+      "longitude": 101.7978085,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Thomas More, Subang Jaya",
+      "address": "12, Jalan TP 5, Taman Perindustrian UEP, 47600 Subang Jaya, Selangor",
+      "latitude": 3.0436429,
+      "longitude": 101.5620402,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:30",
+          "mass_type": "Sunday Mass",
+          "language": "Burmese",
+          "notes": "3rd Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "1st & 3rd Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Sts. Peter & Paul, Banting",
+      "address": "140, Jalan Kekwa, Taman Seri Telok Datok, 42700 Banting, Selangor",
+      "latitude": 2.8176369,
+      "longitude": 101.5183957,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "2nd Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Annunciation, Raub",
+      "address": "Jalan Cheroh Lama, 27600 Raub, Pahang",
+      "latitude": 3.7950465,
+      "longitude": 101.8560075,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Assumption, PJ",
+      "address": "70, Jalan Templer, 46050 Petaling Jaya, Selangor",
+      "latitude": 3.089067,
+      "longitude": 101.6522249,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Divine Mercy, Shah Alam",
+      "address": "26, Jalan Pemaju U1/15, Seksyen U1, 40150 Shah Alam, Selangor",
+      "latitude": 3.0950601,
+      "longitude": 101.5655279,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "2nd Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "3rd Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Good Shepherd, Setapak",
+      "address": "2, Jalan Ayer Puteh, Taman Ayer Panas, 53200 Kuala Lumpur",
+      "latitude": 3.1902862,
+      "longitude": 101.7119043,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:45",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Family, Kajang",
+      "address": "11, Jalan Gereja, Bandar Kajang, 43000 Kajang, Selangor",
+      "latitude": 2.9884795,
+      "longitude": 101.7905784,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Chapel Mass — St. Anne, Semenyih",
+          "language": "Tamil",
+          "notes": "3rd Sunday of the month only, at St. Anne Chapel, Semenyih",
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:30 pm",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Chapel Mass — St Anthony, Serdang",
+          "language": "Tamil",
+          "notes": "1st Saturday of the month only, at St Anthony Chapel, Serdang",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Chapel Mass — St Anne, UPM Campus Ministry",
+          "language": "English",
+          "notes": "Every Saturday, at St Anne Chapel, UPM Campus Ministry, Serdang",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Redeemer, Klang",
+      "address": "Persiaran Rajawali, Kawasan 17, 41150 Klang, Selangor",
+      "latitude": 3.062183,
+      "longitude": 101.4626877,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "1st Sunday of the month only",
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Rosary",
+      "address": "10, Jalan Tun Sambanthan, 50470 Kuala Lumpur",
+      "latitude": 3.1365916,
+      "longitude": 101.6930745,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "4th Friday of the month only, except during Lent",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Immaculate Conception BVM, Port Dickson",
+      "address": "Lot 842, Batu 1, Jalan Seremban, Kampung Bahasa Kapor, 71000 Port Dickson, Negeri Sembilan",
+      "latitude": 2.5259587,
+      "longitude": 101.7929389,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Risen Christ",
+      "address": "18, Jalan Sungkai, Taman Rainbow, 51100 Kuala Lumpur",
+      "latitude": 3.192805,
+      "longitude": 101.6822862,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Also celebrated in Malay; preceded by Lauds at 8:00 am",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 5:30 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Sacred Heart of Jesus",
+      "address": "152, Jalan Peel, Maluri, 55100 Kuala Lumpur",
+      "latitude": 3.1298721,
+      "longitude": 101.7244714,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Sacred Heart Chaplet at 6:30 pm",
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": "Also in Bahasa Malaysia; preceded by Rosary & Novena to Our Mother of Perpetual Help at 5:00 pm",
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Sacred Heart, Bentong",
+      "address": "c/o SMJK Katholik Bentong, Jalan Utama Bentong Makmur, 28700 Bentong, Pahang",
+      "latitude": 3.5194453,
+      "longitude": 101.914343,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Visitation, Seremban",
+      "address": "85A, Jalan Yam Tuan, Bandar Seremban, 70000 Seremban, Negeri Sembilan",
+      "latitude": 2.7254861,
+      "longitude": 101.940977,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null
+        }
+      ]
+    }
+  ],
+  "unassigned_timings": []
+}
