@@ -30,6 +30,7 @@ def make_timing(data, church_id):
         language=data["language"],
         notes=data.get("notes"),
         date=date.fromisoformat(data["date"]) if data.get("date") else None,
+        weeks=data.get("weeks"),
     )
 
 

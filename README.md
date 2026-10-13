@@ -20,6 +20,19 @@ venv/Scripts/python.exe -m unittest discover tests
 
 Typing an area uses, in order: towns already in church addresses (instant, no network), a cached result, then OpenStreetMap Nominatim (throttled to 1 request/second, results cached). If Nominatim is down the page says so instead of reporting "place not found". Set `GEOCODER_USER_AGENT` to identify your site to Nominatim (e.g. include a contact email); if traffic grows beyond their usage policy, swap in a paid geocoder inside `geocoding.py`.
 
+## Monthly schedules ("1st Sunday only")
+
+Each timing has an optional `weeks` field (the admin form shows it as "Which weeks of the month" tick-boxes). Empty means every week; `1,3` means the 1st and 3rd occurrence of that weekday in a month. The "next Mass" calculation honours it, so a 1st-Sunday Mass is not offered on the 3rd Sunday.
+
+The column is added to an existing database automatically on startup (`ensure_schema()` in `app.py`). To fill it in from restrictions already written in notes (e.g. "1st & 3rd Sunday only"):
+
+```bash
+python scripts/backfill_weeks.py          # preview
+python scripts/backfill_weeks.py --apply  # save
+```
+
+Public holidays are not modelled; notes such as "8:00 am on public holidays" are shown as text only.
+
 ## Data backup and restore
 
 All churches and Mass timings are backed up in `data/churches.json`.

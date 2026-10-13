@@ -30,6 +30,7 @@ def timing_to_dict(t):
         "language": t.language,
         "notes": t.notes,
         "date": t.date.isoformat() if t.date else None,
+        "weeks": t.weeks,
     }
 
 

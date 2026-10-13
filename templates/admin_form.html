@@ -21,6 +21,19 @@
       <input type="date" id="date" name="date"
              value="{{ timing.date.strftime('%Y-%m-%d') if timing and timing.date else '' }}">
     </div>
+    {% set chosen_weeks = timing.weeks.split(',') if timing and timing.weeks else [] %}
+    <div class="field">
+      <label>Which weeks of the month <span class="optional">(optional)</span></label>
+      <div class="week-options">
+        {% for number, label in ordinals.items() %}
+          <label class="week-option">
+            <input type="checkbox" name="weeks" value="{{ number }}" {% if number|string in chosen_weeks %}checked{% endif %}>
+            {{ label }}
+          </label>
+        {% endfor %}
+      </div>
+      <span class="field-hint">Leave all unticked if this Mass happens every week. The day above is the weekday it falls on, e.g. tick 1st and 3rd for the 1st and 3rd Sunday.</span>
+    </div>
     <div class="field">
       <label for="mass_type">Type</label>
       <input type="text" id="mass_type" name="mass_type" placeholder="e.g. Regular Mass, Vigil, Feast Day"

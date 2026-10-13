@@ -16,6 +16,7 @@
           <th>Day</th>
           <th>Date</th>
           <th>Time</th>
+          <th>Weeks</th>
           <th>Type</th>
           <th>Language</th>
           <th>Church</th>
@@ -29,6 +30,7 @@
             <td>{{ t.day_of_week }}</td>
             <td>{{ t.date.strftime('%d %b %Y') if t.date else '' }}</td>
             <td>{{ t.time.strftime('%I:%M %p').lstrip('0') }}</td>
+            <td>{{ t.weeks_label or 'Every week' }}</td>
             <td>{{ t.mass_type }}</td>
             <td>{{ t.language }}</td>
             <td>{{ t.church.name if t.church else '' }}</td>

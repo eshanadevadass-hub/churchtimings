@@ -4,11 +4,13 @@ from datetime import datetime
 from functools import wraps
 
 from flask import Flask, render_template, request, redirect, url_for, session, flash
+from sqlalchemy import inspect, text
 
 from geo import haversine_km
 from geocoding import GeocodeUnavailable, geocode
 from models import db, MassTiming, Church, DAYS_OF_WEEK
 from scheduling import next_mass, now_local, format_relative
+from weeks import ORDINALS, normalize_weeks
 
 CHURCH = {
     "name": os.environ.get("CHURCH_NAME", "Cathedral of St. John the Evangelist"),
@@ -21,6 +23,27 @@ LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
+
+
+def ensure_schema():
+    """Add columns introduced after a database was first created.
+
+    db.create_all() only creates missing tables, never missing columns. Each
+    addition here is a nullable column, so it is safe for older code to run
+    against the upgraded database.
+    """
+    def has_weeks_column():
+        return "weeks" in {c["name"] for c in inspect(db.engine).get_columns("mass_timing")}
+
+    if has_weeks_column():
+        return
+    try:
+        with db.engine.begin() as conn:
+            conn.execute(text("ALTER TABLE mass_timing ADD COLUMN weeks VARCHAR(20)"))
+    except Exception:
+        # Another worker may have added it between our check and our ALTER.
+        if not has_weeks_column():
+            raise
 
 
 def weekly_schedule(timings):
@@ -68,6 +91,7 @@ def create_app():
     db.init_app(app)
     with app.app_context():
         db.create_all()
+        ensure_schema()
 
     register_routes(app)
     return app
@@ -200,6 +224,7 @@ def register_routes(app):
             timing=None,
             days=DAYS_OF_WEEK,
             languages=LANGUAGES,
+            ordinals=ORDINALS,
             churches=Church.query.order_by(Church.name).all(),
             church=CHURCH,
         )
@@ -216,6 +241,7 @@ def register_routes(app):
             timing=timing,
             days=DAYS_OF_WEEK,
             languages=LANGUAGES,
+            ordinals=ORDINALS,
             churches=Church.query.order_by(Church.name).all(),
             church=CHURCH,
         )
@@ -270,6 +296,7 @@ def _save_timing(timing: MassTiming):
     timing.notes = request.form.get("notes", "").strip() or None
     date_str = request.form.get("date", "").strip()
     timing.date = datetime.strptime(date_str, "%Y-%m-%d").date() if date_str else None
+    timing.weeks = normalize_weeks(request.form.getlist("weeks"))
     db.session.add(timing)
     db.session.commit()
 

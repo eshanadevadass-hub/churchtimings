@@ -317,6 +317,26 @@ button:hover,
   text-decoration: none;
 }
 
+.week-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.week-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.field .field-hint {
+  margin: 0;
+}
+
 .field-hint {
   color: var(--color-text-muted);
   font-size: 0.8rem;

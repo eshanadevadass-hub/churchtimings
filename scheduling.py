@@ -2,12 +2,21 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from models import DAYS_OF_WEEK
+from weeks import nth_in_month, parse_weeks
 
 LOCAL_TZ = ZoneInfo("Asia/Kuala_Lumpur")
+
+# A "5th Sunday only" Mass can be several months away, so look well ahead.
+MAX_WEEKS_AHEAD = 26
 
 
 def now_local():
     return datetime.now(LOCAL_TZ)
+
+
+def _runs_on(timing, day):
+    allowed = parse_weeks(getattr(timing, "weeks", None))
+    return allowed is None or nth_in_month(day) in allowed
 
 
 def _occurrence_for_mode(timing, now, when):
@@ -28,16 +37,20 @@ def _occurrence_for_mode(timing, now, when):
         if day_index != today_index:
             return None
         occurrence = datetime.combine(now.date(), timing.time, tzinfo=now.tzinfo)
-        return occurrence if occurrence >= now else None
+        if occurrence < now or not _runs_on(timing, occurrence.date()):
+            return None
+        return occurrence
 
     if when != "any" and timing.day_of_week != when:
         return None
 
-    days_ahead = (day_index - today_index) % 7
-    occurrence = datetime.combine(now.date() + timedelta(days=days_ahead), timing.time, tzinfo=now.tzinfo)
-    if occurrence < now:
-        occurrence += timedelta(days=7)
-    return occurrence
+    candidate = now.date() + timedelta(days=(day_index - today_index) % 7)
+    for _ in range(MAX_WEEKS_AHEAD):
+        occurrence = datetime.combine(candidate, timing.time, tzinfo=now.tzinfo)
+        if occurrence >= now and _runs_on(timing, candidate):
+            return occurrence
+        candidate += timedelta(days=7)
+    return None
 
 
 def next_mass(timings, now=None, language=None, when="any"):
