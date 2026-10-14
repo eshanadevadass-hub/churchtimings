@@ -68,6 +68,15 @@ def local_area_coords(query, centroids):
     return None
 
 
+def format_accuracy(meters):
+    """Describe a browser-reported location accuracy, e.g. "±35 m" or "±12.4 km"."""
+    if meters is None or meters < 0:
+        return None
+    if meters < 1000:
+        return f"±{round(meters)} m"
+    return f"±{meters / 1000:.1f} km"
+
+
 def create_app():
     app = Flask(__name__, instance_relative_config=True)
     os.makedirs(app.instance_path, exist_ok=True)
@@ -92,6 +101,7 @@ def register_routes(app):
     def nearby():
         lat = request.args.get("lat", type=float)
         lng = request.args.get("lng", type=float)
+        accuracy_m = request.args.get("acc", type=float)
         place_query = request.args.get("q", "").strip()
         show_all = request.args.get("all") == "1"
         language = request.args.get("language", "").strip()
@@ -156,6 +166,8 @@ def register_routes(app):
             total_count=total_count,
             lat=lat,
             lng=lng,
+            accuracy_m=accuracy_m,
+            accuracy_label=format_accuracy(accuracy_m),
             place_query=place_query,
             geocode_error=geocode_error,
             areas=sorted(centroids),
