@@ -112,6 +112,10 @@ def register_routes(app):
             when = "any"
         church_id = request.args.get("church_id", "").strip()
 
+        # Distances only mean something when they are measured from the user's own
+        # position. An area search measures from the area's centre, so no distance is shown.
+        show_distance = lat is not None and lng is not None and not place_query
+
         centroids = area_centroids()
 
         geocode_error = None
@@ -164,6 +168,7 @@ def register_routes(app):
             "nearby.html",
             results=results,
             has_location=has_location,
+            show_distance=show_distance,
             show_all=show_all,
             total_count=total_count,
             lat=lat,

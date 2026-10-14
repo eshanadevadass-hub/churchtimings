@@ -77,7 +77,7 @@
           <section class="church-card">
             <div class="church-card-header">
               <h2>{{ r.church.name }}</h2>
-              {% if r.distance_km is not none %}
+              {% if show_distance and r.distance_km is not none %}
                 <span class="distance-tag">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km</span>
               {% endif %}
             </div>
