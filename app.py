@@ -83,15 +83,6 @@ def normalize_db_url(url):
     return url
 
 
-def format_accuracy(meters):
-    """Describe a browser-reported location accuracy, e.g. "±35 m" or "±12.4 km"."""
-    if meters is None or meters < 0:
-        return None
-    if meters < 1000:
-        return f"±{round(meters)} m"
-    return f"±{meters / 1000:.1f} km"
-
-
 def create_app():
     app = Flask(__name__, instance_relative_config=True)
     os.makedirs(app.instance_path, exist_ok=True)
@@ -118,7 +109,6 @@ def register_routes(app):
         place_query = request.args.get("q", "").strip()
         user_lat = request.args.get("ulat", type=float)
         user_lng = request.args.get("ulng", type=float)
-        accuracy_m = request.args.get("acc", type=float)
         show_all = request.args.get("all") == "1"
         language = request.args.get("language", "").strip()
         when = request.args.get("when", "any").strip()
@@ -209,8 +199,6 @@ def register_routes(app):
             results=results,
             has_location=has_location,
             show_distance=user_pos is not None,
-            accuracy_m=accuracy_m,
-            accuracy_label=format_accuracy(accuracy_m),
             pos_lat=user_pos[0] if user_pos else None,
             pos_lng=user_pos[1] if user_pos else None,
             user_lat=user_pos[0] if user_pos and place_query else None,

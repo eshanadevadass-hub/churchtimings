@@ -493,19 +493,6 @@ button:hover,
   font-size: 1.1rem;
 }
 
-.location-note {
-  margin: 10px 0 0;
-  color: var(--color-text-muted);
-  font-size: 0.85rem;
-}
-
-.location-warning {
-  display: block;
-  margin-top: 4px;
-  color: var(--color-danger);
-  font-weight: 600;
-}
-
 .area-hint {
   margin: -4px 0 14px;
   color: var(--color-text-muted);
