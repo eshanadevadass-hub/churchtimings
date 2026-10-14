@@ -105,6 +105,8 @@ def register_routes(app):
         lat = request.args.get("lat", type=float)
         lng = request.args.get("lng", type=float)
         place_query = request.args.get("q", "").strip()
+        user_lat = request.args.get("ulat", type=float)
+        user_lng = request.args.get("ulng", type=float)
         show_all = request.args.get("all") == "1"
         language = request.args.get("language", "").strip()
         when = request.args.get("when", "any").strip()
@@ -112,9 +114,13 @@ def register_routes(app):
             when = "any"
         church_id = request.args.get("church_id", "").strip()
 
-        # Distances only mean something when they are measured from the user's own
-        # position. An area search measures from the area's centre, so no distance is shown.
-        show_distance = lat is not None and lng is not None and not place_query
+        # Distances are only shown when measured from the user's own position, never from
+        # an area's centre. During an area search the user's position travels separately
+        # (ulat/ulng) and only affects the distance shown, not which churches are listed.
+        if place_query:
+            user_pos = (user_lat, user_lng) if user_lat is not None and user_lng is not None else None
+        else:
+            user_pos = (lat, lng) if lat is not None and lng is not None else None
 
         centroids = area_centroids()
 
@@ -144,12 +150,14 @@ def register_routes(app):
             churches = [c for c in churches if c.id == int(church_id)]
         results = []
         for c in churches:
-            distance = haversine_km(lat, lng, c.latitude, c.longitude) if has_location else None
+            distance = haversine_km(*user_pos, c.latitude, c.longitude) if user_pos else None
+            order_km = haversine_km(lat, lng, c.latitude, c.longitude) if has_location else None
             next_at, next_timing = next_mass(c.timings, now, language=language or None, when=when)
             results.append(
                 {
                     "church": c,
                     "distance_km": distance,
+                    "order_km": order_km,
                     "next_at": next_at,
                     "next_timing": next_timing,
                     "next_label": format_relative(next_at, now),
@@ -159,7 +167,7 @@ def register_routes(app):
             )
         results = [r for r in results if r["next_timing"] is not None]
         if has_location:
-            results.sort(key=lambda r: r["distance_km"])
+            results.sort(key=lambda r: r["order_km"])
         total_count = len(results)
         if has_location and not show_all:
             results = results[:3]
@@ -168,8 +176,12 @@ def register_routes(app):
             "nearby.html",
             results=results,
             has_location=has_location,
-            show_distance=show_distance,
-            auto_locate=not has_location and not place_query,
+            show_distance=user_pos is not None,
+            pos_lat=user_pos[0] if user_pos else None,
+            pos_lng=user_pos[1] if user_pos else None,
+            user_lat=user_pos[0] if user_pos and place_query else None,
+            user_lng=user_pos[1] if user_pos and place_query else None,
+            auto_locate=user_pos is None,
             show_all=show_all,
             total_count=total_count,
             lat=lat,

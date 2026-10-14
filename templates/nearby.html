@@ -13,6 +13,7 @@
   <form class="place-search-form" method="get" action="{{ url_for('nearby') }}">
     <div class="search-input-wrap">
       <button type="submit" class="search-icon-btn" aria-label="Search">&#128269;</button>
+      {% if pos_lat is not none %}<input type="hidden" name="ulat" value="{{ pos_lat }}"><input type="hidden" name="ulng" value="{{ pos_lng }}">{% endif %}
       <input type="text" name="q" list="area-list" placeholder="e.g. Kuala Lumpur" value="{{ place_query }}" autocomplete="off">
       <datalist id="area-list">
         {% for area in areas %}
@@ -27,6 +28,7 @@
     {% if lat is not none %}<input type="hidden" name="lat" value="{{ lat }}">{% endif %}
     {% if lng is not none %}<input type="hidden" name="lng" value="{{ lng }}">{% endif %}
     {% if place_query %}<input type="hidden" name="q" value="{{ place_query }}">{% endif %}
+    {% if user_lat is not none %}<input type="hidden" name="ulat" value="{{ user_lat }}"><input type="hidden" name="ulng" value="{{ user_lng }}">{% endif %}
     {% if show_all %}<input type="hidden" name="all" value="1">{% endif %}
 
     <div class="filter-row">
@@ -70,7 +72,11 @@
       {% endif %}
     </div>
     {% if place_query and has_location %}
-      <p class="area-hint">Showing the churches nearest {{ place_query }}. Press <strong>Use my location</strong> to see how far each one is from you.</p>
+      {% if show_distance %}
+        <p class="area-hint">Showing the churches nearest {{ place_query }}. Distances are from your location.</p>
+      {% else %}
+        <p class="area-hint">Showing the churches nearest {{ place_query }}. Press <strong>Use my location</strong> to see how far each one is from you.</p>
+      {% endif %}
     {% endif %}
 
     <div id="list-view">
@@ -128,11 +134,11 @@
         {% if has_location %}
           {% if not show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, all=1) }}">Show all {{ total_count }}</a>
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, all=1) }}">Show all {{ total_count }}</a>
             </div>
           {% elif show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None) }}">Show top 3</a>
+              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None) }}">Show top 3</a>
             </div>
           {% endif %}
         {% endif %}
@@ -174,8 +180,20 @@
         navigator.geolocation.getCurrentPosition(
           function (position) {
             var params = new URLSearchParams();
+            {% if place_query %}
+            if (silent) {
+              // Keep the area search; the position only drives the distances shown.
+              params.set("q", {{ place_query|tojson }});
+              params.set("ulat", position.coords.latitude);
+              params.set("ulng", position.coords.longitude);
+            } else {
+              params.set("lat", position.coords.latitude);
+              params.set("lng", position.coords.longitude);
+            }
+            {% else %}
             params.set("lat", position.coords.latitude);
             params.set("lng", position.coords.longitude);
+            {% endif %}
             {% if selected_language %}params.set("language", {{ selected_language|tojson }});{% endif %}
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
@@ -192,7 +210,7 @@
 
       {% if auto_locate %}
       // If the visitor has already allowed location for this site, use it without needing a click.
-      // Only runs when the page has no location yet and no area search, so it cannot loop.
+      // Only runs while the page does not yet have the user's position, so it cannot loop.
       if (navigator.permissions && navigator.permissions.query) {
         navigator.permissions.query({ name: "geolocation" }).then(function (result) {
           if (result.state === "granted") locate(true);
