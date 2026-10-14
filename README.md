@@ -20,6 +20,10 @@ venv/Scripts/python.exe -m unittest discover tests
 
 Typing an area uses, in order: towns already in church addresses (instant, no network), a cached result, then OpenStreetMap Nominatim (throttled to 1 request/second, results cached). If Nominatim is down the page says so instead of reporting "place not found". Set `GEOCODER_USER_AGENT` to identify your site to Nominatim (e.g. include a contact email); if traffic grows beyond their usage policy, swap in a paid geocoder inside `geocoding.py`.
 
+## Distances
+
+Distances are road distances, from the user's own position (never from the centre of a searched area). They come from the public OSRM routing server (`routing.py`), one request per page covering the churches shown, cached for an hour per ~100 m of position. If it is slow or down the page shows the straight-line distance instead, labelled "in a straight line". Set `OSRM_URL` to use your own OSRM server; the public one has fair-use limits, so replace it if traffic grows.
+
 ## Monthly schedules ("1st Sunday only")
 
 Each timing has an optional `weeks` field (a `weeks` value such as `"1,3"` in `data/churches.json`). Empty means every week; `1,3` means the 1st and 3rd occurrence of that weekday in a month. The "next Mass" calculation honours it, so a 1st-Sunday Mass is not offered on the 3rd Sunday.

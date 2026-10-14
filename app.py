@@ -8,10 +8,12 @@ from sqlalchemy import inspect, text
 from geo import haversine_km
 from geocoding import GeocodeUnavailable, geocode
 from models import db, Church, DAYS_OF_WEEK
+from routing import driving_distances_km
 from scheduling import next_mass, now_local, format_relative
 
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
+ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
 
@@ -157,6 +159,7 @@ def register_routes(app):
                 {
                     "church": c,
                     "distance_km": distance,
+                    "distance_kind": "straight" if distance is not None else None,
                     "order_km": order_km,
                     "next_at": next_at,
                     "next_timing": next_timing,
@@ -169,8 +172,27 @@ def register_routes(app):
         if has_location:
             results.sort(key=lambda r: r["order_km"])
         total_count = len(results)
-        if has_location and not show_all:
-            results = results[:3]
+        limit = 3 if has_location and not show_all else None
+
+        # Swap the straight-line figure for the road distance when routing answers; any
+        # failure keeps the straight line. Straight-line order picks the candidates, then
+        # (when measuring from the user, not an area) road distance decides the final order,
+        # so a church across a river or highway doesn't beat one that is quicker to reach.
+        if user_pos and results:
+            if limit is None:
+                pool = results
+            else:
+                pool = results[:ROAD_CANDIDATES if not place_query else limit]
+            road_km = driving_distances_km(user_pos, [(r["church"].latitude, r["church"].longitude) for r in pool])
+            if road_km:
+                for r, km in zip(pool, road_km):
+                    if km is not None:
+                        r["distance_km"], r["distance_kind"] = km, "drive"
+            if not place_query and road_km:
+                pool.sort(key=lambda r: r["distance_km"])
+            results = pool
+        if limit is not None:
+            results = results[:limit]
 
         return render_template(
             "nearby.html",
