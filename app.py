@@ -169,6 +169,7 @@ def register_routes(app):
             results=results,
             has_location=has_location,
             show_distance=show_distance,
+            auto_locate=not has_location and not place_query,
             show_all=show_all,
             total_count=total_count,
             lat=lat,

@@ -69,6 +69,9 @@
         <h2>All churches</h2>
       {% endif %}
     </div>
+    {% if place_query and has_location %}
+      <p class="area-hint">Showing the churches nearest {{ place_query }}. Press <strong>Use my location</strong> to see how far each one is from you.</p>
+    {% endif %}
 
     <div id="list-view">
       {% if results %}
@@ -161,29 +164,41 @@
         status.textContent = message;
       }
 
-      btn.addEventListener("click", function () {
+      // silent=true: used for the automatic attempt, so failures show no message.
+      function locate(silent) {
         if (!("geolocation" in navigator)) {
-          showStatus("Your browser doesn't support location.");
+          if (!silent) showStatus("Your browser doesn't support location.");
           return;
         }
-        showStatus("Getting your location...");
+        if (!silent) showStatus("Getting your location...");
         navigator.geolocation.getCurrentPosition(
           function (position) {
-            var lat = position.coords.latitude;
-            var lng = position.coords.longitude;
             var params = new URLSearchParams();
-            params.set("lat", lat);
-            params.set("lng", lng);
+            params.set("lat", position.coords.latitude);
+            params.set("lng", position.coords.longitude);
             {% if selected_language %}params.set("language", {{ selected_language|tojson }});{% endif %}
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
+            {% if show_all %}params.set("all", "1");{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {
-            showStatus("Couldn't get your location. Please allow location access and try again.");
+            if (!silent) showStatus("Couldn't get your location. Please allow location access and try again.");
           }
         );
-      });
+      }
+
+      btn.addEventListener("click", function () { locate(false); });
+
+      {% if auto_locate %}
+      // If the visitor has already allowed location for this site, use it without needing a click.
+      // Only runs when the page has no location yet and no area search, so it cannot loop.
+      if (navigator.permissions && navigator.permissions.query) {
+        navigator.permissions.query({ name: "geolocation" }).then(function (result) {
+          if (result.state === "granted") locate(true);
+        }).catch(function () {});
+      }
+      {% endif %}
 
       // Live countdown
       function updateCountdowns() {
