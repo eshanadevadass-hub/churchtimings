@@ -68,13 +68,25 @@ def local_area_coords(query, centroids):
     return None
 
 
+def normalize_db_url(url):
+    """Make a Postgres URL name the psycopg2 driver explicitly.
+
+    Render hands out "postgres://" or "postgresql://" URLs. Newer SQLAlchemy
+    treats a bare "postgresql://" as the psycopg (v3) driver, which we don't
+    install, so the app would crash at startup.
+    """
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg2://" + url[len(prefix):]
+    return url
+
+
 def create_app():
     app = Flask(__name__, instance_relative_config=True)
     os.makedirs(app.instance_path, exist_ok=True)
     db_path = os.path.join(app.instance_path, "masses.db")
     db_url = os.environ.get("DATABASE_URL", f"sqlite:///{db_path}")
-    if db_url.startswith("postgres://"):
-        db_url = db_url.replace("postgres://", "postgresql://", 1)
+    db_url = normalize_db_url(db_url)
     app.config["SQLALCHEMY_DATABASE_URI"] = db_url
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
