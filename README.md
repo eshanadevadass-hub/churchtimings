@@ -22,7 +22,7 @@ Typing an area uses, in order: towns already in church addresses (instant, no ne
 
 ## Monthly schedules ("1st Sunday only")
 
-Each timing has an optional `weeks` field (the admin form shows it as "Which weeks of the month" tick-boxes). Empty means every week; `1,3` means the 1st and 3rd occurrence of that weekday in a month. The "next Mass" calculation honours it, so a 1st-Sunday Mass is not offered on the 3rd Sunday.
+Each timing has an optional `weeks` field (a `weeks` value such as `"1,3"` in `data/churches.json`). Empty means every week; `1,3` means the 1st and 3rd occurrence of that weekday in a month. The "next Mass" calculation honours it, so a 1st-Sunday Mass is not offered on the 3rd Sunday.
 
 The column is added to an existing database automatically on startup (`ensure_schema()` in `app.py`). To fill it in from restrictions already written in notes (e.g. "1st & 3rd Sunday only"):
 
@@ -52,7 +52,16 @@ python scripts/import_data.py --replace
 
 Re-export and commit `data/churches.json` after any meaningful data change, so the repo always holds a current copy.
 
+## Updating churches and Mass times
+
+There is no admin page. To change data:
+
+1. Edit `data/churches.json` (add or change a church, or its `timings`).
+2. Test locally: `python scripts/import_data.py --replace` (loads it into local SQLite), then run the app.
+3. Commit the change on `dev`. When released to `main`, apply it to the live database deliberately by running `python scripts/import_data.py --replace` with `DATABASE_URL` pointing at it. This replaces all live data with the file's contents.
+
 ## Deployment notes
 
 - Render deploys the `main` branch automatically. Do day-to-day work on `dev`.
+- The environment variables `ADMIN_PASSWORD`, `SECRET_KEY` and `CHURCH_NAME` are no longer used and can be removed from Render. `DATABASE_URL` is still required.
 - Render's free Postgres database expires 30 days after it is created. Before that happens, create a new database, point `DATABASE_URL` at it, and run `python scripts/import_data.py` against it.

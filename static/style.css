@@ -114,9 +114,6 @@ main.container {
 }
 
 /* Flash messages */
-.flash-list {
-  margin-bottom: 20px;
-}
 
 .flash {
   padding: 10px 14px;
@@ -131,29 +128,11 @@ main.container {
   border: 1px solid #f2c6c0;
 }
 
-.flash-success {
-  background: #e8f3e9;
-  color: var(--color-success);
-  border: 1px solid #c8e2cb;
-}
-
 /* Forms (shared) */
-form .field {
-  margin-bottom: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
 
 form label {
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--color-text-muted);
-}
-
-form .optional {
-  font-weight: normal;
-  text-transform: none;
   color: var(--color-text-muted);
 }
 
@@ -197,21 +176,6 @@ button:hover,
   color: #fff;
 }
 
-.link-button {
-  background: none;
-  border: none;
-  padding: 0;
-  color: var(--color-danger);
-  cursor: pointer;
-  font-size: 0.9rem;
-  text-decoration: underline;
-}
-
-.link-button:hover {
-  background: none;
-  color: #7a241b;
-}
-
 .clear-link {
   align-self: center;
   color: var(--color-text-muted);
@@ -239,69 +203,6 @@ button:hover,
   padding: 24px 0;
 }
 
-/* Admin */
-.admin-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 20px;
-}
-
-.admin-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.admin-table th,
-.admin-table td {
-  text-align: left;
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--color-border);
-  font-size: 0.9rem;
-}
-
-.admin-table th {
-  background: #e9f2ef;
-  color: var(--color-text-muted);
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-}
-
-.admin-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.admin-actions {
-  display: flex;
-  gap: 12px;
-  white-space: nowrap;
-}
-
-.admin-actions form {
-  display: inline;
-}
-
-.admin-form,
-.admin-login-form {
-  max-width: 420px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: var(--shadow);
-}
-
-.admin-header-actions {
-  display: flex;
-  gap: 12px;
-}
-
 .button-outline {
   display: inline-block;
   padding: 9px 18px;
@@ -317,48 +218,7 @@ button:hover,
   text-decoration: none;
 }
 
-.week-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-}
-
-.week-option {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.9rem;
-  font-weight: 400;
-  color: var(--color-text);
-  cursor: pointer;
-}
-
-.field .field-hint {
-  margin: 0;
-}
-
-.field-hint {
-  color: var(--color-text-muted);
-  font-size: 0.8rem;
-  margin: -8px 0 14px;
-}
-
 /* Nearby / Find Mass Near Me */
-.locate-box {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: 20px;
-  margin-bottom: 24px;
-  box-shadow: var(--shadow);
-}
-
-.locate-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-}
 
 .locate-status {
   margin: 12px 0 0;
@@ -668,22 +528,6 @@ button:hover,
     flex-direction: column;
     gap: 8px;
     align-items: flex-start;
-  }
-
-  .admin-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .admin-table {
-    display: block;
-    overflow-x: auto;
-  }
-
-  .admin-header-actions {
-    flex-direction: column;
-    align-items: stretch;
   }
 
   .filter-row {
