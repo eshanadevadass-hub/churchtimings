@@ -87,7 +87,7 @@
             <div class="church-card-header">
               <h2>{{ r.church.name }}</h2>
               {% if show_distance and r.distance_km is not none %}
-                <span class="distance-tag" title="{{ 'Driving distance' if r.distance_kind == 'drive' else 'Straight-line distance; the driving distance is longer' }}">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km{% if r.distance_kind == 'drive' %} by road{% else %} in a straight line{% endif %}</span>
+                <span class="distance-tag" title="{{ 'Driving distance' if r.distance_kind == 'drive' else 'Straight-line distance; the driving distance is longer' }}">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km{% if r.distance_kind != 'drive' %} in a straight line{% endif %}</span>
               {% endif %}
             </div>
             {% if r.church.address %}
