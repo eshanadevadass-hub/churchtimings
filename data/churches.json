@@ -192,7 +192,7 @@
         },
         {
           "day_of_week": "Tuesday",
-          "time": "07:00",
+          "time": "19:00",
           "mass_type": "Weekday Mass",
           "language": "English",
           "notes": null,
@@ -201,7 +201,7 @@
         },
         {
           "day_of_week": "Wednesday",
-          "time": "07:00",
+          "time": "19:00",
           "mass_type": "Weekday Mass",
           "language": "English",
           "notes": null,
@@ -210,7 +210,7 @@
         },
         {
           "day_of_week": "Thursday",
-          "time": "07:00",
+          "time": "19:00",
           "mass_type": "Weekday Mass",
           "language": "English",
           "notes": null,
@@ -219,7 +219,7 @@
         },
         {
           "day_of_week": "Friday",
-          "time": "07:00",
+          "time": "19:00",
           "mass_type": "Weekday Mass",
           "language": "English",
           "notes": null,
@@ -746,7 +746,7 @@
           "day_of_week": "Sunday",
           "time": "12:30",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Burmese",
           "notes": null,
           "date": null,
           "weeks": null
@@ -1084,7 +1084,7 @@
           "day_of_week": "Sunday",
           "time": "10:30",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -1158,7 +1158,7 @@
           "time": "08:00",
           "mass_type": "Sunday Mass",
           "language": "English",
-          "notes": "Also celebrated in Bajau",
+          "notes": "Also celebrated in Burmese",
           "date": null,
           "weeks": null
         },
@@ -1202,7 +1202,7 @@
           "day_of_week": "Saturday",
           "time": "17:00",
           "mass_type": "Sunday Vigil Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -1222,7 +1222,7 @@
           "time": "08:30",
           "mass_type": "Sunday Mass",
           "language": "English",
-          "notes": "Also celebrated in Bahasa Malaysia",
+          "notes": "Also celebrated in Burmese",
           "date": null,
           "weeks": null
         },
@@ -1748,7 +1748,7 @@
           "day_of_week": "Sunday",
           "time": "18:00",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -2215,7 +2215,7 @@
           "day_of_week": "Sunday",
           "time": "17:30",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": "2nd Sunday of the month only",
           "date": null,
           "weeks": "2"
@@ -2515,7 +2515,7 @@
           "day_of_week": "Sunday",
           "time": "08:15",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -2624,7 +2624,7 @@
           "day_of_week": "Sunday",
           "time": "11:00",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -2971,7 +2971,7 @@
           "day_of_week": "Sunday",
           "time": "11:30",
           "mass_type": "Sunday Mass",
-          "language": "Bahasa Malaysia",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
