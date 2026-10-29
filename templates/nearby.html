@@ -14,6 +14,7 @@
     <div class="search-input-wrap">
       <button type="submit" class="search-icon-btn" aria-label="Search">&#128269;</button>
       {% if pos_lat is not none %}<input type="hidden" name="ulat" value="{{ pos_lat }}"><input type="hidden" name="ulng" value="{{ pos_lng }}">{% endif %}
+      {% if selected_denomination %}<input type="hidden" name="denomination" value="{{ selected_denomination }}">{% endif %}
       <input type="text" name="q" list="area-list" placeholder="e.g. Kuala Lumpur" value="{{ place_query }}" autocomplete="off">
       <datalist id="area-list">
         {% for area in areas %}
@@ -28,6 +29,7 @@
     {% if lat is not none %}<input type="hidden" name="lat" value="{{ lat }}">{% endif %}
     {% if lng is not none %}<input type="hidden" name="lng" value="{{ lng }}">{% endif %}
     {% if place_query %}<input type="hidden" name="q" value="{{ place_query }}">{% endif %}
+    {% if selected_denomination %}<input type="hidden" name="denomination" value="{{ selected_denomination }}">{% endif %}
     {% if user_lat is not none %}<input type="hidden" name="ulat" value="{{ user_lat }}"><input type="hidden" name="ulng" value="{{ user_lng }}">{% endif %}
     {% if show_all %}<input type="hidden" name="all" value="1">{% endif %}
 
@@ -62,10 +64,14 @@
     <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
   </form>
 
+    {% if selected_denomination %}
+      <p class="denomination-note">Showing {{ selected_denomination }} churches only. <a href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when) }}">Show all denominations</a></p>
+    {% endif %}
+
     <div class="results-header-row">
       {% if has_location %}
         <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
-      {% elif selected_church_id or selected_language or selected_when != 'any' %}
+      {% elif selected_church_id or selected_language or selected_when != 'any' or selected_denomination %}
         <h2>{{ results|length }} matching church{{ '' if results|length == 1 else 'es' }}</h2>
       {% else %}
         <h2>All churches</h2>
@@ -134,17 +140,19 @@
         {% if has_location %}
           {% if not show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, all=1) }}">Show all {{ total_count }}</a>
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, denomination=selected_denomination or None, all=1) }}">Show all {{ total_count }}</a>
             </div>
           {% elif show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None) }}">Show top 3</a>
+              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, denomination=selected_denomination or None) }}">Show top 3</a>
             </div>
           {% endif %}
         {% endif %}
       {% else %}
         <p class="empty-state">
-          {% if selected_language or selected_when != 'any' or selected_church_id %}
+          {% if selected_denomination and not all_churches %}
+            No {{ selected_denomination }} churches have been added yet.
+          {% elif selected_language or selected_when != 'any' or selected_church_id %}
             No churches match your filters.
           {% else %}
             No churches have been added yet.
@@ -197,6 +205,7 @@
             {% if selected_language %}params.set("language", {{ selected_language|tojson }});{% endif %}
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
+            {% if selected_denomination %}params.set("denomination", {{ selected_denomination|tojson }});{% endif %}
             {% if show_all %}params.set("all", "1");{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },

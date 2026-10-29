@@ -97,6 +97,13 @@ h2 {
   color: var(--color-text-muted);
 }
 
+.site-header nav a.active {
+  color: var(--color-primary);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: 2px;
+}
+
 .site-header nav a:hover {
   color: var(--color-primary);
 }
@@ -491,6 +498,60 @@ button:hover,
   padding-bottom: 0;
   margin-bottom: 0;
   font-size: 1.1rem;
+}
+
+.denomination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.denomination-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.denomination-card h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 0;
+}
+
+.denomination-card.is-empty {
+  background: transparent;
+  box-shadow: none;
+}
+
+.denomination-count {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.denomination-soon {
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.denomination-card .button {
+  align-self: flex-start;
+}
+
+.denomination-all {
+  margin-top: 20px;
+}
+
+.denomination-note {
+  margin: 0 0 12px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
 }
 
 .area-hint {

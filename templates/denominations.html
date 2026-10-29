@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Denominations{% endblock %}
+{% block content %}
+  <h1>Denominations</h1>
+  <p class="subtitle">Choose a denomination to see its churches and when their next service starts.</p>
+
+  <div class="denomination-grid">
+    {% for name, count in denominations %}
+      <section class="denomination-card{% if not count %} is-empty{% endif %}">
+        <h2>{{ name }}</h2>
+        <p class="denomination-count">
+          {% if count %}{{ count }} church{{ '' if count == 1 else 'es' }}{% else %}No churches added yet{% endif %}
+        </p>
+        {% if count %}
+          <a class="button" href="{{ url_for('nearby', denomination=name) }}">See {{ name }} churches</a>
+        {% else %}
+          <span class="denomination-soon">Coming soon</span>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </div>
+
+  <p class="denomination-all"><a href="{{ url_for('nearby') }}">See all {{ total }} churches</a></p>
+{% endblock %}

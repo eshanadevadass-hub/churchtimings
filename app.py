@@ -11,6 +11,8 @@ from models import db, Church, DAYS_OF_WEEK
 from routing import driving_distances_km
 from scheduling import next_mass, now_local, format_relative
 
+DENOMINATIONS = ["Roman Catholic", "Anglican"]
+DEFAULT_DENOMINATION = "Roman Catholic"
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
@@ -18,25 +20,39 @@ ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when rankin
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
 
 
+# (table, column, SQL type and default). Each is nullable or has a default, so older
+# code keeps working against an upgraded database.
+SCHEMA_ADDITIONS = [
+    ("mass_timing", "weeks", "VARCHAR(20)"),
+    ("church", "denomination", "VARCHAR(60) DEFAULT 'Roman Catholic'"),
+]
+
+
 def ensure_schema():
     """Add columns introduced after a database was first created.
 
-    db.create_all() only creates missing tables, never missing columns. Each
-    addition here is a nullable column, so it is safe for older code to run
-    against the upgraded database.
+    db.create_all() only creates missing tables, never missing columns.
     """
-    def has_weeks_column():
-        return "weeks" in {c["name"] for c in inspect(db.engine).get_columns("mass_timing")}
+    def has_column(table, column):
+        return column in {c["name"] for c in inspect(db.engine).get_columns(table)}
 
-    if has_weeks_column():
-        return
-    try:
-        with db.engine.begin() as conn:
-            conn.execute(text("ALTER TABLE mass_timing ADD COLUMN weeks VARCHAR(20)"))
-    except Exception:
-        # Another worker may have added it between our check and our ALTER.
-        if not has_weeks_column():
-            raise
+    for table, column, ddl in SCHEMA_ADDITIONS:
+        if has_column(table, column):
+            continue
+        try:
+            with db.engine.begin() as conn:
+                conn.execute(text(f"ALTER TABLE {table} ADD COLUMN {column} {ddl}"))
+        except Exception:
+            # Another worker may have added it between our check and our ALTER.
+            if not has_column(table, column):
+                raise
+
+    # Rows created before the column existed (or inserted without it) are Roman Catholic.
+    with db.engine.begin() as conn:
+        conn.execute(
+            text("UPDATE church SET denomination = :d WHERE denomination IS NULL"),
+            {"d": DEFAULT_DENOMINATION},
+        )
 
 
 def weekly_schedule(timings):
@@ -119,6 +135,9 @@ def register_routes(app):
         if when not in WHEN_OPTIONS:
             when = "any"
         church_id = request.args.get("church_id", "").strip()
+        denomination = request.args.get("denomination", "").strip()
+        if denomination not in DENOMINATIONS:
+            denomination = ""
 
         # Distances are only shown when measured from the user's own position, never from
         # an area's centre. During an area search the user's position travels separately
@@ -151,6 +170,8 @@ def register_routes(app):
 
         now = now_local()
         all_churches = Church.query.order_by(Church.name).all()
+        if denomination:
+            all_churches = [c for c in all_churches if (c.denomination or DEFAULT_DENOMINATION) == denomination]
         churches = all_churches
         if church_id:
             churches = [c for c in churches if str(c.id) == church_id]
@@ -221,8 +242,23 @@ def register_routes(app):
             selected_language=language,
             selected_when=when,
             selected_church_id=church_id,
+            selected_denomination=denomination,
             schedules_updated=os.environ.get("SCHEDULES_UPDATED_LABEL", datetime.now().strftime("%B %Y")),
             feedback_email=os.environ.get("FEEDBACK_EMAIL") or os.environ.get("CHURCH_EMAIL", ""),
+        )
+
+
+    @app.route("/denominations")
+    def denominations():
+        counts = {name: 0 for name in DENOMINATIONS}
+        for (value,) in db.session.query(Church.denomination).all():
+            name = value or DEFAULT_DENOMINATION
+            if name in counts:
+                counts[name] += 1
+        return render_template(
+            "denominations.html",
+            denominations=[(name, counts[name]) for name in DENOMINATIONS],
+            total=sum(counts.values()),
         )
 
 

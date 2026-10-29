@@ -25,6 +25,7 @@ class Church(db.Model):
     longitude = db.Column(db.Float, nullable=False)
     phone = db.Column(db.String(50), nullable=True)
     website = db.Column(db.String(255), nullable=True)
+    denomination = db.Column(db.String(60), nullable=True, default="Roman Catholic")
 
     timings = db.relationship("MassTiming", backref="church", lazy=True)
 
