@@ -91,6 +91,10 @@ def create_app():
     db_url = normalize_db_url(db_url)
     app.config["SQLALCHEMY_DATABASE_URI"] = db_url
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+    # Hosted databases (Neon, Render) close idle connections and go to sleep. Test each
+    # pooled connection before use and retire old ones, so the first visit after a quiet
+    # spell reconnects instead of failing with a 500.
+    app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {"pool_pre_ping": True, "pool_recycle": 240}
 
     db.init_app(app)
     with app.app_context():
@@ -149,7 +153,7 @@ def register_routes(app):
         all_churches = Church.query.order_by(Church.name).all()
         churches = all_churches
         if church_id:
-            churches = [c for c in churches if c.id == int(church_id)]
+            churches = [c for c in churches if str(c.id) == church_id]
         results = []
         for c in churches:
             distance = haversine_km(*user_pos, c.latitude, c.longitude) if user_pos else None
