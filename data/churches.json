@@ -3075,6 +3075,125 @@
           "weeks": null
         }
       ]
+    },
+    {
+      "name": "St. Mary's Cathedral",
+      "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
+      "latitude": 3.1503365,
+      "longitude": 101.6934703,
+      "phone": null,
+      "website": "https://stmaryscathedral.org.my",
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Liturgical Service",
+          "language": "English",
+          "notes": "Main Cathedral",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Service",
+          "language": "Iban",
+          "notes": "Multipurpose Hall; also livestreamed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": "Lady Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Contemporary Service (SMACC)",
+          "language": "English",
+          "notes": "Wisma Anglican",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Liturgical Service",
+          "language": "English",
+          "notes": "Main Cathedral; also livestreamed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "Nepali",
+          "notes": "Held at the Shah Alam Outreach Centre, not at the Cathedral",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "Iban",
+          "notes": "Held at ACAC Jalan Pahang and Mentakab, not at the Cathedral",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": "Lady Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Contemporary Service (SMACC)",
+          "language": "English",
+          "notes": "Multipurpose Hall",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Liturgical Service",
+          "language": "English",
+          "notes": "Main Cathedral",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": "Wisma Anglican",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Contemporary Service (SMACC)",
+          "language": "English",
+          "notes": "Multipurpose Hall",
+          "date": null,
+          "weeks": null
+        }
+      ]
     }
   ],
   "unassigned_timings": []

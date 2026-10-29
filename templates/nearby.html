@@ -2,7 +2,7 @@
 {% block title %}Find Mass Near Me{% endblock %}
 {% block content %}
   <h1>Find Mass near me</h1>
-  <p class="subtitle">See the closest Catholic churches and when their next Mass starts.</p>
+  <p class="subtitle">See the closest {% if selected_denomination == 'Roman Catholic' %}Catholic {% elif selected_denomination %}{{ selected_denomination }} {% endif %}churches and when their next {{ 'Mass' if selected_denomination == 'Roman Catholic' else 'service' }} starts.</p>
 
   <button type="button" id="locate-btn" class="button button-block">
     <span class="btn-icon">&#128205;&#xFE0E;</span> Use my location
@@ -100,7 +100,7 @@
               <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ destination_query|urlencode }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
             {% endif %}
             <div class="next-mass">
-              <span class="next-mass-label">Next Mass</span>
+              <span class="next-mass-label">Next {{ 'Mass' if (r.church.denomination or 'Roman Catholic') == 'Roman Catholic' else 'service' }}</span>
               <div class="next-mass-row">
                 <span class="next-mass-when">{{ r.next_label }}</span>
                 <span class="countdown" data-mass-at="{{ r.countdown_iso }}"></span>
