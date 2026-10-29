@@ -236,6 +236,7 @@ def register_routes(app):
             place_query=place_query,
             geocode_error=geocode_error,
             areas=sorted(centroids),
+            denominations=DENOMINATIONS,
             languages=LANGUAGES,
             days=DAYS_OF_WEEK,
             all_churches=all_churches,

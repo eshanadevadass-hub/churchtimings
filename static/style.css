@@ -465,7 +465,7 @@ button:hover,
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--color-text-muted);
-  min-width: 70px;
+  min-width: 100px;
 }
 
 .filter-row select {
@@ -546,12 +546,6 @@ button:hover,
 
 .denomination-all {
   margin-top: 20px;
-}
-
-.denomination-note {
-  margin: 0 0 12px;
-  color: var(--color-text-muted);
-  font-size: 0.9rem;
 }
 
 .area-hint {

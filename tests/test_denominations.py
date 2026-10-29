@@ -71,7 +71,8 @@ class DenominationFilterTests(unittest.TestCase):
 
     def test_denomination_survives_forms_and_links(self):
         html = self.client.get("/?denomination=Roman+Catholic&lat=3.08&lng=101.59").get_data(as_text=True)
-        self.assertGreaterEqual(len(re.findall(r'name="denomination" value="Roman Catholic"', html)), 2)
+        self.assertEqual(len(re.findall(r'name="denomination" value="Roman Catholic"', html)), 1)  # area search form
+        self.assertRegex(html, r'<option value="Roman Catholic"\s+selected>')  # the filter dropdown
         self.assertIn("denomination=Roman+Catholic", html)
 
 
