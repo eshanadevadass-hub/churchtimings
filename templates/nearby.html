@@ -96,7 +96,10 @@
           {% set destination_query = r.church.name ~ (", " ~ r.church.address if r.church.address else "") %}
           <section class="church-card">
             <div class="church-card-header">
-              <h2>{{ r.church.name }}</h2>
+              <div class="church-title">
+                <h2>{{ r.church.name }}</h2>
+                <span class="denomination-tag">{{ r.church.denomination or 'Roman Catholic' }}</span>
+              </div>
               {% if show_distance and r.distance_km is not none %}
                 <span class="distance-tag" title="{{ 'Driving distance' if r.distance_kind == 'drive' else 'Straight-line distance; the driving distance is longer' }}">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km{% if r.distance_kind != 'drive' %} in a straight line{% endif %}</span>
               {% endif %}

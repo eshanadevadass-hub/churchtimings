@@ -65,6 +65,13 @@ class DenominationFilterTests(unittest.TestCase):
         self.assertIn("St. Mary&#39;s Cathedral", html)
         self.assertIn('<option value="Nepali"', html)
 
+    def test_every_card_is_tagged_with_its_denomination(self):
+        html = self.client.get("/?all=1").get_data(as_text=True)
+        tags = re.findall(r'<span class="denomination-tag">([^<]+)</span>', html)
+        self.assertEqual(len(tags), cards(html))
+        self.assertIn("Roman Catholic", tags)
+        self.assertIn("Anglican", tags)
+
     def test_unknown_denomination_is_ignored(self):
         everything = cards(self.client.get("/?all=1").get_data(as_text=True))
         resp = self.client.get("/?all=1&denomination=Nonsense")
