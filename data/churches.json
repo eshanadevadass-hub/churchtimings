@@ -3142,6 +3142,62 @@
       ]
     },
     {
+      "name": "St. Mark's Church, Butterworth",
+      "address": "Jalan Pantai, 12000 Butterworth, Pulau Pinang",
+      "latitude": 5.405394,
+      "longitude": 100.3678533,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "08:00",
+          "mass_type": "Weekday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Mary's Cathedral",
       "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
       "latitude": 3.1503365,
