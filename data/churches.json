@@ -3178,6 +3178,26 @@
       ]
     },
     {
+      "name": "Emmanuel Harvest Centre, Sungai Ara",
+      "address": "276/2 & 278/2, Jalan Dato Ismail Hashim, Sungai Ara, 11900 Bayan Lepas, Pulau Pinang",
+      "latitude": 5.3296102,
+      "longitude": 100.2755497,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Open 9:30 am to 2:00 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. George's Church, Penang",
       "address": "1, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
       "latitude": 5.419624,
