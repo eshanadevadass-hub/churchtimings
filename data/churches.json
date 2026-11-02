@@ -3077,6 +3077,71 @@
       ]
     },
     {
+      "name": "St. George's Church, Penang",
+      "address": "1, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
+      "latitude": 5.419624,
+      "longitude": 100.3390858,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Contemporary Worship Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "09:30",
+          "mass_type": "Weekday Service",
+          "language": "English",
+          "notes": "Lady Chapel",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Mary's Cathedral",
       "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
       "latitude": 3.1503365,

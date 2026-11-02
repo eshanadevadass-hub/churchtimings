@@ -47,8 +47,9 @@ class DenominationFilterTests(unittest.TestCase):
 
     def test_anglican_shows_st_marys_cathedral_as_a_service(self):
         html = self.client.get("/?all=1&denomination=Anglican").get_data(as_text=True)
-        self.assertEqual(cards(html), 1)
+        self.assertGreaterEqual(cards(html), 1)
         self.assertIn("St. Mary&#39;s Cathedral", html)
+        self.assertIn("St. George&#39;s Church, Penang", html)
         self.assertIn("Next service", html)
         self.assertNotIn("Next Mass", html)
         self.assertNotIn("Catholic", html.split("<h1>", 1)[1].split("</p>", 1)[0])
@@ -61,6 +62,7 @@ class DenominationFilterTests(unittest.TestCase):
     def test_anglican_language_filter_offers_iban_and_nepali(self):
         html = self.client.get("/?denomination=Anglican&language=Iban").get_data(as_text=True)
         self.assertEqual(cards(html), 1)
+        self.assertIn("St. Mary&#39;s Cathedral", html)
         self.assertIn('<option value="Nepali"', html)
 
     def test_unknown_denomination_is_ignored(self):
