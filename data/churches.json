@@ -3456,6 +3456,35 @@
           "weeks": null
         }
       ]
+    },
+    {
+      "name": "St. Thomas Church, Kulim",
+      "address": "Jalan Hospital, 09000 Kulim, Kedah",
+      "latitude": 5.3688827,
+      "longitude": 100.5569068,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "19:30",
+          "mass_type": "Chinese Service",
+          "language": "Mandarin",
+          "notes": "3rd Sunday of the month only",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "10:00",
+          "mass_type": "Friday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
     }
   ],
   "unassigned_timings": []
