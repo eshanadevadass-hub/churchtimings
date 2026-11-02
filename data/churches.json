@@ -2312,6 +2312,26 @@
       ]
     },
     {
+      "name": "Church of the Good Shepherd, Penang",
+      "address": "57, Jalan Perusahaan Jelutong 3, 11600 Jelutong, Pulau Pinang",
+      "latitude": 5.395393,
+      "longitude": 100.3250718,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday mornings, 9:30 am to 2:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Good Shepherd, Setapak",
       "address": "2, Jalan Ayer Puteh, Taman Ayer Panas, 53200 Kuala Lumpur",
       "latitude": 3.1902862,
