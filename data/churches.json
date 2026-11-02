@@ -381,6 +381,26 @@
       ]
     },
     {
+      "name": "Christ Our Peace Church, Penang",
+      "address": "349-3-7 & 349-3-8, Straits Garden Commercial, Jalan Jelutong, 11600 Jelutong, Pulau Pinang",
+      "latitude": 5.3951985,
+      "longitude": 100.3173884,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Christ the Light, Desa Jaya",
       "address": "36, Jalan 53, Pekan Kepong, 52100 Kuala Lumpur",
       "latitude": 3.2149508,
