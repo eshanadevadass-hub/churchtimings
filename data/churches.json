@@ -2790,6 +2790,107 @@
       ]
     },
     {
+      "name": "Church of the Redeemer, Butterworth",
+      "address": "Tingkat Meranti 6, Taman Perkasa, 13000 Butterworth, Pulau Pinang",
+      "latitude": 5.4508004,
+      "longitude": 100.3852535,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "At the JPII Prayer Room; 1st Sunday of the month only",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 7:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 7:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 7:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 7:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Vespers at 7:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Lauds at 6:30 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Rosary & Novena at 5:40 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Risen Christ",
       "address": "18, Jalan Sungkai, Taman Rainbow, 51100 Kuala Lumpur",
       "latitude": 3.192805,
