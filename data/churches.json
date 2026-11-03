@@ -1182,6 +1182,44 @@
       ]
     },
     {
+      "name": "Church of Our Lady of Good Health, Parit Buntar",
+      "address": "Taman Raja Sir Chulan, 34200 Parit Buntar, Perak",
+      "latitude": 5.1306021,
+      "longitude": 100.4883092,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Our Lady of Guadalupe, Puchong",
       "address": "8437, Jalan Industri PBP 1/2, Taman Industri, 47100 Puchong, Selangor",
       "latitude": 3.0132044,
