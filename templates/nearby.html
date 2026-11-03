@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Find Mass Near Me{% endblock %}
+{% block title %}Church Finder{% endblock %}
 {% block content %}
   <h1>Find Mass near me</h1>
   <p class="subtitle">See the closest {% if selected_denomination == 'Roman Catholic' %}Catholic {% elif selected_denomination %}{{ selected_denomination }} {% endif %}churches and when their next {{ 'Mass' if selected_denomination == 'Roman Catholic' else 'service' }} starts.</p>
