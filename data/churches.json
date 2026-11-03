@@ -3430,6 +3430,26 @@
       ]
     },
     {
+      "name": "Holy Trinity Church, Nibong Tebal",
+      "address": "High Road (Jalan Atas), 14300 Nibong Tebal, Pulau Pinang",
+      "latitude": 5.16947,
+      "longitude": 100.47814,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Andrew's Church, Bidor",
       "address": "E10, Taman Chit Loong, 35500 Bidor, Perak",
       "latitude": 4.1138177,
