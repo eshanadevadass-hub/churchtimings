@@ -13,7 +13,7 @@ from scheduling import next_mass, now_local, format_relative
 
 DENOMINATIONS = ["Roman Catholic", "Anglican"]
 DEFAULT_DENOMINATION = "Roman Catholic"
-LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban", "Nepali", "Urdu"]
+LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban", "Nepali", "Urdu", "Cantonese", "Filipino"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 

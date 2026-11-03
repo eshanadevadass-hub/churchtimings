@@ -3508,6 +3508,71 @@
       ]
     },
     {
+      "name": "Our Saviour's Church, Salak South",
+      "address": "86, Jalan 28, Kampung Baru Salak Selatan, 57100 Kuala Lumpur",
+      "latitude": 3.0879455,
+      "longitude": 101.6998167,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Cantonese",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "Cantonese",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": "Services in Cantonese, Mandarin and English; which language is at which time is not confirmed",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Andrew's Church, Bidor",
       "address": "E10, Taman Chit Loong, 35500 Bidor, Perak",
       "latitude": 4.1138177,
@@ -4036,6 +4101,44 @@
           "time": "10:45",
           "mass_type": "Sunday Service",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Peter's Church, Bangsar",
+      "address": "Lot 441, Section 96A, Changkat Riong, Bangsar, 59100 Kuala Lumpur",
+      "latitude": 3.1255098,
+      "longitude": 101.6724028,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "Filipino",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
           "notes": null,
           "date": null,
           "weeks": null
