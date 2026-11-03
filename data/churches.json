@@ -50,6 +50,26 @@
       ]
     },
     {
+      "name": "All Souls' International Community Church",
+      "address": "36 & 38, Level 3, Jalan 27/70A, Desa Sri Hartamas, 50480 Kuala Lumpur",
+      "latitude": 3.162432,
+      "longitude": 101.6495479,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
