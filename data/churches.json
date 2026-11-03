@@ -3722,6 +3722,26 @@
       ]
     },
     {
+      "name": "East Malaysia Anglican Centre",
+      "address": "214, Jalan Pahang, 53000 Kuala Lumpur",
+      "latitude": 3.1892363,
+      "longitude": 101.7052842,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Emmanuel Church, Tapah",
       "address": "1, Taman Sri Tapah, 35000 Tapah, Perak",
       "latitude": 4.1934268,
@@ -4032,6 +4052,44 @@
           "time": "11:00",
           "mass_type": "Sunday Service",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Hosanna Anglican Church, JB",
+      "address": "21A, Jalan Gaya 1, Taman Gaya, 81800 Ulu Tiram, Johor",
+      "latitude": 1.5638327,
+      "longitude": 103.8013468,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Chinese Service",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
