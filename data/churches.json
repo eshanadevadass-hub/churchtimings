@@ -537,6 +537,35 @@
       ]
     },
     {
+      "name": "Church of Christ the King, Subang Jaya",
+      "address": "24A, Jalan SS 14/1A, 47500 Subang Jaya, Selangor",
+      "latitude": 3.0724621,
+      "longitude": 101.5878922,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Christ the Light, Desa Jaya",
       "address": "36, Jalan 53, Pekan Kepong, 52100 Kuala Lumpur",
       "latitude": 3.2149508,
