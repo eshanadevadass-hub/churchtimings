@@ -70,6 +70,35 @@
       ]
     },
     {
+      "name": "Bethel Anglican Church, Puchong Jaya",
+      "address": "5, Jalan Kenari 10, Bandar Puchong Jaya, 47100 Puchong, Selangor",
+      "latitude": 3.0479534,
+      "longitude": 101.6224324,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": "Approximate: Sunday, 9:30 am to 11:30 am. Confirm with the church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 9:30 am to 11:30 am. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
