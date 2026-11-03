@@ -4113,6 +4113,35 @@
       ]
     },
     {
+      "name": "St. Andrew's Church, Kuala Terengganu",
+      "address": "79-E, 1st Floor, Jalan Tok Lam, 20100 Kuala Terengganu, Terengganu",
+      "latitude": 5.3349972,
+      "longitude": 103.1390692,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Friday",
+          "time": "09:30",
+          "mass_type": "Combined Service",
+          "language": "English",
+          "notes": "Combined service for English and Mandarin",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "09:30",
+          "mass_type": "Combined Service",
+          "language": "Mandarin",
+          "notes": "Combined service for English and Mandarin",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Andrew's Church, Ulu Tiram",
       "address": "44, Jalan Nilam 9, Taman Datuk Yahaya Shahban, 81800 Ulu Tiram, Johor",
       "latitude": 1.5914708,
