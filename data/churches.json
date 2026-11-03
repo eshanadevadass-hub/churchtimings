@@ -4328,6 +4328,53 @@
       ]
     },
     {
+      "name": "St. Mark's Church, Seremban",
+      "address": "80A, Jalan Gereja, 70100 Seremban, Negeri Sembilan",
+      "latitude": 2.7193226,
+      "longitude": 101.9453989,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Holy Eucharist",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Holy Eucharist",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Holy Eucharist",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "09:00",
+          "mass_type": "Midweek Service",
+          "language": "English",
+          "notes": "Parish Room",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Mary's Cathedral",
       "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
       "latitude": 3.1503365,
