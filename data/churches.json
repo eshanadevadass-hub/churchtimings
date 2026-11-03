@@ -3572,6 +3572,89 @@
       ]
     },
     {
+      "name": "Church of the Holy Name of Mary, Simpang Ampat",
+      "address": "Lorong Permatang Tinggi Indah 1, Permatang Tinggi, 14100 Simpang Ampat, Pulau Pinang",
+      "latitude": 5.29458,
+      "longitude": 100.47979,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "3rd Sunday of the month only, at St. Joseph Chapel, Juru",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Holy Redeemer, Klang",
       "address": "Persiaran Rajawali, Kawasan 17, 41150 Klang, Selangor",
       "latitude": 3.062183,
