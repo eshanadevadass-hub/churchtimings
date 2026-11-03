@@ -3977,6 +3977,26 @@
       ]
     },
     {
+      "name": "St. Aidan's Church, Bahau",
+      "address": "Lot 4386, Jalan 1, Taman Desa Penarikan, 72100 Bahau, Negeri Sembilan",
+      "latitude": 2.8078315,
+      "longitude": 102.3945852,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Andrew's Church, Bidor",
       "address": "E10, Taman Chit Loong, 35500 Bidor, Perak",
       "latitude": 4.1138177,
@@ -4488,6 +4508,26 @@
           "mass_type": "Contemporary Service (SMACC)",
           "language": "English",
           "notes": "Multipurpose Hall",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Mary's Hall, Segamat",
+      "address": "12, Jalan Kolam Air, 85000 Segamat, Johor",
+      "latitude": 2.5124036,
+      "longitude": 102.8137391,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
           "date": null,
           "weeks": null
         }
