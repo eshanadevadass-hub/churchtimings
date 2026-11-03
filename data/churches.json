@@ -3537,6 +3537,80 @@
       ]
     },
     {
+      "name": "Holy Trinity Church, Bukit Bintang",
+      "address": "RTI (A-8B), Level 8 (Rooftop), Lot 10 Shopping Centre, Jalan Sultan Ismail, 50250 Kuala Lumpur",
+      "latitude": 3.1463524,
+      "longitude": 101.7119751,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Kids Church",
+          "language": "English",
+          "notes": "Children's service",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Kids Church",
+          "language": "English",
+          "notes": "Children's service",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Holy Trinity Church, Nibong Tebal",
       "address": "High Road (Jalan Atas), 14300 Nibong Tebal, Pulau Pinang",
       "latitude": 5.16947,
