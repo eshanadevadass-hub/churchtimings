@@ -3652,6 +3652,35 @@
           "weeks": null
         }
       ]
+    },
+    {
+      "name": "The Cornerstone Sanctuary, Ipoh",
+      "address": "2, Persiaran Bercham Selatan 31, Taman Sri Kurau, 31400 Ipoh, Perak",
+      "latitude": 4.6244234,
+      "longitude": 101.1240282,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "English Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "19:30",
+          "mass_type": "Chinese Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
     }
   ],
   "unassigned_timings": []
