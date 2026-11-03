@@ -4359,6 +4359,26 @@
       ]
     },
     {
+      "name": "St. Luke's Church, Kluang",
+      "address": "Kluang, Johor",
+      "latitude": 2.0322421,
+      "longitude": 103.3190922,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "16:30",
+          "mass_type": "Saturday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Luke's Church, Teluk Intan",
       "address": "1066, Jalan Sekolah, 36000 Teluk Intan, Perak",
       "latitude": 4.0229417,
