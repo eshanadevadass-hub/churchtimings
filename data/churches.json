@@ -3508,6 +3508,44 @@
       ]
     },
     {
+      "name": "St. Gabriel's Church, Sungai Besi",
+      "address": "5, Jalan Intan, off Jalan Sungai Besi, 57100 Kuala Lumpur",
+      "latitude": 3.0651937,
+      "longitude": 101.7108785,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Morning Prayer",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Combined Worship Service",
+          "language": "English",
+          "notes": "Combined service for the English and Mandarin congregations",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Combined Worship Service",
+          "language": "Mandarin",
+          "notes": "Combined service for the English and Mandarin congregations",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. George's Church, Penang",
       "address": "1, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
       "latitude": 5.419624,
