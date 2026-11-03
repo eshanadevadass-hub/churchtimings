@@ -3238,6 +3238,35 @@
       ]
     },
     {
+      "name": "Holy Trinity Church, Batu Gajah",
+      "address": "Jalan Hospital, Taman Melor, 31000 Batu Gajah, Perak",
+      "latitude": 4.4793212,
+      "longitude": 101.0325794,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Worship Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Praise & Worship / Healing Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. George's Church, Penang",
       "address": "1, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
       "latitude": 5.419624,
@@ -3509,6 +3538,26 @@
         {
           "day_of_week": "Sunday",
           "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Peter's Church, Ipoh",
+      "address": "1-A, Jalan Foo Kuan Sze, Taman Asia, 31400 Ipoh, Perak",
+      "latitude": 4.60476,
+      "longitude": 101.09366,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
           "mass_type": "Sunday Service",
           "language": "English",
           "notes": null,
