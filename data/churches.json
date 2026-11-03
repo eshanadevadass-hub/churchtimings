@@ -1,6 +1,35 @@
 {
   "churches": [
     {
+      "name": "All Saints' Church, Taiping",
+      "address": "17-A, Jalan Taming Sari, 34000 Taiping, Perak",
+      "latitude": 4.8582261,
+      "longitude": 100.7442565,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Worship Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Worship Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
@@ -2748,6 +2777,35 @@
           "day_of_week": "Saturday",
           "time": "17:00",
           "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Spirit, Ipoh",
+      "address": "Jalan Calcutta, Buntong, 30200 Ipoh, Perak",
+      "latitude": 4.5922745,
+      "longitude": 101.0608696,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
           "language": "English",
           "notes": null,
           "date": null,
