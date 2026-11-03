@@ -2736,6 +2736,71 @@
       ]
     },
     {
+      "name": "Church of St. Louis, Jalan Convent, Taiping",
+      "address": "288, Jalan Convent, 34000 Taiping, Perak",
+      "latitude": 4.8456828,
+      "longitude": 100.7361111,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 2nd Sunday",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 4th Sunday",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Mandarin",
+          "notes": "Language rotates by Sunday of the month: Mandarin on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Holy Mass",
+          "language": "English",
+          "notes": "Preceded by Divine Mercy Prayers at 5:30 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Rosary at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Paul the Apostle, KKB",
       "address": "Jalan Rasathurai, 44000 Kuala Kubu Bharu, Selangor",
       "latitude": 3.5649381,
