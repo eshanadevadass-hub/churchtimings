@@ -4336,6 +4336,80 @@
       ]
     },
     {
+      "name": "St. Paul's Church, Petaling Jaya",
+      "address": "1, Lorong Utara Kecil, Seksyen 52, 46200 Petaling Jaya, Selangor",
+      "latitude": 3.1072291,
+      "longitude": 101.6460839,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Holy Communion Service",
+          "language": "English",
+          "notes": "Sanctuary",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Communion Service",
+          "language": "English",
+          "notes": "Sanctuary",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Holy Communion Service",
+          "language": "English",
+          "notes": "Sanctuary",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": "Chapel A",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "13:00",
+          "mass_type": "Sunday Service",
+          "language": "Burmese",
+          "notes": "Myanmar service; Chapel C",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "14:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": "Sanctuary",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": "Sanctuary",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Paul's Church, Slim River",
       "address": "Jalan Stesyen, 35800 Slim River, Perak",
       "latitude": 3.826957,
@@ -4445,6 +4519,26 @@
           "time": "10:00",
           "mass_type": "Friday Service",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Thomas' Church, Banting",
+      "address": "Batu ½, Jalan Sultan Abdul Samad, 42700 Banting, Selangor",
+      "latitude": 2.8121771,
+      "longitude": 101.4976262,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Communion Service",
+          "language": "Tamil",
           "notes": null,
           "date": null,
           "weeks": null
