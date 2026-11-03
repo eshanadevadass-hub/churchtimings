@@ -3443,6 +3443,26 @@
       ]
     },
     {
+      "name": "Good Shepherd Church, Subang Jaya",
+      "address": "24-3, Jalan USJ 1/1C, Regalia Business Centre, Taman Mewah, 47620 Subang Jaya, Selangor",
+      "latitude": 3.056317,
+      "longitude": 101.6054624,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Morning Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Holy Cross Church, Sri Manjung",
       "address": "No. 110-111, Tingkat 1 & 2, Persiaran Sri Manjung 2/5, Bandar Sri Manjung, Seksyen 2, 32090 Sri Manjung, Perak",
       "latitude": 4.1912768,
