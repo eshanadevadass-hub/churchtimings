@@ -224,6 +224,35 @@
       ]
     },
     {
+      "name": "Bethel Church Jawai, Sungkai (formerly Gethsemane Church)",
+      "address": "Jawai, Sungkai, Perak",
+      "latitude": 3.9984586,
+      "longitude": 101.3082427,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Tamil Worship Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Chinese Worship Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
