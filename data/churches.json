@@ -410,6 +410,44 @@
       ]
     },
     {
+      "name": "Christ Church, Jinjang",
+      "address": "2252 A, Jalan Gereja, Jinjang Utara, 52000 Kuala Lumpur",
+      "latitude": 3.2158297,
+      "longitude": 101.6609934,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Main Worship Service",
+          "language": "Mandarin",
+          "notes": "Chinese service",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Main Worship Service",
+          "language": "Mandarin",
+          "notes": "Chinese service",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Praise & Worship / Healing Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Christ Our Peace Church, Penang",
       "address": "349-3-7 & 349-3-8, Straits Garden Commercial, Jalan Jelutong, 11600 Jelutong, Pulau Pinang",
       "latitude": 5.3951985,
