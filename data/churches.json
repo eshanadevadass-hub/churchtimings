@@ -3736,6 +3736,53 @@
       ]
     },
     {
+      "name": "St. Barnabas Church, Klang",
+      "address": "4, Jalan Dato Hamzah, 41000 Klang, Selangor",
+      "latitude": 3.041202,
+      "longitude": 101.4482634,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Worship Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Worship Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:30",
+          "mass_type": "Sunday Worship Service",
+          "language": "Burmese",
+          "notes": "Myanmar service",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Healing and Deliverance Service",
+          "language": "Tamil",
+          "notes": "Usually on select Wednesdays only. Confirm dates with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Gabriel's Church, Sungai Besi",
       "address": "5, Jalan Intan, off Jalan Sungai Besi, 57100 Kuala Lumpur",
       "latitude": 3.0651937,
