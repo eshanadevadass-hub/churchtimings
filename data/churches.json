@@ -50,6 +50,44 @@
       ]
     },
     {
+      "name": "All Souls' Church, Cameron Highlands",
+      "address": "Tanah Rata, 39000 Cameron Highlands, Pahang",
+      "latitude": 4.4807158,
+      "longitude": 101.3807794,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Followed by a lunch fellowship",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "19:30",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Mid-Week Service",
+          "language": "English",
+          "notes": "7:30 pm to 8:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "All Souls' International Community Church",
       "address": "36 & 38, Level 3, Jalan 27/70A, Desa Sri Hartamas, 50480 Kuala Lumpur",
       "latitude": 3.162432,
