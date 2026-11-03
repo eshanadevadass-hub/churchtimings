@@ -2014,6 +2014,44 @@
       ]
     },
     {
+      "name": "Church of St. Francis Xavier, Penang Road",
+      "address": "Jalan Penang (Penang Road), 10450 George Town, Pulau Pinang",
+      "latitude": 5.4221449,
+      "longitude": 100.3324042,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Holy Hour on Mondays from 11:30 am to 12:35 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Way of the Cross at 6:00 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Francis of Assisi, Cheras",
       "address": "7th Miles, Jalan Cheras, 43200 Cheras, Selangor",
       "latitude": 3.0794485,
@@ -2263,6 +2301,35 @@
           "time": "18:00",
           "mass_type": "Sunday Vigil Mass",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. John Britto, Sungai Pinang Road",
+      "address": "139, Jalan Sungai Pinang, 10150 George Town, Pulau Pinang",
+      "latitude": 5.4053792,
+      "longitude": 100.3196976,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
           "notes": null,
           "date": null,
           "weeks": null
