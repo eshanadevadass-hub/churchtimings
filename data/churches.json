@@ -933,6 +933,80 @@
       ]
     },
     {
+      "name": "Church of Divine Mercy, Bayan Lepas",
+      "address": "117, Jalan Kenari, Sungai Ara, 11900 Bayan Lepas, Pulau Pinang",
+      "latitude": 5.3152269,
+      "longitude": 100.2643853,
+      "phone": null,
+      "website": "https://cdm.my",
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Divine Mercy Chaplet at 8:30 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Jesus Caritas, Kepong",
       "address": "Jalan Burung Hantu, Taman Kepong, 52100 Kuala Lumpur",
       "latitude": 3.2049238,
