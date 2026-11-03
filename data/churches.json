@@ -70,6 +70,73 @@
       ]
     },
     {
+      "name": "Asarippu Kudaram Anglican Church, Bukit Darah",
+      "address": "Lot 11, 20th Mile, Jalan Kuala Selangor, 47000 Sungai Buloh, Selangor",
+      "latitude": 3.2067779,
+      "longitude": 101.5769524,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Worship",
+          "language": "Tamil",
+          "notes": "Approximate: 10:00 am to 3:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Wednesday Service",
+          "language": "Tamil",
+          "notes": "Approximate: 8:00 pm to 10:30 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Friday Service",
+          "language": "Tamil",
+          "notes": "Approximate: 8:00 pm to 11:30 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Asarippu Kudaram, Puchong",
+      "address": "No. 112-1, Jalan Puteri 5/1, Bandar Puteri Puchong, 47100 Puchong, Selangor",
+      "latitude": 3.0135667,
+      "longitude": 101.6157387,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:30",
+          "mass_type": "Wednesday Service / Gathering",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Bethel Anglican Church, Puchong Jaya",
       "address": "5, Jalan Kenari 10, Bandar Puchong Jaya, 47100 Puchong, Selangor",
       "latitude": 3.0479534,
