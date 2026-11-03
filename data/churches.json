@@ -3713,6 +3713,26 @@
       ]
     },
     {
+      "name": "Emmanuel Praise Anglican Church, Kampar",
+      "address": "2174-A, Jalan Batu Karang, Taman Bandar Baru, 31900 Kampar, Perak",
+      "latitude": 4.3292136,
+      "longitude": 101.1463495,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 9:30 am to 3:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Gereja Prince of Peace, Putrajaya",
       "address": "4, Jalan P20/6, Presint 20, 62200 Putrajaya",
       "latitude": 2.886759,
