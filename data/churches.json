@@ -3316,6 +3316,26 @@
       ]
     },
     {
+      "name": "Gereja Shalom, Gopeng",
+      "address": "4, Jalan Taman Bertuah, 31600 Gopeng, Perak",
+      "latitude": 4.476786,
+      "longitude": 101.168079,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Holy Cross Church, Sri Manjung",
       "address": "No. 110-111, Tingkat 1 & 2, Persiaran Sri Manjung 2/5, Bandar Sri Manjung, Seksyen 2, 32090 Sri Manjung, Perak",
       "latitude": 4.1912768,
