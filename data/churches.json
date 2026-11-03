@@ -2642,6 +2642,35 @@
       ]
     },
     {
+      "name": "Church of the Good Shepherd, Pasir Gudang",
+      "address": "2, Jalan Kijang 1, Taman Scientex, 81700 Pasir Gudang, Johor",
+      "latitude": 1.4942237,
+      "longitude": 103.9112954,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Good Shepherd, Penang",
       "address": "57, Jalan Perusahaan Jelutong 3, 11600 Jelutong, Pulau Pinang",
       "latitude": 5.395393,
