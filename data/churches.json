@@ -2745,6 +2745,80 @@
       ]
     },
     {
+      "name": "Church of the Assumption, Lebuh Farquhar",
+      "address": "3, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
+      "latitude": 5.420483,
+      "longitude": 100.3378121,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "12:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Assumption, PJ",
       "address": "70, Jalan Templer, 46050 Petaling Jaya, Selangor",
       "latitude": 3.0940766,
