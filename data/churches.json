@@ -3334,6 +3334,35 @@
       ]
     },
     {
+      "name": "Damai Perdana Anglican Centre",
+      "address": "32 & 32-1, Jalan 3/154, Taman Bukit Anggerik, Cheras, 56000 Kuala Lumpur",
+      "latitude": 3.065209,
+      "longitude": 101.7468808,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "19:00",
+          "mass_type": "Sunday Night Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Emmanuel Church, Tapah",
       "address": "1, Taman Sri Tapah, 35000 Tapah, Perak",
       "latitude": 4.1934268,
