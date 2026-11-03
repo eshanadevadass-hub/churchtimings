@@ -2124,6 +2124,44 @@
       ]
     },
     {
+      "name": "Church of St. Anthony, Nibong Tebal",
+      "address": "Jalan Ooi Kar Seng, 14300 Nibong Tebal, Pulau Pinang",
+      "latitude": 5.1711151,
+      "longitude": 100.4727425,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 2nd, 4th and 5th Sundays",
+          "date": null,
+          "weeks": "2,4,5"
+        }
+      ]
+    },
+    {
       "name": "Church of St. Francis Xavier, Penang Road",
       "address": "Jalan Penang (Penang Road), 10450 George Town, Pulau Pinang",
       "latitude": 5.4221449,
