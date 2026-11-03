@@ -70,6 +70,26 @@
       ]
     },
     {
+      "name": "Anglican Logos Community Centre",
+      "address": "No. 15, Jalan USJ 21/3, USJ 21, 47630 Subang Jaya, Selangor",
+      "latitude": 3.0277471,
+      "longitude": 101.581119,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Asarippu Kudaram Anglican Church, Bukit Darah",
       "address": "Lot 11, 20th Mile, Jalan Kuala Selangor, 47000 Sungai Buloh, Selangor",
       "latitude": 3.2067779,
@@ -3899,6 +3919,26 @@
         {
           "day_of_week": "Sunday",
           "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "SGC Life Sanctuary",
+      "address": "No. 2-2, 1st Floor, Jalan PJU 1/3D, Sunwaymas Commercial Centre, 47301 Petaling Jaya, Selangor",
+      "latitude": 3.1193189,
+      "longitude": 101.5995238,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:50",
           "mass_type": "Sunday Service",
           "language": "English",
           "notes": null,
