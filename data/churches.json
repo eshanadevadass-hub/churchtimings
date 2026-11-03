@@ -4604,6 +4604,35 @@
       ]
     },
     {
+      "name": "Sunway Damansara Anglican Centre",
+      "address": "11A, Jalan PJU 3/50, Sunway Damansara, 47810 Petaling Jaya, Selangor",
+      "latitude": 3.1677513,
+      "longitude": 101.5994927,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:45",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Chinese Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "The Cornerstone Sanctuary, Ipoh",
       "address": "2, Persiaran Bercham Selatan 31, Taman Sri Kurau, 31400 Ipoh, Perak",
       "latitude": 4.6244234,
