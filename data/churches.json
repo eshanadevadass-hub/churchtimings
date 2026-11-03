@@ -4011,6 +4011,35 @@
       ]
     },
     {
+      "name": "St. Katherine's Church, Kajang",
+      "address": "Jalan Low Ti Kok, 43000 Kajang, Selangor",
+      "latitude": 2.9948999,
+      "longitude": 101.7919761,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Service",
+          "language": "Filipino",
+          "notes": "Tagalog service. Approximate: 7:30 am to 9:30 am. Confirm with the church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: 10:30 am to 12:30 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Luke's Church, Teluk Intan",
       "address": "1066, Jalan Sekolah, 36000 Teluk Intan, Perak",
       "latitude": 4.0229417,
