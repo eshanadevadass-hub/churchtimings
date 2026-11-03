@@ -3303,6 +3303,26 @@
       ]
     },
     {
+      "name": "St. John's Church, Ipoh",
+      "address": "134, Jalan Raja Musa Aziz (Jalan St. John), 31400 Ipoh, Perak",
+      "latitude": 4.6015,
+      "longitude": 101.07587,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Mark's Church, Butterworth",
       "address": "Jalan Pantai, 12000 Butterworth, Pulau Pinang",
       "latitude": 5.405394,
