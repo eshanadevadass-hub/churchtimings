@@ -2613,6 +2613,35 @@
       ]
     },
     {
+      "name": "Church of the Good Shepherd, Johor Bahru",
+      "address": "67-A, Jalan Kemunting, Taman Kebun Teh, 80250 Johor Bahru, Johor",
+      "latitude": 1.4940508,
+      "longitude": 103.759604,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Good Shepherd, Penang",
       "address": "57, Jalan Perusahaan Jelutong 3, 11600 Jelutong, Pulau Pinang",
       "latitude": 5.395393,
@@ -4058,6 +4087,53 @@
           "mass_type": "Healing and Deliverance Service",
           "language": "Tamil",
           "notes": "Usually on select Wednesdays only. Confirm dates with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Christopher's Church, Johor Bahru",
+      "address": "5, Jalan Mustaffa, 80100 Johor Bahru, Johor",
+      "latitude": 1.4632716,
+      "longitude": 103.7516869,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Holy Communion Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
           "date": null,
           "weeks": null
         }
