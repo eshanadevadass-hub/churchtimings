@@ -3713,6 +3713,35 @@
       ]
     },
     {
+      "name": "Gereja Prince of Peace, Putrajaya",
+      "address": "4, Jalan P20/6, Presint 20, 62200 Putrajaya",
+      "latitude": 2.886759,
+      "longitude": 101.6686093,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": "Held on Saturday evening at the Chapel, Level 1",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Gereja Shalom, Gopeng",
       "address": "4, Jalan Taman Bertuah, 31600 Gopeng, Perak",
       "latitude": 4.476786,
