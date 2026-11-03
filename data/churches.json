@@ -2884,6 +2884,26 @@
       ]
     },
     {
+      "name": "Church of St. Patrick, Kuala Kangsar",
+      "address": "Kuala Kangsar, Perak",
+      "latitude": 4.7720713,
+      "longitude": 100.9408776,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Paul the Apostle, KKB",
       "address": "Jalan Rasathurai, 44000 Kuala Kubu Bharu, Selangor",
       "latitude": 3.5649381,
