@@ -1433,6 +1433,71 @@
       ]
     },
     {
+      "name": "Church of Our Lady of Sorrows, Jalan Macalister",
+      "address": "33, Jalan Macalister, 10400 George Town, Pulau Pinang",
+      "latitude": 5.41423,
+      "longitude": 100.32679,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Included in the English Mass on the 1st Sunday of the month",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:45",
+          "mass_type": "Sunday Mass",
+          "language": "Filipino",
+          "notes": "Tagalog Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Followed by Adoration. Holy Hour after Mass on the 1st Friday of the month",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St Francis Xavier, PJ",
       "address": "135, Jalan Gasing, PJS 10, 46000 Petaling Jaya, Selangor",
       "latitude": 3.1085435,
