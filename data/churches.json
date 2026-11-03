@@ -3276,6 +3276,26 @@
       ]
     },
     {
+      "name": "Emmanuel Church, Tapah",
+      "address": "1, Taman Sri Tapah, 35000 Tapah, Perak",
+      "latitude": 4.1934268,
+      "longitude": 101.261822,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 8:00 am to 12:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Emmanuel Harvest Centre, Sungai Ara",
       "address": "276/2 & 278/2, Jalan Dato Ismail Hashim, Sungai Ara, 11900 Bayan Lepas, Pulau Pinang",
       "latitude": 5.3296102,
@@ -3319,6 +3339,26 @@
           "mass_type": "Praise & Worship / Healing Service",
           "language": "English",
           "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Andrew's Church, Bidor",
+      "address": "E10, Taman Chit Loong, 35500 Bidor, Perak",
+      "latitude": 4.1138177,
+      "longitude": 101.2930896,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 9:30 am to 12:30 pm. Confirm with the church",
           "date": null,
           "weeks": null
         }
