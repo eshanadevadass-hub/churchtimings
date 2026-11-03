@@ -3316,6 +3316,71 @@
       ]
     },
     {
+      "name": "Holy Cross Church, Sri Manjung",
+      "address": "No. 110-111, Tingkat 1 & 2, Persiaran Sri Manjung 2/5, Bandar Sri Manjung, Seksyen 2, 32090 Sri Manjung, Perak",
+      "latitude": 4.1912768,
+      "longitude": 100.6592247,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Family Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "12:00",
+          "mass_type": "Sunday Solemn Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "09:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "09:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "09:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Vigil Mass",
+          "language": "English",
+          "notes": "Confession from 4:45 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Holy Trinity Church, Batu Gajah",
       "address": "Jalan Hospital, Taman Melor, 31000 Batu Gajah, Perak",
       "latitude": 4.4793212,
@@ -3443,6 +3508,44 @@
           "time": "10:00",
           "mass_type": "Sunday Service",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Luke's Church, Teluk Intan",
+      "address": "1066, Jalan Sekolah, 36000 Teluk Intan, Perak",
+      "latitude": 4.0229417,
+      "longitude": 101.0219927,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:45",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
           "notes": null,
           "date": null,
           "weeks": null
@@ -3728,6 +3831,35 @@
         {
           "day_of_week": "Sunday",
           "time": "09:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Paul's Church, Slim River",
+      "address": "Jalan Stesyen, 35800 Slim River, Perak",
+      "latitude": 3.826957,
+      "longitude": 101.4023026,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
           "mass_type": "Sunday Service",
           "language": "English",
           "notes": null,
