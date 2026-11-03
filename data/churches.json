@@ -2523,6 +2523,44 @@
       ]
     },
     {
+      "name": "Church of St. Joseph, Bagan Serai",
+      "address": "Kampung Padri, Jalan Bagan Serai - Parit Buntar, 34300 Bagan Serai, Perak",
+      "latitude": 5.02347,
+      "longitude": 100.52664,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 2nd and 4th Sundays",
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 1st and 3rd Sundays",
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 1st to 4th Sundays",
+          "date": null,
+          "weeks": "1,2,3,4"
+        }
+      ]
+    },
+    {
       "name": "Church of St. Joseph, Sentul",
       "address": "Jalan Sentul, Sentul, 51000 Kuala Lumpur",
       "latitude": 3.1862392,
