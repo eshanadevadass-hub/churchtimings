@@ -604,6 +604,35 @@
       ]
     },
     {
+      "name": "Christ Church, Melaka",
+      "address": "48, Jalan Gereja, 75000 Melaka",
+      "latitude": 2.1943378,
+      "longitude": 102.249455,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Holy Communion Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Chinese Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Christ Our Peace Church, Penang",
       "address": "349-3-7 & 349-3-8, Straits Garden Commercial, Jalan Jelutong, 11600 Jelutong, Pulau Pinang",
       "latitude": 5.3951985,
