@@ -4282,6 +4282,26 @@
       ]
     },
     {
+      "name": "St. Matthew's Church, Selayang",
+      "address": "32, Jalan PS 5, Taman Prima Selayang, 68100 Batu Caves, Selangor",
+      "latitude": 3.2484358,
+      "longitude": 101.6473397,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Michael's Church, Ipoh",
       "address": "24, Jalan Gereja (Church Road), 30300 Ipoh, Perak",
       "latitude": 4.5932422,
@@ -4626,6 +4646,26 @@
           "time": "10:30",
           "mass_type": "Chinese Service",
           "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "The ARCH, Shah Alam",
+      "address": "Anglican Revelation Church (Pemandang), 43-3, Jalan Teraju 25/67, Sri Muda, Seksyen 25, 40400 Shah Alam, Selangor",
+      "latitude": 3.0325183,
+      "longitude": 101.5344751,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
           "notes": null,
           "date": null,
           "weeks": null
