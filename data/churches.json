@@ -3675,6 +3675,107 @@
       ]
     },
     {
+      "name": "Church of the Immaculate Conception, Pulau Tikus",
+      "address": "1, Lorong Maktab, Pulau Tikus, 10350 George Town, Pulau Pinang",
+      "latitude": 5.4331511,
+      "longitude": 100.3092855,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "On the 1st Sunday of the month there may be multilingual or Bahasa variations",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Rotating language Mass: Bahasa Malaysia on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Rotating language Mass: English on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Rotating language Mass: Tamil on the 2nd and 4th Sundays",
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena Devotion at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Redeemer, Butterworth",
       "address": "Tingkat Meranti 6, Taman Perkasa, 13000 Butterworth, Pulau Pinang",
       "latitude": 5.4508004,
