@@ -3702,6 +3702,26 @@
       ]
     },
     {
+      "name": "Disciple Church, Kelana Jaya",
+      "address": "No. 2-2, 1st Floor, Jalan PJU 1/3D, Sunwaymas Commercial Centre, 47301 Petaling Jaya, Selangor",
+      "latitude": 3.1193189,
+      "longitude": 101.5995238,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 5:00 pm to 7:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Emmanuel Church, Tapah",
       "address": "1, Taman Sri Tapah, 35000 Tapah, Perak",
       "latitude": 4.1934268,
@@ -4354,6 +4374,26 @@
         {
           "day_of_week": "Sunday",
           "time": "18:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Faith's Church, Seri Kembangan",
+      "address": "16-3, Jalan 18/32, Sri Serdang, 43300 Seri Kembangan, Selangor",
+      "latitude": 3.0092946,
+      "longitude": 101.7141614,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
           "mass_type": "Sunday Service",
           "language": "English",
           "notes": null,
