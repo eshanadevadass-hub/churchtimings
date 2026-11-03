@@ -1,6 +1,26 @@
 {
   "churches": [
     {
+      "name": "All Saints' Church, Cheras",
+      "address": "24, Batu 2½, Jalan Cheras, 56100 Kuala Lumpur",
+      "latitude": 3.1304863,
+      "longitude": 101.7186491,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "All Saints' Church, Taiping",
       "address": "17-A, Jalan Taming Sari, 34000 Taiping, Perak",
       "latitude": 4.8582261,
@@ -3605,6 +3625,44 @@
           "mass_type": "Weekday Service",
           "language": "English",
           "notes": "Lady Chapel",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. James' Church, Sentul",
+      "address": "243, Jalan Sultan Azlan Shah, 51200 Kuala Lumpur",
+      "latitude": 3.1742127,
+      "longitude": 101.6910427,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Holy Communion",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Service",
+          "language": "Urdu",
+          "notes": null,
           "date": null,
           "weeks": null
         }
