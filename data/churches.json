@@ -2651,6 +2651,26 @@
       ]
     },
     {
+      "name": "Church of the Epiphany, Kuantan",
+      "address": "458-B, Jalan Gambut, 25000 Kuantan, Pahang",
+      "latitude": 3.8142566,
+      "longitude": 103.3315223,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Worship Service",
+          "language": "English",
+          "notes": "Approximate: Sunday, 9:00 am to 1:00 pm. Confirm with the church",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Good Shepherd, Johor Bahru",
       "address": "67-A, Jalan Kemunting, Taman Kebun Teh, 80250 Johor Bahru, Johor",
       "latitude": 1.4940508,
