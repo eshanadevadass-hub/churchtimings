@@ -354,6 +354,116 @@
       ]
     },
     {
+      "name": "Cathedral of the Holy Spirit, Green Lane",
+      "address": "Green Lane, Taman Besi, 11600 George Town, Pulau Pinang",
+      "latitude": 5.3938909,
+      "longitude": 100.3018366,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "2nd Sunday of the month only",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "1st Sunday of the month only",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass. Last Friday of the month: Mass at 6:30 pm followed by a Holy Hour",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Catholic Mission, Kuala Terengganu",
       "address": "382, Jalan Sultan Omar, Kampung Mengadang Akar, 20300 Kuala Terengganu, Terengganu",
       "latitude": 5.3156667,
