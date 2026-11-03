@@ -4616,6 +4616,26 @@
       ]
     },
     {
+      "name": "St. Martin's Church, Kota Bharu",
+      "address": "Jalan Tok Guru, Kampung Cina, 15300 Kota Bharu, Kelantan",
+      "latitude": 6.1309708,
+      "longitude": 102.252436,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Friday",
+          "time": "10:00",
+          "mass_type": "Friday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Mary's Cathedral",
       "address": "Jalan Raja, City Centre, 50050 Kuala Lumpur",
       "latitude": 3.1503365,
