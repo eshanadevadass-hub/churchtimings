@@ -3651,6 +3651,53 @@
       ]
     },
     {
+      "name": "Kajang Anglican Church",
+      "address": "18, Jalan Bukit Mewah 66, Taman Bukit Mewah, 43000 Kajang, Selangor",
+      "latitude": 2.9786086,
+      "longitude": 101.8014293,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Service",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Service",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Our Saviour's Church, Salak South",
       "address": "86, Jalan 28, Kampung Baru Salak Selatan, 57100 Kuala Lumpur",
       "latitude": 3.0879455,
