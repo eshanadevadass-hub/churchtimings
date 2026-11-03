@@ -3585,6 +3585,98 @@
       ]
     },
     {
+      "name": "St. Michael's Church, Ipoh",
+      "address": "24, Jalan Gereja (Church Road), 30300 Ipoh, Perak",
+      "latitude": 4.5932422,
+      "longitude": 101.0871497,
+      "phone": null,
+      "website": "https://www.smcipoh.com",
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Prayers at 7:30 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Preceded by Prayers at 10:00 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "05:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass (English and Mandarin)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": "Bilingual Mass (English and Mandarin)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Prayers at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Paul's Church, Bukit Tengah",
       "address": "Jalan Bukit Tengah, Bukit Tengah, 14000 Bukit Mertajam, Pulau Pinang",
       "latitude": 5.3526728,
