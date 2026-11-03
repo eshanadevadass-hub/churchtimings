@@ -3602,6 +3602,26 @@
       ]
     },
     {
+      "name": "Peace Community Church, KL",
+      "address": "2-2, Block 1, Jalil Link, Jalan Jalil Jaya, Bukit Jalil, 57000 Kuala Lumpur",
+      "latitude": 3.0521546,
+      "longitude": 101.679011,
+      "phone": null,
+      "website": null,
+      "denomination": "Anglican",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Andrew's Church, Bidor",
       "address": "E10, Taman Chit Loong, 35500 Bidor, Perak",
       "latitude": 4.1138177,
