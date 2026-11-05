@@ -2283,6 +2283,62 @@
       ]
     },
     {
+      "name": "Church of St. Francis De Sales, Sitiawan",
+      "address": "5, Taman Maju Indah, 32000 Sitiawan, Perak",
+      "latitude": 4.2108776,
+      "longitude": 100.6979445,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Bilingual Mass in Mandarin and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Bilingual Mass in Mandarin and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "At the Chapel of St. Jane Frances de Chantal, Beruas",
+          "date": null,
+          "weeks": "1"
+        }
+      ]
+    },
+    {
       "name": "Church of St. Francis Xavier, Penang Road",
       "address": "Jalan Penang (Penang Road), 10450 George Town, Pulau Pinang",
       "latitude": 5.4221449,
