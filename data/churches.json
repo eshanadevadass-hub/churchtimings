@@ -1341,6 +1341,26 @@
       ]
     },
     {
+      "name": "Church of Our Lady of Fatima, Kangar",
+      "address": "Jalan Tun Raza, 01000 Kangar, Perlis",
+      "latitude": 6.4409022,
+      "longitude": 100.1853559,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Our Lady of Good Health, Parit Buntar",
       "address": "Taman Raja Sir Chulan, 34200 Parit Buntar, Perak",
       "latitude": 5.1306021,
