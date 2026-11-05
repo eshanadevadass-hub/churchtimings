@@ -879,6 +879,125 @@
       ]
     },
     {
+      "name": "Church of Christ the King, Sungai Petani",
+      "address": "Jalan Kolam Air, Pekan Lama, Sungai Layar, 08000 Sungai Petani, Kedah",
+      "latitude": 5.6498274,
+      "longitude": 100.4896795,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:45",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:45",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Christ the Light, Desa Jaya",
       "address": "36, Jalan 53, Pekan Kepong, 52100 Kuala Lumpur",
       "latitude": 3.2149508,
