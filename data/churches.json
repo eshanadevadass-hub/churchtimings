@@ -195,6 +195,26 @@
       ]
     },
     {
+      "name": "Ave Maris Stella, Langkawi",
+      "address": "Lot 69 & 70, Jalan Pandak Mayah 7, Kuah, 07000 Pulau Langkawi, Kedah",
+      "latitude": 6.3218967,
+      "longitude": 99.8524167,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "20:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Bethel Anglican Church, Puchong Jaya",
       "address": "5, Jalan Kenari 10, Bandar Puchong Jaya, 47100 Puchong, Selangor",
       "latitude": 3.0479534,
