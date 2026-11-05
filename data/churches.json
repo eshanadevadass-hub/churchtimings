@@ -743,6 +743,26 @@
       ]
     },
     {
+      "name": "Chapel of St. Joseph, Bidor",
+      "address": "Jalan Bruseh, Taman Bidor, 35500 Bidor, Perak",
+      "latitude": 4.1104752,
+      "longitude": 101.2909668,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Christ Church, Jinjang",
       "address": "2252 A, Jalan Gereja, Jinjang Utara, 52000 Kuala Lumpur",
       "latitude": 3.2158297,
