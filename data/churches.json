@@ -3964,6 +3964,71 @@
       ]
     },
     {
+      "name": "Church of St. Theresa, Masai",
+      "address": "PLO 684, Jalan Besar, 81750 Masai, Johor",
+      "latitude": 1.4761043,
+      "longitude": 103.8958847,
+      "phone": "07-2512836",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:15",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Theresa, Nilai",
       "address": "Lot 2850, Jalan Besar, Pekan Nilai, 71800 Nilai, Negeri Sembilan",
       "latitude": 2.802079,
@@ -4758,6 +4823,98 @@
           "mass_type": "Chapel Mass — St Anne, UPM Campus Ministry",
           "language": "English",
           "notes": "Every Saturday, at St Anne Chapel, UPM Campus Ministry, Serdang",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Family, Ulu Tiram",
+      "address": "Lot 1062, Jalan Bedara, 81800 Ulu Tiram, Johor",
+      "latitude": 1.5982823,
+      "longitude": 103.8202564,
+      "phone": "07-8631485",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass and Holy Hour",
+          "language": "English",
+          "notes": "Multilingual Mass and Holy Hour",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
           "date": null,
           "weeks": null
         }
