@@ -3467,6 +3467,53 @@
       ]
     },
     {
+      "name": "Church of St. Michael, Alor Setar",
+      "address": "125, Jalan Langgar, 05675 Alor Setar, Kedah",
+      "latitude": 6.1176462,
+      "longitude": 100.3748208,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "5"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Patrick, Kuala Kangsar",
       "address": "Kuala Kangsar, Perak",
       "latitude": 4.7720713,
