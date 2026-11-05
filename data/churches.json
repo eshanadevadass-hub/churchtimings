@@ -5354,6 +5354,26 @@
       ]
     },
     {
+      "name": "Church of the Immaculate Heart of Mary, Pontian",
+      "address": "Jalan Kukup, Pontian Kechil, 82000 Pontian, Johor",
+      "latitude": 1.47547,
+      "longitude": 103.39384,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Most Holy Redeemer, Tanjung Malim",
       "address": "Jalan Haji Mustaffa Raja Kamala, Taman Loke Yew, 35900 Tanjung Malim, Perak",
       "latitude": 3.6794939,
