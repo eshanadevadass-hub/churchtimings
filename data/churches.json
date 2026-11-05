@@ -5260,6 +5260,53 @@
       ]
     },
     {
+      "name": "Church of the Sacred Heart of Jesus, Kulim",
+      "address": "Jalan Tunku Asaad, 09000 Kulim, Kedah",
+      "latitude": 5.3688342,
+      "longitude": 100.5531279,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunset / Sunday Mass",
+          "language": "Tamil",
+          "notes": "Rosary at 4:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Mass, Adoration & Benediction",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Rosary at 4:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Sunset Mass",
+          "language": "Mandarin",
+          "notes": "Rosary at 7:00 PM",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Sacred Heart, Bentong",
       "address": "c/o SMJK Katholik Bentong, Jalan Utama Bentong Makmur, 28700 Bentong, Pahang",
       "latitude": 3.5194453,
