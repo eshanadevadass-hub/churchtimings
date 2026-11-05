@@ -1312,6 +1312,134 @@
       ]
     },
     {
+      "name": "Church of Our Lady of Lourdes, Jalan Silibin, Ipoh",
+      "address": "Jalan Silibin, 30100 Ipoh, Perak",
+      "latitude": 4.6029063,
+      "longitude": 101.0690105,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of Annai Velangkanni, Jelapang",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of Christ the King, Buntong Tiga",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of St. Francis of Assisi, Tasek",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of St. Sebastian, Municipal",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Our Lady of Lourdes, Klang",
       "address": "114, Jalan Tengku Kelana, Kawasan 1, 41000 Klang, Selangor",
       "latitude": 3.0444953,
