@@ -4780,6 +4780,62 @@
       ]
     },
     {
+      "name": "Church of the Most Holy Redeemer, Tanjung Malim",
+      "address": "Jalan Haji Mustaffa Raja Kamala, Taman Loke Yew, 35900 Tanjung Malim, Perak",
+      "latitude": 3.6794939,
+      "longitude": 101.5225815,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Friday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Friday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Nativity of the B.V.M, Jalan New Ferry",
       "address": "3972, Jalan New Ferry, 12100 Butterworth, Pulau Pinang",
       "latitude": 5.3976041,
