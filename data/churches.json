@@ -3525,6 +3525,53 @@
       ]
     },
     {
+      "name": "Church of St. Joseph, Plentong",
+      "address": "Lot 2139, Jalan Bunga Raya, Plentong, 81750 Masai, Johor",
+      "latitude": 1.5224215,
+      "longitude": 103.8221943,
+      "phone": "07-3863061",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Lady of Perpetual Help",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Joseph, Sentul",
       "address": "Jalan Sentul, Sentul, 51000 Kuala Lumpur",
       "latitude": 3.1862392,
