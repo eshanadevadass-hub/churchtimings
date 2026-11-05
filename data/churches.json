@@ -484,6 +484,107 @@
       ]
     },
     {
+      "name": "Cathedral of the Sacred Heart of Jesus, Johor Bahru",
+      "address": "Jalan Kelewang 2, Taman Sri Teberau, 80050 Johor Bahru, Johor",
+      "latitude": 1.4865289,
+      "longitude": 103.7700137,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Includes sign language for the deaf",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Filipino",
+          "notes": "Tagalog Mass",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some listings say 6:45 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some listings say 6:45 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Catholic Mission, Kuala Terengganu",
       "address": "382, Jalan Sultan Omar, Kampung Mengadang Akar, 20300 Kuala Terengganu, Terengganu",
       "latitude": 5.3156667,
