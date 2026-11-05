@@ -5060,6 +5060,116 @@
       ]
     },
     {
+      "name": "Church of the Immaculate Conception, Johor Bahru",
+      "address": "Jalan Abdul Rahman Andak, Taman Ungku, 80888 Johor Bahru, Johor",
+      "latitude": 1.4651299,
+      "longitude": 103.758876,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:15",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "16:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Immaculate Conception, Pulau Tikus",
       "address": "1, Lorong Maktab, Pulau Tikus, 10350 George Town, Pulau Pinang",
       "latitude": 5.4331511,
