@@ -2606,6 +2606,26 @@
       ]
     },
     {
+      "name": "Church of St. John the Baptist, Sungai Siput",
+      "address": "250, Jalan Gereja, Taman Permai, 31100 Sungai Siput, Perak",
+      "latitude": 4.819033,
+      "longitude": 101.071755,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Joseph, Bagan Serai",
       "address": "Kampung Padri, Jalan Bagan Serai - Parit Buntar, 34300 Bagan Serai, Perak",
       "latitude": 5.02347,
