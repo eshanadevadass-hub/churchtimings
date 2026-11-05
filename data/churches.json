@@ -971,6 +971,89 @@
       ]
     },
     {
+      "name": "Church of Christ the King, Kulai",
+      "address": "Jalan Sultanah, Kampung Baru Kulai, 81000 Kulai, Johor",
+      "latitude": 1.6600317,
+      "longitude": 103.600525,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended. 1st Thursday of the month: Adoration & Benediction",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:30",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Christ the King, Subang Jaya",
       "address": "24A, Jalan SS 14/1A, 47500 Subang Jaya, Selangor",
       "latitude": 3.0724621,
