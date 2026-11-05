@@ -3059,6 +3059,98 @@
       ]
     },
     {
+      "name": "Church of St. Elizabeth, Kota Tinggi",
+      "address": "Lot 1251, Jalan Kota Kechil, 81900 Kota Tinggi, Johor",
+      "latitude": 1.7336743,
+      "longitude": 103.9006975,
+      "phone": "07-8828358",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Only when scheduled; contact the parish office to confirm",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "English",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Mandarin",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "English",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Mandarin",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Francis De Sales, Sitiawan",
       "address": "5, Taman Maju Indah, 32000 Sitiawan, Perak",
       "latitude": 4.2108776,
