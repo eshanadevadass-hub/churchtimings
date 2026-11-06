@@ -4289,6 +4289,35 @@
       ]
     },
     {
+      "name": "Church of St. Simon, Labis",
+      "address": "Jalan Besar, 85300 Labis, Johor",
+      "latitude": 2.3868877,
+      "longitude": 103.0199613,
+      "phone": "07-9251025",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Theresa, Masai",
       "address": "PLO 684, Jalan Besar, 81750 Masai, Johor",
       "latitude": 1.4761043,
