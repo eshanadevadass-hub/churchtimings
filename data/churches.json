@@ -4357,6 +4357,89 @@
       ]
     },
     {
+      "name": "Church of St. Mary, Ayer Salak",
+      "address": "Kampung Ayer Salak, 75250 Melaka",
+      "latitude": 2.2689375,
+      "longitude": 102.1668125,
+      "phone": "06-3512717",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:30",
+          "mass_type": "First Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        }
+      ]
+    },
+    {
       "name": "Church of St. Matthew, Tangkak",
       "address": "Jalan Sialang, 84900 Tangkak, Johor",
       "latitude": 2.2693746,
