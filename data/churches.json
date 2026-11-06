@@ -4354,6 +4354,35 @@
       ]
     },
     {
+      "name": "Church of St. Peter, Jalan Bendahara",
+      "address": "166 Jalan Bendahara, 75100 Melaka",
+      "latitude": 2.2023347,
+      "longitude": 102.2532426,
+      "phone": "06-2822950",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Anticipated Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Peter, Mersing",
       "address": "Jalan Ismail, Mersing Kanan, 86800 Mersing, Johor",
       "latitude": 2.4303175,
