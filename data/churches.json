@@ -4157,6 +4157,100 @@
       ]
     },
     {
+      "name": "Church of St. Peter, Mersing",
+      "address": "Jalan Ismail, Mersing Kanan, 86800 Mersing, Johor",
+      "latitude": 2.4303175,
+      "longitude": 103.8393733,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "10:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Philip, Segamat",
+      "address": "8, Jalan Buloh Kasap, 85000 Segamat, Johor",
+      "latitude": 2.5150584,
+      "longitude": 102.8119053,
+      "phone": null,
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Novena is typically held at 5:30 PM before this Mass on selected Saturdays",
+          "date": null,
+          "weeks": "1,3,5"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "3"
+        }
+      ]
+    },
+    {
       "name": "Church of St. Theresa, Masai",
       "address": "PLO 684, Jalan Besar, 81750 Masai, Johor",
       "latitude": 1.4761043,
