@@ -2644,6 +2644,44 @@
       ]
     },
     {
+      "name": "Church of St. Andrew, Muar",
+      "address": "60, Jalan Salleh, 84000 Muar, Johor",
+      "latitude": 2.0529511,
+      "longitude": 102.5720616,
+      "phone": "06-9521034",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Anne, Bukit Mertajam",
       "address": "Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang",
       "latitude": 5.3526016,
