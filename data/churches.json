@@ -4164,6 +4164,44 @@
       ]
     },
     {
+      "name": "Church of St. Matthew, Tangkak",
+      "address": "Jalan Sialang, 84900 Tangkak, Johor",
+      "latitude": 2.2693746,
+      "longitude": 102.533645,
+      "phone": "06-9783639",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "First Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Michael, Alor Setar",
       "address": "125, Jalan Langgar, 05675 Alor Setar, Kedah",
       "latitude": 6.1176462,
