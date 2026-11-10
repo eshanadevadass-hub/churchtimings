@@ -273,6 +273,89 @@
       ]
     },
     {
+      "name": "Blessed Sacrament Church, BDC",
+      "address": "Taman Satria Jaya, Jalan Stutong BDC, Stampin, 93250 Kuching, Sarawak",
+      "latitude": 1.5040625,
+      "longitude": 110.3530625,
+      "phone": "082-503665",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Grotto of Our Lady",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "In the Main Church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
@@ -9013,6 +9096,80 @@
           "day_of_week": "Sunday",
           "time": "09:00",
           "mass_type": "Sunday Service",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Peter's Church, Padungan",
+      "address": "Central Road East, Padungan, 93100 Kuching, Sarawak",
+      "latitude": 1.5518125,
+      "longitude": 110.3594375,
+      "phone": "082-429140",
+      "website": "https://stpeterpadungan.my",
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
           "language": "English",
           "notes": null,
           "date": null,
