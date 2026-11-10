@@ -6053,6 +6053,134 @@
       ]
     },
     {
+      "name": "Church of the Holy Nativity, Terawi",
+      "address": "Terawi, Penampang, Sabah (P.O. Box 218, 89507 Penampang)",
+      "latitude": 5.8995625,
+      "longitude": 116.0776875,
+      "phone": "088-761495",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "First Sunday Mass",
+          "language": "Kadazan",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Second Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": "Saturday Rosary at 4:45 PM and Novena at 5:15 PM beforehand",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Holy Redeemer, Klang",
       "address": "Persiaran Rajawali, Kawasan 17, 41150 Klang, Selangor",
       "latitude": 3.062183,
