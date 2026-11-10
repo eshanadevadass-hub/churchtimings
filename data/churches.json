@@ -7893,6 +7893,116 @@
       ]
     },
     {
+      "name": "St. Ann's Church, Padawan",
+      "address": "10th Mile, Jalan Kuching-Serian, Kota Padawan, 93250 Kuching, Sarawak",
+      "latitude": 1.4235625,
+      "longitude": 110.3259375,
+      "phone": "082-611757",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Celebrated in English, Iban or Biatah",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Friends of St. Francis Mass",
+          "language": "English",
+          "notes": "Friends of St. Francis Mass",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "St. Barnabas Church, Klang",
       "address": "4, Jalan Dato Hamzah, 41000 Klang, Selangor",
       "latitude": 3.041202,
