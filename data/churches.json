@@ -4865,6 +4865,89 @@
       ]
     },
     {
+      "name": "Church of St. Simon, Likas",
+      "address": "Jalan Punai Tanah, Likas, Kota Kinabalu, Sabah",
+      "latitude": 5.9819229,
+      "longitude": 116.1013079,
+      "phone": "088-212713",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 8:30 PM – 9:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Theresa, Gajah Berang",
       "address": "261 Jalan Gajah Berang, 75200 Melaka",
       "latitude": 2.2067266,
@@ -5127,6 +5210,89 @@
           "time": "18:00",
           "mass_type": "Sunday Vigil Mass",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Thomas, Kepayan",
+      "address": "11 Lorong Bunga Tanjung 1, Kepayan Low Cost Housing, 88100 Kota Kinabalu, Sabah",
+      "latitude": 5.9238375,
+      "longitude": 116.0585403,
+      "phone": "088-215193",
+      "website": null,
+      "denomination": "Roman Catholic",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Kadazan",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "Kadazan",
           "notes": null,
           "date": null,
           "weeks": null
