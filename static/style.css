@@ -148,6 +148,7 @@ input[type="password"],
 input[type="time"],
 input[type="number"],
 input[type="date"],
+input[type="search"],
 select {
   padding: 8px 10px;
   border: 1px solid var(--color-border);
@@ -483,6 +484,11 @@ button:hover,
   font-weight: 600;
   color: var(--color-text-muted);
   min-width: 100px;
+}
+
+.filter-row input[type="search"] {
+  width: 220px;
+  max-width: 100%;
 }
 
 .filter-row select {
