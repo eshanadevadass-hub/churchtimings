@@ -39,6 +39,18 @@ def ensure_schema():
             raise
 
 
+def search_key(value):
+    """Lower-case and strip punctuation, so "st josephs" finds "St. Joseph's"."""
+    return " ".join(re.sub(r"[^\w\s]", "", (value or "").casefold()).split())
+
+
+def matches_name_query(church, query):
+    """True when every word typed appears in the church's name or address."""
+    words = search_key(query).split()
+    haystack = search_key(f"{church.name} {church.address or ''}")
+    return all(word in haystack for word in words)
+
+
 def weekly_schedule(timings):
     grouped = {}
     for t in sorted(timings, key=lambda t: t.sort_key()):
@@ -119,6 +131,7 @@ def register_routes(app):
         if when not in WHEN_OPTIONS:
             when = "any"
         church_id = request.args.get("church_id", "").strip()
+        church_name = " ".join(request.args.get("church_name", "").split())[:100]
 
         # Distances are only shown when measured from the user's own position, never from
         # an area's centre. During an area search the user's position travels separately
@@ -154,6 +167,11 @@ def register_routes(app):
         churches = all_churches
         if church_id:
             churches = [c for c in churches if str(c.id) == church_id]
+        if church_name:
+            # A full name picked from the list means exactly that church, even when its
+            # name is part of another's.
+            exact = [c for c in churches if search_key(c.name) == search_key(church_name)]
+            churches = exact or [c for c in churches if matches_name_query(c, church_name)]
         results = []
         for c in churches:
             distance = haversine_km(*user_pos, c.latitude, c.longitude) if user_pos else None
@@ -221,6 +239,7 @@ def register_routes(app):
             selected_language=language,
             selected_when=when,
             selected_church_id=church_id,
+            selected_church_name=church_name,
             schedules_updated=os.environ.get("SCHEDULES_UPDATED_LABEL", datetime.now().strftime("%B %Y")),
             feedback_email=os.environ.get("FEEDBACK_EMAIL") or os.environ.get("CHURCH_EMAIL", ""),
         )
