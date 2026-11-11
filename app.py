@@ -189,7 +189,10 @@ def register_routes(app):
         if church_id:
             churches = [c for c in churches if str(c.id) == church_id]
         if church_name:
-            churches = [c for c in churches if matches_name_query(c, church_name)]
+            # A full name picked from the list means exactly that church, even when its
+            # name is part of another's.
+            exact = [c for c in churches if search_key(c.name) == search_key(church_name)]
+            churches = exact or [c for c in churches if matches_name_query(c, church_name)]
         results = []
         for c in churches:
             distance = haversine_km(*user_pos, c.latitude, c.longitude) if user_pos else None

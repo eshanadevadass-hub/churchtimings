@@ -35,7 +35,7 @@
     <div class="filter-row">
       <label class="filter-label" for="denomination-select">Denomination</label>
       {# The church list depends on the denomination, so clear the church choice when it changes. #}
-      <select id="denomination-select" name="denomination" onchange="document.getElementById('church-select').value=''; this.form.submit()">
+      <select id="denomination-select" name="denomination" onchange="document.getElementById('church-name-input').value=''; this.form.submit()">
         <option value="">All denominations</option>
         {% for d in denominations %}
           <option value="{{ d }}" {% if selected_denomination == d %}selected{% endif %}>{{ d }}</option>
@@ -62,22 +62,14 @@
       </select>
     </div>
     <div class="filter-row">
-      <label class="filter-label" for="church-name-input">Name</label>
-      <input type="search" id="church-name-input" name="church_name" list="church-name-list" value="{{ selected_church_name }}" placeholder="Type a church name or town" maxlength="100" autocomplete="off" enterkeyhint="search" onchange="this.form.submit()">
+      <label class="filter-label" for="church-name-input">Church</label>
+      {# Type to search by name or town, or pick from the list, like the area search above. #}
+      <input type="text" id="church-name-input" name="church_name" list="church-name-list" value="{{ selected_church_name }}" placeholder="Any church" maxlength="100" autocomplete="off" enterkeyhint="search" onchange="this.form.submit()">
       <datalist id="church-name-list">
         {% for c in all_churches %}
           <option value="{{ c.name }}">
         {% endfor %}
       </datalist>
-    </div>
-    <div class="filter-row">
-      <label class="filter-label" for="church-select">Church</label>
-      <select id="church-select" name="church_id" onchange="this.form.submit()">
-        <option value="">Any church</option>
-        {% for c in all_churches %}
-          <option value="{{ c.id }}" {% if selected_church_id == c.id|string %}selected{% endif %}>{{ c.name }}</option>
-        {% endfor %}
-      </select>
     </div>
     <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
   </form>

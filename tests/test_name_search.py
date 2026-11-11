@@ -46,6 +46,17 @@ class NameSearchPageTests(unittest.TestCase):
         self.assertIn('name="church_name"', html)
         self.assertIn('id="church-name-list"', html)
 
+    def test_name_box_replaces_the_church_dropdown(self):
+        html = self.client.get("/").get_data(as_text=True)
+        self.assertNotIn('id="church-select"', html)
+        self.assertEqual(html.count('name="church_name"'), 1)
+
+    def test_picking_a_full_name_gives_just_that_church(self):
+        with app.app_context():
+            name = Church.query.order_by(Church.id).first().name
+        html = self.client.get("/", query_string={"church_name": name}).get_data(as_text=True)
+        self.assertIn("1 matching church<", html)
+
     def test_typed_name_is_kept_in_the_box(self):
         html = self.client.get("/", query_string={"church_name": "zzz nothing"}).get_data(as_text=True)
         self.assertIn('value="zzz nothing"', html)
