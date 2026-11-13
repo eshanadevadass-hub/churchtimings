@@ -157,6 +157,17 @@ select {
   font-size: 0.95rem;
 }
 
+/* The open list of a dropdown is drawn by the browser and follows the select's size,
+   so keep its text modest instead of letting it fill the screen. */
+select {
+  font-size: 0.9rem;
+}
+
+select option {
+  font-size: 0.85rem;
+  padding: 2px 8px;
+}
+
 input:focus,
 select:focus {
   outline: none;
