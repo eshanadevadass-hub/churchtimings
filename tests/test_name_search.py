@@ -44,7 +44,9 @@ class NameSearchPageTests(unittest.TestCase):
     def test_page_offers_a_name_box_with_suggestions(self):
         html = self.client.get("/").get_data(as_text=True)
         self.assertIn('name="church_name"', html)
-        self.assertIn('id="church-name-list"', html)
+        self.assertIn('id="church-listbox"', html)
+        self.assertIn('role="option"', html)
+        self.assertNotIn("church-name-list", html)
 
     def test_name_box_replaces_the_church_dropdown(self):
         html = self.client.get("/").get_data(as_text=True)

@@ -236,6 +236,7 @@ def register_routes(app):
             languages=LANGUAGES,
             days=DAYS_OF_WEEK,
             all_churches=all_churches,
+            church_options=[(c.name, search_key(f"{c.name} {c.address or ''}")) for c in all_churches],
             selected_language=language,
             selected_when=when,
             selected_church_id=church_id,
