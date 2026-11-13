@@ -472,18 +472,15 @@ button:hover,
   min-width: 70px;
 }
 
-.filter-row input[type="text"] {
-  width: 220px;
-  max-width: 100%;
-}
-
+/* The Church field is a type-or-pick box. Dress it like the dropdowns beside it: same
+   width, same chevron, same text colour. */
+.filter-row input[type="text"],
 .filter-row select {
   width: 220px;
   max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  cursor: pointer;
   -webkit-appearance: none;
   appearance: none;
   padding-right: 36px;
@@ -491,6 +488,31 @@ button:hover,
   background-repeat: no-repeat;
   background-position: right 14px center;
   background-size: 12px 8px;
+}
+
+.filter-row select {
+  cursor: pointer;
+}
+
+.filter-row input[type="text"] {
+  font-size: 0.9rem;
+  height: 34px;
+}
+
+.filter-row input[type="text"]::placeholder {
+  color: var(--color-text);
+  opacity: 1;
+}
+
+/* Hide the browser's own list arrow but keep it clickable, laid over our chevron, so a
+   click on the right edge still opens the list of churches. */
+.filter-row input[type="text"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  width: 36px;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
 }
 
 .results-header-row {
