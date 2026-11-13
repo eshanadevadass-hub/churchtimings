@@ -63,13 +63,16 @@
     </div>
     <div class="filter-row">
       <label class="filter-label" for="church-name-input">Church</label>
-      {# Type to search by name or town, or pick from the list, like the area search above. #}
-      <input type="text" id="church-name-input" name="church_name" list="church-name-list" value="{{ selected_church_name }}" placeholder="Any church" maxlength="100" autocomplete="off" enterkeyhint="search" onchange="this.form.submit()">
-      <datalist id="church-name-list">
-        {% for c in all_churches %}
-          <option value="{{ c.name }}">
-        {% endfor %}
-      </datalist>
+      {# Type to search by name or town, or pick from the list. The list is our own (not the browser's
+         datalist) so it can match the Language and When dropdowns in size and style. #}
+      <div class="combo" id="church-combo">
+        <input type="text" id="church-name-input" name="church_name" value="{{ selected_church_name }}" placeholder="Any church" maxlength="100" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="church-listbox">
+        <ul class="combo-list" id="church-listbox" role="listbox" hidden>
+          {% for name, key in church_options %}
+            <li role="option" data-name="{{ name }}" data-key="{{ key }}">{{ name }}</li>
+          {% endfor %}
+        </ul>
+      </div>
     </div>
     <noscript><button type="submit" class="button-outline">Apply filters</button></noscript>
   </form>
@@ -256,6 +259,91 @@
       }
       updateCountdowns();
       setInterval(updateCountdowns, 60000);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var input = document.getElementById("church-name-input");
+      var list = document.getElementById("church-listbox");
+      if (!input || !list) return;
+      var form = input.form;
+      var options = Array.prototype.slice.call(list.children);
+      var active = -1;
+      var submitting = false;
+
+      function clean(text) {
+        return text.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").split(/\s+/).filter(Boolean);
+      }
+      function visible() {
+        return options.filter(function (o) { return !o.hidden; });
+      }
+      function setActive(i) {
+        var shown = visible();
+        if (active >= 0 && options[active]) options[active].classList.remove("is-active");
+        active = -1;
+        if (i < 0 || i >= shown.length) { input.removeAttribute("aria-activedescendant"); return; }
+        active = options.indexOf(shown[i]);
+        shown[i].classList.add("is-active");
+        shown[i].scrollIntoView({ block: "nearest" });
+      }
+      function open() {
+        list.hidden = false;
+        input.setAttribute("aria-expanded", "true");
+      }
+      function close() {
+        list.hidden = true;
+        input.setAttribute("aria-expanded", "false");
+        setActive(-1);
+      }
+      function filter(query) {
+        var words = clean(query);
+        options.forEach(function (o) {
+          var key = o.getAttribute("data-key");
+          o.hidden = !words.every(function (w) { return key.indexOf(w) !== -1; });
+        });
+        var empty = visible().length === 0;
+        list.classList.toggle("is-empty", empty);
+      }
+      function submit() {
+        if (submitting) return;
+        submitting = true;
+        form.submit();
+      }
+      function choose(option) {
+        input.value = option.getAttribute("data-name");
+        close();
+        submit();
+      }
+
+      input.addEventListener("focus", function () { filter(""); open(); });
+      input.addEventListener("click", function () { if (list.hidden) { filter(""); open(); } });
+      input.addEventListener("input", function () { filter(input.value); open(); setActive(visible().length ? 0 : -1); });
+      input.addEventListener("keydown", function (e) {
+        var shown = visible();
+        var at = shown.indexOf(options[active]);
+        if (e.key === "ArrowDown") { e.preventDefault(); if (list.hidden) { filter(input.value); open(); } setActive(Math.min(at + 1, shown.length - 1)); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); setActive(Math.max(at - 1, 0)); }
+        else if (e.key === "Enter") { e.preventDefault(); if (!list.hidden && at >= 0) choose(options[active]); else { close(); submit(); } }
+        else if (e.key === "Escape") { close(); }
+      });
+      // mousedown (not click) so the input keeps focus and the choice isn't lost to a blur.
+      list.addEventListener("mousedown", function (e) {
+        var option = e.target.closest("li");
+        if (option) { e.preventDefault(); choose(option); }
+      });
+      list.addEventListener("mousemove", function (e) {
+        var option = e.target.closest("li");
+        if (option && !option.classList.contains("is-active")) setActive(visible().indexOf(option));
+      });
+      input.addEventListener("blur", function () {
+        close();
+        // Typing a name and tabbing away searches for it, as the old field did.
+        if (input.value !== input.defaultValue) submit();
+      });
+      document.addEventListener("mousedown", function (e) {
+        if (!document.getElementById("church-combo").contains(e.target)) close();
+      });
     })();
   </script>
 {% endblock %}
