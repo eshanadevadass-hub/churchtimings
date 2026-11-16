@@ -246,7 +246,6 @@ def register_routes(app):
             pos_lng=user_pos[1] if user_pos else None,
             user_lat=user_pos[0] if user_pos and place_query else None,
             user_lng=user_pos[1] if user_pos and place_query else None,
-            auto_locate=user_pos is None,
             show_all=show_all,
             total_count=total_count,
             lat=lat,
