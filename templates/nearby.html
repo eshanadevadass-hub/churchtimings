@@ -174,30 +174,19 @@
         status.textContent = message;
       }
 
-      // silent=true: used for the automatic attempt, so failures show no message.
-      function locate(silent) {
+      // Runs only when "Use my location" is pressed, so opening the home page lists every church
+      // and only pressing the button narrows it to the closest few.
+      function locate() {
         if (!("geolocation" in navigator)) {
-          if (!silent) showStatus("Your browser doesn't support location.");
+          showStatus("Your browser doesn't support location.");
           return;
         }
-        if (!silent) showStatus("Getting your location...");
+        showStatus("Getting your location...");
         navigator.geolocation.getCurrentPosition(
           function (position) {
             var params = new URLSearchParams();
-            {% if place_query %}
-            if (silent) {
-              // Keep the area search; the position only drives the distances shown.
-              params.set("q", {{ place_query|tojson }});
-              params.set("ulat", position.coords.latitude);
-              params.set("ulng", position.coords.longitude);
-            } else {
-              params.set("lat", position.coords.latitude);
-              params.set("lng", position.coords.longitude);
-            }
-            {% else %}
             params.set("lat", position.coords.latitude);
             params.set("lng", position.coords.longitude);
-            {% endif %}
             {% if selected_language %}params.set("language", {{ selected_language|tojson }});{% endif %}
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
@@ -206,22 +195,12 @@
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {
-            if (!silent) showStatus("Couldn't get your location. Please allow location access and try again.");
+            showStatus("Couldn't get your location. Please allow location access and try again.");
           }
         );
       }
 
-      btn.addEventListener("click", function () { locate(false); });
-
-      {% if auto_locate %}
-      // If the visitor has already allowed location for this site, use it without needing a click.
-      // Only runs while the page does not yet have the user's position, so it cannot loop.
-      if (navigator.permissions && navigator.permissions.query) {
-        navigator.permissions.query({ name: "geolocation" }).then(function (result) {
-          if (result.state === "granted") locate(true);
-        }).catch(function () {});
-      }
-      {% endif %}
+      btn.addEventListener("click", locate);
 
       // Live countdown
       function updateCountdowns() {
