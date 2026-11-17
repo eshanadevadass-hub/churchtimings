@@ -11,7 +11,7 @@ from models import db, Church, DAYS_OF_WEEK
 from routing import driving_distances_km
 from scheduling import next_mass, now_local, format_relative
 
-LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese"]
+LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban", "Nepali", "Urdu", "Cantonese", "Filipino", "Kadazan"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 

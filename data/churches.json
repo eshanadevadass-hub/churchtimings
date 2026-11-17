@@ -1,6 +1,162 @@
 {
   "churches": [
     {
+      "name": "Ave Maris Stella, Langkawi",
+      "address": "Lot 69 & 70, Jalan Pandak Mayah 7, Kuah, 07000 Pulau Langkawi, Kedah",
+      "latitude": 6.3218967,
+      "longitude": 99.8524167,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "20:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Blessed Sacrament Church, BDC",
+      "address": "Taman Satria Jaya, Jalan Stutong BDC, Stampin, 93250 Kuching, Sarawak",
+      "latitude": 1.5040625,
+      "longitude": 110.3530625,
+      "phone": "082-503665",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Grotto of Our Lady",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "In the Main Church",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Cathedral of St. Francis Xavier, Keningau",
+      "address": "53 Stesen Luar, Keningau, Sabah",
+      "latitude": 5.3322107,
+      "longitude": 116.1536783,
+      "phone": "087-331154",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Kadazan",
+          "notes": "Kadazan-Dusun Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Bahasa Malaysia / Dusun Mass; scheduled 8:00 AM – 10:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Scheduled 11:00 AM – 12:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:45",
+          "mass_type": "Saturday Sunset Vigil Mass",
+          "language": "English",
+          "notes": "Scheduled 5:45 PM – 6:00 PM",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Cathedral of St. John the Evangelist",
       "address": "5, Jalan Bukit Nanas, 50250 Kuala Lumpur",
       "latitude": 3.1498505,
@@ -95,6 +251,261 @@
           "mass_type": "Sunday Vigil Mass",
           "language": "English",
           "notes": "Preceded by Rosary & Novena at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Cathedral of St. Mary, Sandakan",
+      "address": "Jalan Puncak, Sandakan, Sabah",
+      "latitude": 5.839938,
+      "longitude": 118.11153,
+      "phone": "089-212623",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Held at St. Joseph Church, Sandakan (affiliated church), not at the Cathedral",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Cathedral of the Holy Spirit, Green Lane",
+      "address": "Green Lane, Taman Besi, 11600 George Town, Pulau Pinang",
+      "latitude": 5.3938909,
+      "longitude": 100.3018366,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "2nd Sunday of the month only",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "1st Sunday of the month only",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:10",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Vespers at 6:10 pm, followed by Mass. Last Friday of the month: Mass at 6:30 pm followed by a Holy Hour",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:40",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Lauds at 6:40 am, followed by Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Cathedral of the Sacred Heart of Jesus, Johor Bahru",
+      "address": "Jalan Kelewang 2, Taman Sri Teberau, 80050 Johor Bahru, Johor",
+      "latitude": 1.4865289,
+      "longitude": 103.7700137,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Includes sign language for the deaf",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Filipino",
+          "notes": "Tagalog Mass",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some listings say 6:45 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some listings say 6:45 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
           "date": null,
           "weeks": null
         }
@@ -371,6 +782,225 @@
       ]
     },
     {
+      "name": "Chapel of St. Joseph, Bidor",
+      "address": "Jalan Bruseh, Taman Bidor, 35500 Bidor, Perak",
+      "latitude": 4.1104752,
+      "longitude": 101.2909668,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Christ the King, Kulai",
+      "address": "Jalan Sultanah, Kampung Baru Kulai, 81000 Kulai, Johor",
+      "latitude": 1.6600317,
+      "longitude": 103.600525,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended. 1st Thursday of the month: Adoration & Benediction",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Some parish listings say 7:00 AM; calling ahead is recommended",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:30",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Christ the King, Sungai Petani",
+      "address": "Jalan Kolam Air, Pekan Lama, Sungai Layar, 08000 Sungai Petani, Kedah",
+      "latitude": 5.6498274,
+      "longitude": 100.4896795,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:45",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:45",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Christ the Light, Desa Jaya",
       "address": "36, Jalan 53, Pekan Kepong, 52100 Kuala Lumpur",
       "latitude": 3.2149508,
@@ -438,6 +1068,79 @@
           "mass_type": "Sunday Vigil Mass",
           "language": "English",
           "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Divine Mercy, Bayan Lepas",
+      "address": "117, Jalan Kenari, Sungai Ara, 11900 Bayan Lepas, Pulau Pinang",
+      "latitude": 5.3152269,
+      "longitude": 100.2643853,
+      "phone": null,
+      "website": "https://cdm.my",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Divine Mercy Chaplet at 8:30 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:15 pm",
           "date": null,
           "weeks": null
         }
@@ -617,6 +1320,217 @@
       ]
     },
     {
+      "name": "Church of Our Lady of Fatima of the Holy Rosary, Kota Bharu",
+      "address": "3538-G, Jalan Tuan Guru Nik Abdul Aziz, Kampung Sireh, 15150 Kota Bharu, Kelantan",
+      "latitude": 6.1110589,
+      "longitude": 102.2420879,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "19:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "09:00",
+          "mass_type": "Sunday Liturgy / Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Fatima, Kangar",
+      "address": "Jalan Tun Raza, 01000 Kangar, Perlis",
+      "latitude": 6.4409022,
+      "longitude": 100.1853559,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Good Health, Parit Buntar",
+      "address": "Taman Raja Sir Chulan, 34200 Parit Buntar, Perak",
+      "latitude": 5.1306021,
+      "longitude": 100.4883092,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass in Tamil, English and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Guadalupe, Krubong",
+      "address": "Lot 2768, Jalan PK 26, Taman Perindustrian Krubong, 75250 Melaka",
+      "latitude": 2.2783125,
+      "longitude": 102.2410625,
+      "phone": "06-3369113",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Our Lady of Guadalupe, Puchong",
       "address": "8437, Jalan Industri PBP 1/2, Taman Industri, 47100 Puchong, Selangor",
       "latitude": 3.0132044,
@@ -700,6 +1614,133 @@
           "day_of_week": "Saturday",
           "time": "18:00",
           "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Lourdes, Jalan Silibin, Ipoh",
+      "address": "Jalan Silibin, 30100 Ipoh, Perak",
+      "latitude": 4.6029063,
+      "longitude": 101.0690105,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of Annai Velangkanni, Jelapang",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of Christ the King, Buntong Tiga",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of St. Francis of Assisi, Tasek",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "At the Chapel of St. Sebastian, Municipal",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:30",
+          "mass_type": "Saturday Mass",
           "language": "English",
           "notes": null,
           "date": null,
@@ -856,6 +1897,261 @@
           "day_of_week": "Sunday",
           "time": "09:00",
           "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of Sorrows, Jalan Macalister",
+      "address": "33, Jalan Macalister, 10400 George Town, Pulau Pinang",
+      "latitude": 5.41423,
+      "longitude": 100.32679,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Included in the English Mass on the 1st Sunday of the month",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:45",
+          "mass_type": "Sunday Mass",
+          "language": "Filipino",
+          "notes": "Tagalog Mass",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Followed by Adoration. Holy Hour after Mass on the 1st Friday of the month",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Lady of the Sacred Heart, Klian Pauh, Taiping",
+      "address": "Jalan Lumba Kuda, Klian Pauh, 34000 Taiping, Perak",
+      "latitude": 4.8637697,
+      "longitude": 100.7511966,
+      "phone": null,
+      "website": "https://www.taipingcatholic.org/",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass at St. Louis Church",
+          "language": "Bahasa Malaysia",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Language rotates by Sunday of the month: Bahasa Malaysia on the 2nd Sunday",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass at St. Louis Church",
+          "language": "English",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Language rotates by Sunday of the month: English on the 4th Sunday",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass at St. Louis Church",
+          "language": "Mandarin",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Language rotates by Sunday of the month: Mandarin on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass at St. Louis Church",
+          "language": "Tamil",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Language rotates by Sunday of the month: Tamil on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "2nd and 4th Sundays only",
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "1st and 3rd Sundays only",
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Holy Mass at St. Louis Church",
+          "language": "English",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Preceded by Divine Mercy Prayers at 5:30 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass at St. Louis Church",
+          "language": "English",
+          "notes": "Held at St. Louis Church, 288 Jalan Convent. Preceded by Rosary at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of Our Mother of Perpetual Help, Ipoh Garden",
+      "address": "1, Jalan La Salle, Taman Hock Lee, Taman Ipoh, 31400 Ipoh, Perak",
+      "latitude": 4.6098994,
+      "longitude": 101.1169572,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "2,3,4,5"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:45",
+          "mass_type": "Sunset Mass",
           "language": "English",
           "notes": null,
           "date": null,
@@ -1210,6 +2506,152 @@
       ]
     },
     {
+      "name": "Church of St. Andrew, Muar",
+      "address": "60, Jalan Salleh, 84000 Muar, Johor",
+      "latitude": 2.0529511,
+      "longitude": 102.5720616,
+      "phone": "06-9521034",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Anne, Bukit Mertajam",
+      "address": "Jalan Kulim, 14000 Bukit Mertajam, Pulau Pinang",
+      "latitude": 5.3526016,
+      "longitude": 100.4771682,
+      "phone": null,
+      "website": "https://minorbasilicastannebm.com",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "1st Sunday of the month only",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "The language of this Mass varies by Sunday of the month",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:45",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Sacred Heart Chaplet followed by Mass and Adoration of the Blessed Sacrament",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Anne, Port Klang",
       "address": "Jalan Tengku Badar, Kawasan 13, 42000 Pelabuhan Klang, Selangor",
       "latitude": 3.0092878,
@@ -1374,6 +2816,472 @@
       ]
     },
     {
+      "name": "Church of St. Anthony, Cha'ah",
+      "address": "32, Jalan Yew Chor, 85400 Cha'ah, Johor",
+      "latitude": 2.2506059,
+      "longitude": 103.0441505,
+      "phone": "07-9261994",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Anthony, Nibong Tebal",
+      "address": "Jalan Ooi Kar Seng, 14300 Nibong Tebal, Pulau Pinang",
+      "latitude": 5.1711151,
+      "longitude": 100.4727425,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 2nd, 4th and 5th Sundays",
+          "date": null,
+          "weeks": "2,4,5"
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Anthony, Teluk Intan",
+      "address": "Jalan Mah Pooi Soo, Bandar Lama, 36000 Teluk Intan, Perak",
+      "latitude": 4.0271545,
+      "longitude": 101.0231246,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Some regional schedules list this Mass as 9:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Indonesian / Bahasa Malaysia Mass",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Chapel Mass",
+          "language": "English",
+          "notes": "At the Chapel of Our Lady of Fatima, Bagan Datuk",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Chapel Mass",
+          "language": "English",
+          "notes": "At the Chapel of St. John the Evangelist, Langkap",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "3,4,5"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Elizabeth, Kota Tinggi",
+      "address": "Lot 1251, Jalan Kota Kechil, 81900 Kota Tinggi, Johor",
+      "latitude": 1.7336743,
+      "longitude": 103.9006975,
+      "phone": "07-8828358",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Only when scheduled; contact the parish office to confirm",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "English",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Mandarin",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia). Holy Rosary at 5:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "English",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Mandarin",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass",
+          "language": "Tamil",
+          "notes": "Multilingual Mass (English, Tamil, Mandarin, Bahasa Malaysia)",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Francis De Sales, Sitiawan",
+      "address": "5, Taman Maju Indah, 32000 Sitiawan, Perak",
+      "latitude": 4.2108776,
+      "longitude": 100.6979445,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Bilingual Mass in Mandarin and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Bilingual Mass in Mandarin and Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "At the Chapel of St. Jane Frances de Chantal, Beruas",
+          "date": null,
+          "weeks": "1"
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Francis Xavier, Jalan Banda Kaba",
+      "address": "12 Jalan Banda Kaba, Bandar Hilir, 75000 Melaka",
+      "latitude": 2.19525,
+      "longitude": 102.25063889,
+      "phone": "06-2824770",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:45",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "13:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "16:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "16:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Francis Xavier, Penang Road",
+      "address": "Jalan Penang (Penang Road), 10450 George Town, Pulau Pinang",
+      "latitude": 5.4221449,
+      "longitude": 100.3324042,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Holy Hour on Mondays from 11:30 am to 12:35 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Way of the Cross at 6:00 pm, followed by Mass",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Francis of Assisi, Cheras",
       "address": "7th Miles, Jalan Cheras, 43200 Cheras, Selangor",
       "latitude": 3.0794485,
@@ -1479,6 +3387,88 @@
           "notes": "Preceded by Novena at 5:30 pm",
           "date": null,
           "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Henry, Batu Pahat",
+      "address": "6, Jalan Indah, 83000 Batu Pahat, Johor",
+      "latitude": 1.8415221,
+      "longitude": 102.9346473,
+      "phone": "07-4341828",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "08:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "3"
         }
       ]
     },
@@ -1621,6 +3611,164 @@
           "time": "18:00",
           "mass_type": "Sunday Vigil Mass",
           "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. John Britto, Sungai Pinang Road",
+      "address": "139, Jalan Sungai Pinang, 10150 George Town, Pulau Pinang",
+      "latitude": 5.4053792,
+      "longitude": 100.3196976,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. John the Baptist, Sungai Siput",
+      "address": "250, Jalan Gereja, Taman Permai, 31100 Sungai Siput, Perak",
+      "latitude": 4.819033,
+      "longitude": 101.071755,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Joseph, Bagan Serai",
+      "address": "Kampung Padri, Jalan Bagan Serai - Parit Buntar, 34300 Bagan Serai, Perak",
+      "latitude": 5.02347,
+      "longitude": 100.52664,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 2nd and 4th Sundays",
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 1st and 3rd Sundays",
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 1st to 4th Sundays",
+          "date": null,
+          "weeks": "1,2,3,4"
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Joseph, Batu Gajah",
+      "address": "Jalan Changkat, Taman Melor, 31000 Batu Gajah, Perak",
+      "latitude": 4.4812021,
+      "longitude": 101.0358017,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Joseph, Plentong",
+      "address": "Lot 2139, Jalan Bunga Raya, Plentong, 81750 Masai, Johor",
+      "latitude": 1.5224215,
+      "longitude": 103.8221943,
+      "phone": "07-3863061",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Lady of Perpetual Help",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
           "notes": null,
           "date": null,
           "weeks": null
@@ -1801,6 +3949,354 @@
       ]
     },
     {
+      "name": "Church of St. Louis, Jalan Convent, Taiping",
+      "address": "288, Jalan Convent, 34000 Taiping, Perak",
+      "latitude": 4.8456828,
+      "longitude": 100.7361111,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Language rotates by Sunday of the month: Bahasa Malaysia on the 2nd Sunday",
+          "date": null,
+          "weeks": "2"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "English",
+          "notes": "Language rotates by Sunday of the month: English on the 4th Sunday",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Mandarin",
+          "notes": "Language rotates by Sunday of the month: Mandarin on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Holy Mass",
+          "language": "Tamil",
+          "notes": "Language rotates by Sunday of the month: Tamil on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Holy Mass",
+          "language": "English",
+          "notes": "Preceded by Divine Mercy Prayers at 5:30 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Rosary at 5:15 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Louis, Kluang",
+      "address": "4, Jalan Omar, 86000 Kluang, Johor",
+      "latitude": 2.0380992,
+      "longitude": 103.3168368,
+      "phone": "07-7712053",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "2,3,4,5"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Mass & Adoration",
+          "language": "English",
+          "notes": "Mass and Adoration in English",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:15",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Mary, Ayer Salak",
+      "address": "Kampung Ayer Salak, 75250 Melaka",
+      "latitude": 2.2689375,
+      "longitude": 102.1668125,
+      "phone": "06-3512717",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:45",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:30",
+          "mass_type": "First Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Matthew, Tangkak",
+      "address": "Jalan Sialang, 84900 Tangkak, Johor",
+      "latitude": 2.2693746,
+      "longitude": 102.533645,
+      "phone": "06-9783639",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "First Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Michael, Alor Setar",
+      "address": "125, Jalan Langgar, 05675 Alor Setar, Kedah",
+      "latitude": 6.1176462,
+      "longitude": 100.3748208,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "5"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Friday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Patrick, Kuala Kangsar",
+      "address": "Kuala Kangsar, Perak",
+      "latitude": 4.7720713,
+      "longitude": 100.9408776,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of St. Paul the Apostle, KKB",
       "address": "Jalan Rasathurai, 44000 Kuala Kubu Bharu, Selangor",
       "latitude": 3.5649381,
@@ -1877,6 +4373,382 @@
           "time": "08:00",
           "mass_type": "Sunday Mass",
           "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Peter, Jalan Bendahara",
+      "address": "166 Jalan Bendahara, 75100 Melaka",
+      "latitude": 2.2023347,
+      "longitude": 102.2532426,
+      "phone": "06-2822950",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Anticipated Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Peter, Mersing",
+      "address": "Jalan Ismail, Mersing Kanan, 86800 Mersing, Johor",
+      "latitude": 2.4303175,
+      "longitude": 103.8393733,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Saturday",
+          "time": "10:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Philip, Segamat",
+      "address": "8, Jalan Buloh Kasap, 85000 Segamat, Johor",
+      "latitude": 2.5150584,
+      "longitude": 102.8119053,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Novena is typically held at 5:30 PM before this Mass on selected Saturdays",
+          "date": null,
+          "weeks": "1,3,5"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "3"
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Simon, Labis",
+      "address": "Jalan Besar, 85300 Labis, Johor",
+      "latitude": 2.3868877,
+      "longitude": 103.0199613,
+      "phone": "07-9251025",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Simon, Likas",
+      "address": "Jalan Punai Tanah, Likas, Kota Kinabalu, Sabah",
+      "latitude": 5.9819229,
+      "longitude": 116.1013079,
+      "phone": "088-212713",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 8:30 PM – 9:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Scheduled 6:30 PM – 7:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Theresa, Gajah Berang",
+      "address": "261 Jalan Gajah Berang, 75200 Melaka",
+      "latitude": 2.2067266,
+      "longitude": 102.2421022,
+      "phone": "06-2815485 / 06-2830346",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:15",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of St. Theresa, Masai",
+      "address": "PLO 684, Jalan Besar, 81750 Masai, Johor",
+      "latitude": 1.4761043,
+      "longitude": 103.8958847,
+      "phone": "07-2512836",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:00 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:15",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
           "notes": null,
           "date": null,
           "weeks": null
@@ -2003,6 +4875,88 @@
       ]
     },
     {
+      "name": "Church of St. Thomas, Kepayan",
+      "address": "11 Lorong Bunga Tanjung 1, Kepayan Low Cost Housing, 88100 Kota Kinabalu, Sabah",
+      "latitude": 5.9238375,
+      "longitude": 116.0585403,
+      "phone": "088-215193",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "Kadazan",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "Kadazan",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of Sts. Peter & Paul, Banting",
       "address": "140, Jalan Kekwa, Taman Seri Telok Datok, 42700 Banting, Selangor",
       "latitude": 2.8176369,
@@ -2087,6 +5041,79 @@
           "day_of_week": "Sunday",
           "time": "11:30",
           "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Assumption, Lebuh Farquhar",
+      "address": "3, Lebuh Farquhar, 10200 George Town, Pulau Pinang",
+      "latitude": 5.420483,
+      "longitude": 100.3378121,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "12:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "12:30",
+          "mass_type": "Saturday Mass",
           "language": "English",
           "notes": null,
           "date": null,
@@ -2504,6 +5531,370 @@
       ]
     },
     {
+      "name": "Church of the Holy Family, Ulu Tiram",
+      "address": "Lot 1062, Jalan Bedara, 81800 Ulu Tiram, Johor",
+      "latitude": 1.5982823,
+      "longitude": 103.8202564,
+      "phone": "07-8631485",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:15",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Multilingual Mass and Holy Hour",
+          "language": "English",
+          "notes": "Multilingual Mass and Holy Hour",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "20:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Name of Jesus, Balik Pulau",
+      "address": "Jalan Balik Pulau, 11000 Balik Pulau, Pulau Pinang",
+      "latitude": 5.3527694,
+      "longitude": 100.2373939,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena at 6:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Name of Mary, Simpang Ampat",
+      "address": "Lorong Permatang Tinggi Indah 1, Permatang Tinggi, 14100 Simpang Ampat, Pulau Pinang",
+      "latitude": 5.29458,
+      "longitude": 100.47979,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "3rd Sunday of the month only, at St. Joseph Chapel, Juru",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena to Our Mother of Perpetual Help at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Holy Nativity, Terawi",
+      "address": "Terawi, Penampang, Sabah (P.O. Box 218, 89507 Penampang)",
+      "latitude": 5.8995625,
+      "longitude": 116.0776875,
+      "phone": "088-761495",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "First Sunday Mass",
+          "language": "Kadazan",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Second Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "17:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:30",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": "Saturday Rosary at 4:45 PM and Novena at 5:15 PM beforehand",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Holy Redeemer, Klang",
       "address": "Persiaran Rajawali, Kawasan 17, 41150 Klang, Selangor",
       "latitude": 3.062183,
@@ -2750,6 +6141,371 @@
       ]
     },
     {
+      "name": "Church of the Immaculate Conception, Johor Bahru",
+      "address": "Jalan Abdul Rahman Andak, Taman Ungku, 80888 Johor Bahru, Johor",
+      "latitude": 1.4651299,
+      "longitude": 103.758876,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:15",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "16:00",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Saturday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Immaculate Conception, Pulau Tikus",
+      "address": "1, Lorong Maktab, Pulau Tikus, 10350 George Town, Pulau Pinang",
+      "latitude": 5.4331511,
+      "longitude": 100.3092855,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "On the 1st Sunday of the month there may be multilingual or Bahasa variations",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Rotating language Mass: Bahasa Malaysia on the 3rd Sunday",
+          "date": null,
+          "weeks": "3"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Rotating language Mass: English on the 1st Sunday",
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Rotating language Mass: Tamil on the 2nd and 4th Sundays",
+          "date": null,
+          "weeks": "2,4"
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Angelus at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Novena Devotion at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Immaculate Heart of Mary, Pontian",
+      "address": "Jalan Kukup, Pontian Kechil, 82000 Pontian, Johor",
+      "latitude": 1.47547,
+      "longitude": 103.39384,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Most Holy Redeemer, Tanjung Malim",
+      "address": "Jalan Haji Mustaffa Raja Kamala, Taman Loke Yew, 35900 Tanjung Malim, Perak",
+      "latitude": 3.6794939,
+      "longitude": 101.5225815,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Friday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "20:00",
+          "mass_type": "Friday Mass",
+          "language": "Tamil",
+          "notes": "Bilingual Mass in English and Tamil",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Saturday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Nativity of the B.V.M, Jalan New Ferry",
+      "address": "3972, Jalan New Ferry, 12100 Butterworth, Pulau Pinang",
+      "latitude": 5.3976041,
+      "longitude": 100.3718125,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Novena",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Risen Christ",
       "address": "18, Jalan Sungkai, Taman Rainbow, 51100 Kuala Lumpur",
       "latitude": 3.192805,
@@ -2869,6 +6625,52 @@
       ]
     },
     {
+      "name": "Church of the Sacred Heart of Jesus, Kulim",
+      "address": "Jalan Tunku Asaad, 09000 Kulim, Kedah",
+      "latitude": 5.3688342,
+      "longitude": 100.5531279,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunset / Sunday Mass",
+          "language": "Tamil",
+          "notes": "Rosary at 4:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Mass, Adoration & Benediction",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Rosary at 4:30 PM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:30",
+          "mass_type": "Sunset Mass",
+          "language": "Mandarin",
+          "notes": "Rosary at 7:00 PM",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
       "name": "Church of the Sacred Heart, Bentong",
       "address": "c/o SMJK Katholik Bentong, Jalan Utama Bentong Makmur, 28700 Bentong, Pahang",
       "latitude": 3.5194453,
@@ -2938,6 +6740,88 @@
           "notes": null,
           "date": null,
           "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Church of the Sacred Heart, Kampar",
+      "address": "1, Taman Ros, 31900 Kampar, Perak",
+      "latitude": 4.3077233,
+      "longitude": 101.1540136,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:00",
+          "mass_type": "Daily Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Friday Mass or Devotion",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:00",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": "1,3"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Saturday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": "2,4"
         }
       ]
     },
@@ -3025,6 +6909,996 @@
           "day_of_week": "Saturday",
           "time": "18:00",
           "mass_type": "Sunday Vigil Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Risen Christ Church, Air Itam",
+      "address": "60A, Jalan Air Itam, Kampung Pisang, 11500 Ayer Itam, Pulau Pinang",
+      "latitude": 5.404691,
+      "longitude": 100.2820779,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Preceded by Adoration",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "17:30",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Listed as 5:30 pm; a Novena & Mass is also listed at 6:00 pm",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Novena & Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Sacred Heart Cathedral, Kota Kinabalu",
+      "address": "14B Jalan Menteri, off Jalan Tunku Abdul Rahman, 88000 Kota Kinabalu, Sabah",
+      "latitude": 5.965,
+      "longitude": 116.072,
+      "phone": "088-224741",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Tamil",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": "English/Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Sacred Heart Cathedral, Sibu",
+      "address": "1 Jalan Lanang, 96007 Sibu, Sarawak",
+      "latitude": 2.2868125,
+      "longitude": 111.8321875,
+      "phone": "084-313898",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Iban",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "12:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "12:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "12:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "12:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "06:15",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "12:15",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "First Friday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": "1"
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:15",
+          "mass_type": "Saturday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "19:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Ann's Church, Padawan",
+      "address": "10th Mile, Jalan Kuching-Serian, Kota Padawan, 93250 Kuching, Sarawak",
+      "latitude": 1.4235625,
+      "longitude": 110.3259375,
+      "phone": "082-611757",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "16:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "18:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Celebrated in English, Iban or Biatah",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Friends of St. Francis Mass",
+          "language": "English",
+          "notes": "Friends of St. Francis Mass",
+          "date": null,
+          "weeks": "4"
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Public holidays: Mass at 8:00 AM",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph's Cathedral, Kuching",
+      "address": "Batu 1, Jalan Tun Abang Haji Openg, 93000 Kuching, Sarawak",
+      "latitude": 1.5507382,
+      "longitude": 110.342315,
+      "phone": "082-423424",
+      "website": "https://stjosephkuching.org",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "17:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Joseph's Cathedral, Miri",
+      "address": "Jalan Angsana, 98000 Miri, Sarawak",
+      "latitude": 4.3921356,
+      "longitude": 113.9885037,
+      "phone": null,
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:00",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "09:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": "Diocese schedule lists Iban at 9:00 AM, or rotating depending on sub-churches/chapels",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "11:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "07:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:30",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": "English/Bahasa Malaysia",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Michael's Church, Ipoh",
+      "address": "24, Jalan Gereja (Church Road), 30300 Ipoh, Perak",
+      "latitude": 4.5932422,
+      "longitude": 101.0871497,
+      "phone": null,
+      "website": "https://www.smcipoh.com",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "08:00",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": "Preceded by Prayers at 7:30 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:30",
+          "mass_type": "Sunday Mass",
+          "language": "Mandarin",
+          "notes": "Preceded by Prayers at 10:00 am",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "10:30",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "05:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "Bilingual Mass (English and Mandarin)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "07:30",
+          "mass_type": "Weekday Mass",
+          "language": "Mandarin",
+          "notes": "Bilingual Mass (English and Mandarin)",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Sunset Mass",
+          "language": "English",
+          "notes": "Preceded by Prayers at 5:30 pm",
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "St. Peter's Church, Padungan",
+      "address": "Central Road East, Padungan, 93100 Kuching, Sarawak",
+      "latitude": 1.5518125,
+      "longitude": 110.3594375,
+      "phone": "082-429140",
+      "website": "https://stpeterpadungan.my",
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "17:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "19:30",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": "At the Day Chapel",
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        }
+      ]
+    },
+    {
+      "name": "Stella Maris Church, Tanjung Aru",
+      "address": "Jalan Tanjung Aru, Kampung Baru, 88806 Kota Kinabalu, Sabah",
+      "latitude": 5.9559301,
+      "longitude": 116.0518615,
+      "phone": "088-254321",
+      "website": null,
+      "timings": [
+        {
+          "day_of_week": "Sunday",
+          "time": "07:30",
+          "mass_type": "Sunday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Sunday",
+          "time": "10:00",
+          "mass_type": "Sunday Mass",
+          "language": "Bahasa Malaysia",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Monday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Tuesday",
+          "time": "06:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Wednesday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "06:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Thursday",
+          "time": "20:00",
+          "mass_type": "Thursday Evening Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Friday",
+          "time": "18:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "06:00",
+          "mass_type": "Weekday Mass",
+          "language": "English",
+          "notes": null,
+          "date": null,
+          "weeks": null
+        },
+        {
+          "day_of_week": "Saturday",
+          "time": "18:00",
+          "mass_type": "Saturday Sunset Mass",
           "language": "English",
           "notes": null,
           "date": null,
