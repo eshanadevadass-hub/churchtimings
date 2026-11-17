@@ -58,7 +58,6 @@ def main():
                 longitude=entry["longitude"],
                 phone=entry.get("phone"),
                 website=entry.get("website"),
-                denomination=entry.get("denomination") or "Roman Catholic",
             )
             db.session.add(church)
             db.session.flush()

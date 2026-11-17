@@ -81,7 +81,7 @@ class NameSearchPageTests(unittest.TestCase):
 
     def test_works_together_with_the_dropdown_filters(self):
         resp = self.client.get(
-            "/", query_string={"church_name": "church", "language": "English", "when": "any", "denomination": "Roman Catholic"}
+            "/", query_string={"church_name": "church", "language": "English", "when": "any"}
         )
         self.assertEqual(resp.status_code, 200)
 

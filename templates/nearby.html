@@ -2,7 +2,7 @@
 {% block title %}Church Finder{% endblock %}
 {% block content %}
   <h1>Find churches near me</h1>
-  <p class="subtitle">See the closest {% if selected_denomination == 'Roman Catholic' %}Catholic {% elif selected_denomination %}{{ selected_denomination }} {% endif %}churches and when their next {{ 'Mass' if selected_denomination == 'Roman Catholic' else 'service' }} starts.</p>
+  <p class="subtitle">See the closest Catholic churches and when their next Mass starts.</p>
 
   <button type="button" id="locate-btn" class="button button-block">
     <span class="btn-icon">&#128205;&#xFE0E;</span> Use my location
@@ -14,7 +14,6 @@
     <div class="search-input-wrap">
       <button type="submit" class="search-icon-btn" aria-label="Search">&#128269;</button>
       {% if pos_lat is not none %}<input type="hidden" name="ulat" value="{{ pos_lat }}"><input type="hidden" name="ulng" value="{{ pos_lng }}">{% endif %}
-      {% if selected_denomination %}<input type="hidden" name="denomination" value="{{ selected_denomination }}">{% endif %}
       <input type="text" name="q" list="area-list" placeholder="e.g. Kuala Lumpur" value="{{ place_query }}" autocomplete="off">
       <datalist id="area-list">
         {% for area in areas %}
@@ -32,16 +31,6 @@
     {% if user_lat is not none %}<input type="hidden" name="ulat" value="{{ user_lat }}"><input type="hidden" name="ulng" value="{{ user_lng }}">{% endif %}
     {% if show_all %}<input type="hidden" name="all" value="1">{% endif %}
 
-    <div class="filter-row">
-      <label class="filter-label" for="denomination-select">Denomination</label>
-      {# The church list depends on the denomination, so clear the church choice when it changes. #}
-      <select id="denomination-select" name="denomination" onchange="document.getElementById('church-name-input').value=''; this.form.submit()">
-        <option value="">All denominations</option>
-        {% for d in denominations %}
-          <option value="{{ d }}" {% if selected_denomination == d %}selected{% endif %}>{{ d }}</option>
-        {% endfor %}
-      </select>
-    </div>
     <div class="filter-row">
       <label class="filter-label" for="language-select">Language</label>
       <select id="language-select" name="language" onchange="this.form.submit()">
@@ -80,7 +69,7 @@
     <div class="results-header-row">
       {% if has_location %}
         <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
-      {% elif selected_church_id or selected_church_name or selected_language or selected_when != 'any' or selected_denomination %}
+      {% elif selected_church_id or selected_church_name or selected_language or selected_when != 'any' %}
         <h2>{{ results|length }} matching church{{ '' if results|length == 1 else 'es' }}</h2>
       {% else %}
         <h2>All churches</h2>
@@ -100,10 +89,7 @@
           {% set destination_query = r.church.name ~ (", " ~ r.church.address if r.church.address else "") %}
           <section class="church-card">
             <div class="church-card-header">
-              <div class="church-title">
-                <h2>{{ r.church.name }}</h2>
-                <span class="denomination-tag">{{ r.church.denomination or 'Roman Catholic' }}</span>
-              </div>
+              <h2>{{ r.church.name }}</h2>
               {% if show_distance and r.distance_km is not none %}
                 <span class="distance-tag" title="{{ 'Driving distance' if r.distance_kind == 'drive' else 'Straight-line distance; the driving distance is longer' }}">&#128205;&#xFE0E; {{ "%.1f"|format(r.distance_km) }} km{% if r.distance_kind != 'drive' %} in a straight line{% endif %}</span>
               {% endif %}
@@ -112,7 +98,7 @@
               <a class="church-address" href="https://www.google.com/maps/dir/?api=1&destination={{ destination_query|urlencode }}" target="_blank" rel="noopener">{{ r.church.address }}</a>
             {% endif %}
             <div class="next-mass">
-              <span class="next-mass-label">Next {{ 'Mass' if (r.church.denomination or 'Roman Catholic') == 'Roman Catholic' else 'service' }}</span>
+              <span class="next-mass-label">Next Mass</span>
               <div class="next-mass-row">
                 <span class="next-mass-when">{{ r.next_label }}</span>
                 <span class="countdown" data-mass-at="{{ r.countdown_iso }}"></span>
@@ -152,19 +138,17 @@
         {% if has_location %}
           {% if not show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, denomination=selected_denomination or None, all=1) }}">Show all {{ total_count }}</a>
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, all=1) }}">Show all {{ total_count }}</a>
             </div>
           {% elif show_all and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, denomination=selected_denomination or None) }}">Show top 3</a>
+              <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None) }}">Show top 3</a>
             </div>
           {% endif %}
         {% endif %}
       {% else %}
         <p class="empty-state">
-          {% if selected_denomination and not all_churches %}
-            No {{ selected_denomination }} churches have been added yet.
-          {% elif selected_language or selected_when != 'any' or selected_church_id or selected_church_name %}
+          {% if selected_language or selected_when != 'any' or selected_church_id or selected_church_name %}
             No churches match your filters.
           {% else %}
             No churches have been added yet.
@@ -207,7 +191,6 @@
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
             {% if selected_church_name %}params.set("church_name", {{ selected_church_name|tojson }});{% endif %}
-            {% if selected_denomination %}params.set("denomination", {{ selected_denomination|tojson }});{% endif %}
             {% if show_all %}params.set("all", "1");{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },

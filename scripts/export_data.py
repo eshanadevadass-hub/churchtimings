@@ -47,7 +47,6 @@ def main():
                     "longitude": c.longitude,
                     "phone": c.phone,
                     "website": c.website,
-                    "denomination": c.denomination or "Roman Catholic",
                     "timings": [timing_to_dict(t) for t in sorted(c.timings, key=timing_sort_key)],
                 }
             )

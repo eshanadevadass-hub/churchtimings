@@ -261,23 +261,6 @@ button:hover,
   flex-wrap: wrap;
 }
 
-.church-title {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.denomination-tag {
-  background: #e3eff3;
-  color: var(--color-primary);
-  border-radius: 999px;
-  padding: 2px 10px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
 .church-card-header h2 {
   border-bottom: none;
   padding-bottom: 0;
@@ -604,54 +587,6 @@ button:hover,
   padding-bottom: 0;
   margin-bottom: 0;
   font-size: 1.1rem;
-}
-
-.denomination-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 16px;
-  margin-top: 8px;
-}
-
-.denomination-card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: var(--shadow);
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  min-width: 0;
-}
-
-.denomination-card h2 {
-  border-bottom: none;
-  padding-bottom: 0;
-  margin: 0;
-}
-
-.denomination-card.is-empty {
-  background: transparent;
-  box-shadow: none;
-}
-
-.denomination-count {
-  margin: 0;
-  color: var(--color-text-muted);
-}
-
-.denomination-soon {
-  color: var(--color-text-muted);
-  font-style: italic;
-}
-
-.denomination-card .button {
-  align-self: flex-start;
-}
-
-.denomination-all {
-  margin-top: 20px;
 }
 
 .area-hint {

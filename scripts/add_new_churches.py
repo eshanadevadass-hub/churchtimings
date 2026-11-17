@@ -1,16 +1,16 @@
-"""Add the Roman Catholic churches in the JSON backup that a database doesn't have yet.
+"""Add the churches in the JSON backup that a database doesn't have yet.
 
 Usage:
     python scripts/add_new_churches.py [input_path] [--apply]
 
 Unlike import_data.py --replace, this only ever INSERTS. It never deletes or edits
 anything that is already in the database. A church is "new" when no church with the
-same name exists. Anglican churches in the file are skipped.
+same name exists.
 
 It talks to the database named by DATABASE_URL (local SQLite if unset) through the
 tables as they actually exist there, and does not import the app. So it is safe to run
-against a database whose schema is older than the code, such as a live database that
-doesn't have the `denomination` column yet: it fills only the columns that exist, and
+against a database whose schema is older than the code, such as an older live database that
+is missing a newer column: it fills only the columns that exist, and
 never adds or changes any.
 
 Without --apply it is a dry run: it prints what it would add and changes nothing.
@@ -29,7 +29,7 @@ DEFAULT_PATH = ROOT / "data" / "churches.json"
 
 # Postgres enforces these lengths; SQLite does not, so check before writing.
 MAX_LEN = {
-    "church": {"name": 150, "address": 255, "phone": 50, "website": 255, "denomination": 60},
+    "church": {"name": 150, "address": 255, "phone": 50, "website": 255},
     "mass_timing": {"mass_type": 100, "language": 50, "notes": 255, "weeks": 20, "day_of_week": 20},
 }
 NEAR_DUPLICATE_METRES = 150
@@ -90,8 +90,6 @@ def main():
 
     to_add, skipped_dup, problems = [], [], []
     for entry in payload["churches"]:
-        if (entry.get("denomination") or "Roman Catholic") != "Roman Catholic":
-            continue
         if entry["name"] in existing_names:
             continue
         near = [
@@ -110,7 +108,6 @@ def main():
             "longitude": entry["longitude"],
             "phone": entry.get("phone"),
             "website": entry.get("website"),
-            "denomination": "Roman Catholic",
         }
         issues = too_long("church", church_row)
         for t in entry["timings"]:
@@ -119,15 +116,12 @@ def main():
             problems.append((entry["name"], issues))
         to_add.append(entry)
 
-    dropped_cols = [c for c in ("denomination",) if c not in church_t.c]
-    if dropped_cols:
-        print(f"Note: this database has no church column(s) {dropped_cols}; they are left out.")
     if "weeks" not in timing_t.c and any(
         t.get("weeks") for e in to_add for t in e["timings"]
     ):
         problems.append(("(all)", ["mass_timing.weeks column is missing, so monthly schedules would be lost"]))
 
-    print(f"New Roman Catholic churches to add: {len(to_add)} "
+    print(f"New churches to add: {len(to_add)} "
           f"({sum(len(e['timings']) for e in to_add)} timings)")
     for e in to_add:
         print(f"  + {e['name']}  ({len(e['timings'])} timings)")
@@ -159,8 +153,7 @@ def main():
                 "longitude": entry["longitude"],
                 "phone": entry.get("phone"),
                 "website": entry.get("website"),
-                "denomination": "Roman Catholic",
-            }.items() if k in church_t.c}
+                }.items() if k in church_t.c}
             church_id = conn.execute(insert(church_t).values(**row)).inserted_primary_key[0]
             for t in entry["timings"]:
                 trow = {

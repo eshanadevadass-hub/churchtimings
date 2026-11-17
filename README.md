@@ -66,14 +66,14 @@ There is no admin page. To change data:
 
 ### Adding new churches to a live database without wiping it
 
-`import_data.py --replace` replaces everything. To add only the Roman Catholic churches that a database doesn't have yet (matching by name, never deleting or editing anything), use:
+`import_data.py --replace` replaces everything. To add only the churches that a database doesn't have yet (matching by name, never deleting or editing anything), use:
 
 ```bash
 python scripts/add_new_churches.py          # dry run: lists what it would add
 python scripts/add_new_churches.py --apply  # adds them in one transaction
 ```
 
-Set `DATABASE_URL` first to target the live database. The script reads the table columns as they are, so it works on a database that doesn't have the newest columns (such as `denomination`) and doesn't alter its schema. It stops if a church is within 150 m of an existing one under another name, or if a value is too long for its column.
+Set `DATABASE_URL` first to target the live database. The script reads the table columns as they are, so it works on a database that doesn't have the newest columns and doesn't alter its schema. It stops if a church is within 150 m of an existing one under another name, or if a value is too long for its column.
 
 ## Deployment notes
 
