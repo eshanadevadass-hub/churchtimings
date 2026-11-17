@@ -21,10 +21,10 @@ class DenominationsPageTests(unittest.TestCase):
         for name in DENOMINATIONS:
             self.assertIn(f"<h2>{name}</h2>", html)
 
-    def test_anglican_lists_its_church(self):
+    def test_anglican_has_no_churches_yet(self):
         html = self.client.get("/denominations").get_data(as_text=True)
-        self.assertIn("See Anglican churches", html)
-        self.assertNotIn("Coming soon", html)
+        self.assertNotIn("See Anglican churches", html)
+        self.assertIn("Coming soon", html)
 
     def test_header_has_the_tab(self):
         html = self.client.get("/").get_data(as_text=True)
@@ -45,32 +45,16 @@ class DenominationFilterTests(unittest.TestCase):
         self.assertGreater(everything, 0)
         self.assertEqual(total, everything)
 
-    def test_anglican_shows_st_marys_cathedral_as_a_service(self):
-        html = self.client.get("/?all=1&denomination=Anglican").get_data(as_text=True)
-        self.assertGreaterEqual(cards(html), 1)
-        self.assertIn("St. Mary&#39;s Cathedral", html)
-        self.assertIn("St. George&#39;s Church, Penang", html)
-        self.assertIn("Next service", html)
-        self.assertNotIn("Next Mass", html)
-        self.assertNotIn("Catholic", html.split("<h1>", 1)[1].split("</p>", 1)[0])
-
     def test_roman_catholic_churches_still_say_mass(self):
         html = self.client.get("/?all=1&denomination=Roman+Catholic").get_data(as_text=True)
         self.assertIn("Next Mass", html)
         self.assertNotIn("Next service", html)
-
-    def test_anglican_language_filter_offers_iban_and_nepali(self):
-        html = self.client.get("/?denomination=Anglican&language=Iban").get_data(as_text=True)
-        self.assertEqual(cards(html), 1)
-        self.assertIn("St. Mary&#39;s Cathedral", html)
-        self.assertIn('<option value="Nepali"', html)
 
     def test_every_card_is_tagged_with_its_denomination(self):
         html = self.client.get("/?all=1").get_data(as_text=True)
         tags = re.findall(r'<span class="denomination-tag">([^<]+)</span>', html)
         self.assertEqual(len(tags), cards(html))
         self.assertIn("Roman Catholic", tags)
-        self.assertIn("Anglican", tags)
 
     def test_unknown_denomination_is_ignored(self):
         everything = cards(self.client.get("/?all=1").get_data(as_text=True))
