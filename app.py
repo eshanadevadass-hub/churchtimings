@@ -13,6 +13,8 @@ from scheduling import next_mass, now_local, format_relative
 
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban", "Nepali", "Urdu", "Cantonese", "Filipino", "Kadazan"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
+TOP_COUNT = 3  # churches shown once a location is known
+MORE_COUNT = 10  # churches shown after pressing "Show more"
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
@@ -125,7 +127,7 @@ def register_routes(app):
         place_query = request.args.get("q", "").strip()
         user_lat = request.args.get("ulat", type=float)
         user_lng = request.args.get("ulng", type=float)
-        show_all = request.args.get("all") == "1"
+        show_more = request.args.get("more") == "1"
         language = request.args.get("language", "").strip()
         when = request.args.get("when", "any").strip()
         if when not in WHEN_OPTIONS:
@@ -194,7 +196,7 @@ def register_routes(app):
         if has_location:
             results.sort(key=lambda r: r["order_km"])
         total_count = len(results)
-        limit = 3 if has_location and not show_all else None
+        limit = (MORE_COUNT if show_more else TOP_COUNT) if has_location else None
 
         # Swap the straight-line figure for the road distance when routing answers; any
         # failure keeps the straight line. Straight-line order picks the candidates, then
@@ -225,7 +227,7 @@ def register_routes(app):
             pos_lng=user_pos[1] if user_pos else None,
             user_lat=user_pos[0] if user_pos and place_query else None,
             user_lng=user_pos[1] if user_pos and place_query else None,
-            show_all=show_all,
+            show_more=show_more,
             total_count=total_count,
             lat=lat,
             lng=lng,

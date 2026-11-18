@@ -29,7 +29,7 @@
     {% if lng is not none %}<input type="hidden" name="lng" value="{{ lng }}">{% endif %}
     {% if place_query %}<input type="hidden" name="q" value="{{ place_query }}">{% endif %}
     {% if user_lat is not none %}<input type="hidden" name="ulat" value="{{ user_lat }}"><input type="hidden" name="ulng" value="{{ user_lng }}">{% endif %}
-    {% if show_all %}<input type="hidden" name="all" value="1">{% endif %}
+    {% if show_more %}<input type="hidden" name="more" value="1">{% endif %}
 
     <div class="filter-row">
       <label class="filter-label" for="language-select">Language</label>
@@ -136,11 +136,11 @@
           </section>
         {% endfor %}
         {% if has_location %}
-          {% if not show_all and total_count > 3 %}
+          {% if not show_more and total_count > 3 %}
             <div class="nearby-toggle">
-              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, all=1) }}">Show all {{ total_count }}</a>
+              <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, more=1) }}">Show more</a>
             </div>
-          {% elif show_all and total_count > 3 %}
+          {% elif show_more and total_count > 3 %}
             <div class="nearby-toggle">
               <a class="clear-link" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None) }}">Show top 3</a>
             </div>
@@ -191,7 +191,7 @@
             {% if selected_when and selected_when != 'any' %}params.set("when", {{ selected_when|tojson }});{% endif %}
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
             {% if selected_church_name %}params.set("church_name", {{ selected_church_name|tojson }});{% endif %}
-            {% if show_all %}params.set("all", "1");{% endif %}
+            {% if show_more %}params.set("more", "1");{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {
