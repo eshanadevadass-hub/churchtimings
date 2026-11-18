@@ -25,7 +25,7 @@
       "latitude": 1.5040625,
       "longitude": 110.3530625,
       "phone": "082-503665",
-      "website": null,
+      "website": "https://kuchingcatholic.org/?parish=blessed-sacrament-church-bdc",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -162,7 +162,7 @@
       "latitude": 3.1498505,
       "longitude": 101.6994264,
       "phone": null,
-      "website": null,
+      "website": "https://www.stjohnkl.com.my",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -262,7 +262,7 @@
       "latitude": 5.839938,
       "longitude": 118.11153,
       "phone": "089-212623",
-      "website": null,
+      "website": "https://www.dioceseofsandakan.org/category/st-marys-cathedral-sandakan/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -308,7 +308,7 @@
       "latitude": 5.3938909,
       "longitude": 100.3018366,
       "phone": null,
-      "website": null,
+      "website": "https://www.holyspiritcathedral.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -417,7 +417,7 @@
       "latitude": 1.4865289,
       "longitude": 103.7700137,
       "phone": null,
-      "website": null,
+      "website": "https://shcjb.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -787,7 +787,7 @@
       "latitude": 4.1104752,
       "longitude": 101.2909668,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/chapel-of-st-joseph-bidor",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -806,7 +806,7 @@
       "latitude": 1.6600317,
       "longitude": 103.600525,
       "phone": null,
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/christ-the-king-kulai",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -888,7 +888,7 @@
       "latitude": 5.6498274,
       "longitude": 100.4896795,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-christ-the-king-sungai-petani",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1152,7 +1152,7 @@
       "latitude": 3.2049238,
       "longitude": 101.6418724,
       "phone": null,
-      "website": null,
+      "website": "https://jesuscaritaschurch.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1225,7 +1225,7 @@
       "latitude": 3.1281543,
       "longitude": 101.6843195,
       "phone": null,
-      "website": null,
+      "website": "https://olfkl.com/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1325,7 +1325,7 @@
       "latitude": 6.1110589,
       "longitude": 102.2420879,
       "phone": null,
-      "website": null,
+      "website": "https://olfkb.blogspot.com/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1398,7 +1398,7 @@
       "latitude": 6.4409022,
       "longitude": 100.1853559,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-our-lady-of-fatima-kangar",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1417,7 +1417,7 @@
       "latitude": 5.1306021,
       "longitude": 100.4883092,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-our-lady-of-good-health/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1454,7 +1454,7 @@
       "latitude": 2.2783125,
       "longitude": 102.2410625,
       "phone": "06-3369113",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/olog-krubong",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1536,7 +1536,7 @@
       "latitude": 3.0132044,
       "longitude": 101.6172099,
       "phone": null,
-      "website": null,
+      "website": "https://parish.olgpuchong.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1627,7 +1627,7 @@
       "latitude": 4.6029063,
       "longitude": 101.0690105,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-our-lady-of-lourdes-silibin",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1754,7 +1754,7 @@
       "latitude": 3.0444953,
       "longitude": 101.4483983,
       "phone": null,
-      "website": null,
+      "website": "https://ollklang.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -1910,7 +1910,7 @@
       "latitude": 5.41423,
       "longitude": 100.32679,
       "phone": null,
-      "website": null,
+      "website": "https://cityppg.wordpress.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2056,7 +2056,7 @@
       "latitude": 4.6098994,
       "longitude": 101.1169572,
       "phone": null,
-      "website": null,
+      "website": "https://www.omphip.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2165,7 +2165,7 @@
       "latitude": 3.1085435,
       "longitude": 101.652434,
       "phone": null,
-      "website": null,
+      "website": "https://sfx.com.my",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2365,7 +2365,7 @@
       "latitude": 3.8134479,
       "longitude": 103.3274099,
       "phone": null,
-      "website": null,
+      "website": "https://www.stthomaskuantan.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2511,7 +2511,7 @@
       "latitude": 2.0529511,
       "longitude": 102.5720616,
       "phone": "06-9521034",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-andrew-muar",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2657,7 +2657,7 @@
       "latitude": 3.0092878,
       "longitude": 101.4026149,
       "phone": null,
-      "website": null,
+      "website": "https://stannepk.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2721,7 +2721,7 @@
       "latitude": 3.1437268,
       "longitude": 101.7035753,
       "phone": null,
-      "website": null,
+      "website": "https://www.stanthonykl.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2821,7 +2821,7 @@
       "latitude": 2.2506059,
       "longitude": 103.0441505,
       "phone": "07-9261994",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-anthony-chaah",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2895,7 +2895,7 @@
       "latitude": 4.0271545,
       "longitude": 101.0231246,
       "phone": null,
-      "website": null,
+      "website": "https://churchofstanthony.wixsite.com/sacti",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -2995,7 +2995,7 @@
       "latitude": 1.7336743,
       "longitude": 103.9006975,
       "phone": "07-8828358",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-elizabeth-kota-tinggi",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3086,7 +3086,7 @@
       "latitude": 4.2108776,
       "longitude": 100.6979445,
       "phone": null,
-      "website": null,
+      "website": "https://www.sfdssitiawan.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3141,7 +3141,7 @@
       "latitude": 2.19525,
       "longitude": 102.25063889,
       "phone": "06-2824770",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-francis-xavier",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3250,7 +3250,7 @@
       "latitude": 5.4221449,
       "longitude": 100.3324042,
       "phone": null,
-      "website": null,
+      "website": "https://cityppg.wordpress.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3287,7 +3287,7 @@
       "latitude": 3.0794485,
       "longitude": 101.7514066,
       "phone": null,
-      "website": null,
+      "website": "https://www.sfa.org.my/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3396,7 +3396,7 @@
       "latitude": 1.8415221,
       "longitude": 102.9346473,
       "phone": "07-4341828",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-henry-batu-pahat",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3478,7 +3478,7 @@
       "latitude": 3.1128264,
       "longitude": 101.5978354,
       "phone": null,
-      "website": null,
+      "website": "https://www.stignatiuspj.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3623,7 +3623,7 @@
       "latitude": 5.4053792,
       "longitude": 100.3196976,
       "phone": null,
-      "website": null,
+      "website": "https://cityppg.wordpress.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3651,7 +3651,7 @@
       "latitude": 4.819033,
       "longitude": 101.071755,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-st-john-the-baptist-sungai-siput",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3670,7 +3670,7 @@
       "latitude": 5.02347,
       "longitude": 100.52664,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-st-joseph-bagan-serai",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3707,7 +3707,7 @@
       "latitude": 4.4812021,
       "longitude": 101.0358017,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-st-joseph-batu-gajah",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3735,7 +3735,7 @@
       "latitude": 1.5224215,
       "longitude": 103.8221943,
       "phone": "07-3863061",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-joseph-plentong",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3781,7 +3781,7 @@
       "latitude": 3.1862392,
       "longitude": 101.6913679,
       "phone": null,
-      "website": null,
+      "website": "https://www.stjosephsentul.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3872,7 +3872,7 @@
       "latitude": 3.3232865,
       "longitude": 101.5779819,
       "phone": null,
-      "website": null,
+      "website": "https://stjuderawang.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -3954,7 +3954,7 @@
       "latitude": 4.8456828,
       "longitude": 100.7361111,
       "phone": null,
-      "website": null,
+      "website": "http://www.taipingcatholic.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4018,7 +4018,7 @@
       "latitude": 2.0380992,
       "longitude": 103.3168368,
       "phone": "07-7712053",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-louis-kluang",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4118,7 +4118,7 @@
       "latitude": 2.2689375,
       "longitude": 102.1668125,
       "phone": "06-3512717",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-mary-ayer-salak",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4200,7 +4200,7 @@
       "latitude": 2.2693746,
       "longitude": 102.533645,
       "phone": "06-9783639",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-matthew-tangkak",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4237,7 +4237,7 @@
       "latitude": 6.1176462,
       "longitude": 100.3748208,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-st-michael-alor-setar",
       "timings": [
         {
           "day_of_week": "Friday",
@@ -4283,7 +4283,7 @@
       "latitude": 4.7720713,
       "longitude": 100.9408776,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-st-patrick-kuala-kangsar",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4385,7 +4385,7 @@
       "latitude": 2.2023347,
       "longitude": 102.2532426,
       "phone": "06-2822950",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-peter-melaka",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4413,7 +4413,7 @@
       "latitude": 2.4303175,
       "longitude": 103.8393733,
       "phone": null,
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-peter-mersing",
       "timings": [
         {
           "day_of_week": "Saturday",
@@ -4432,7 +4432,7 @@
       "latitude": 2.5150584,
       "longitude": 102.8119053,
       "phone": null,
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-philip-segamat",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4505,7 +4505,7 @@
       "latitude": 2.3868877,
       "longitude": 103.0199613,
       "phone": "07-9251025",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-simon-labis",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4533,7 +4533,7 @@
       "latitude": 5.9819229,
       "longitude": 116.1013079,
       "phone": "088-212713",
-      "website": null,
+      "website": "https://www.catholicadkk.org/likas/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4615,7 +4615,7 @@
       "latitude": 2.2067266,
       "longitude": 102.2421022,
       "phone": "06-2815485 / 06-2830346",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-theresa-melaka",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4697,7 +4697,7 @@
       "latitude": 1.4761043,
       "longitude": 103.8958847,
       "phone": "07-2512836",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/st-theresa-masai",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4780,7 +4780,7 @@
       "latitude": 3.0436429,
       "longitude": 101.5620402,
       "phone": null,
-      "website": null,
+      "website": "https://stm.com.my/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -4880,7 +4880,7 @@
       "latitude": 5.9238375,
       "longitude": 116.0585403,
       "phone": "088-215193",
-      "website": null,
+      "website": "https://www.catholicadkk.org/kepayan/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5054,7 +5054,7 @@
       "latitude": 5.420483,
       "longitude": 100.3378121,
       "phone": null,
-      "website": null,
+      "website": "https://cityppg.wordpress.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5127,7 +5127,7 @@
       "latitude": 3.0940766,
       "longitude": 101.6446775,
       "phone": null,
-      "website": null,
+      "website": "https://assumptionpj.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5209,7 +5209,7 @@
       "latitude": 3.0950601,
       "longitude": 101.5655279,
       "phone": null,
-      "website": null,
+      "website": "https://divinemercy.my/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5400,7 +5400,7 @@
       "latitude": 2.9884795,
       "longitude": 101.7905784,
       "phone": null,
-      "website": null,
+      "website": "http://www.hfckajang.org.my/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5536,7 +5536,7 @@
       "latitude": 1.5982823,
       "longitude": 103.8202564,
       "phone": "07-8631485",
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/holy-family-ulu-tiram",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5627,7 +5627,7 @@
       "latitude": 5.3527694,
       "longitude": 100.2373939,
       "phone": null,
-      "website": null,
+      "website": "http://www.hnjpenang1854.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5691,7 +5691,7 @@
       "latitude": 5.29458,
       "longitude": 100.47979,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-the-holy-name-of-mary",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -5773,7 +5773,7 @@
       "latitude": 5.8995625,
       "longitude": 116.0776875,
       "phone": "088-761495",
-      "website": null,
+      "website": "https://www.catholicadkk.org/terawi/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6000,7 +6000,7 @@
       "latitude": 3.1365916,
       "longitude": 101.6930745,
       "phone": null,
-      "website": null,
+      "website": "https://hrckl.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6146,7 +6146,7 @@
       "latitude": 1.4651299,
       "longitude": 103.758876,
       "phone": null,
-      "website": null,
+      "website": "https://mjdiocese.my/parishes/immaculate-conception-jb",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6255,7 +6255,7 @@
       "latitude": 5.4331511,
       "longitude": 100.3092855,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-the-immaculate-conception",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6374,7 +6374,7 @@
       "latitude": 3.6794939,
       "longitude": 101.5225815,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-the-most-holy-redeemer-tanjung-malim",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6429,7 +6429,7 @@
       "latitude": 5.3976041,
       "longitude": 100.3718125,
       "phone": null,
-      "website": null,
+      "website": "http://nbvmscic.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6539,7 +6539,7 @@
       "latitude": 3.1298721,
       "longitude": 101.7244714,
       "phone": null,
-      "website": null,
+      "website": "https://sacredheartkl.org",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6630,7 +6630,7 @@
       "latitude": 5.3688342,
       "longitude": 100.5531279,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-sacred-heart-of-jesus-kulim",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6749,7 +6749,7 @@
       "latitude": 4.3077233,
       "longitude": 101.1540136,
       "phone": null,
-      "website": null,
+      "website": "https://cshkampar.com",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6831,7 +6831,7 @@
       "latitude": 2.7254861,
       "longitude": 101.940977,
       "phone": null,
-      "website": null,
+      "website": "https://visitationseremban.org/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -6922,7 +6922,7 @@
       "latitude": 5.404691,
       "longitude": 100.2820779,
       "phone": null,
-      "website": null,
+      "website": "https://pgdiocese.org/parish/church-of-the-risen-christ",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -7004,7 +7004,7 @@
       "latitude": 5.965,
       "longitude": 116.072,
       "phone": "088-224741",
-      "website": null,
+      "website": "https://www.catholicadkk.org/kota-kinabalu/",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -7095,7 +7095,7 @@
       "latitude": 2.2868125,
       "longitude": 111.8321875,
       "phone": "084-313898",
-      "website": null,
+      "website": "https://catholic.my/shc",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -7312,7 +7312,7 @@
       "latitude": 1.4235625,
       "longitude": 110.3259375,
       "phone": "082-611757",
-      "website": null,
+      "website": "https://kuchingcatholic.org/?parish=st-anns-church-kota-padawan",
       "timings": [
         {
           "day_of_week": "Sunday",
@@ -7812,7 +7812,7 @@
       "latitude": 5.9559301,
       "longitude": 116.0518615,
       "phone": "088-254321",
-      "website": null,
+      "website": "https://www.catholicadkk.org/tanjung-aru/",
       "timings": [
         {
           "day_of_week": "Sunday",
