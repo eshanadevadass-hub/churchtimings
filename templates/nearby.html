@@ -50,6 +50,17 @@
         {% endfor %}
       </select>
     </div>
+    {% if has_location %}
+    <div class="filter-row">
+      <label class="filter-label" for="radius-select">Distance</label>
+      <select id="radius-select" name="radius" onchange="this.form.submit()">
+        <option value="">Closest 3</option>
+        {% for km in radius_options %}
+          <option value="{{ km }}" {% if selected_radius == km %}selected{% endif %}>Within {{ km }} km</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
     <div class="filter-row">
       <label class="filter-label" for="church-name-input">Church</label>
       {# Type to search by name or town, or pick from the list. The list is our own (not the browser's
@@ -67,7 +78,9 @@
   </form>
 
     <div class="results-header-row">
-      {% if has_location %}
+      {% if selected_radius %}
+        <h2>{{ results|length }} church{{ '' if results|length == 1 else 'es' }} within {{ selected_radius }} km</h2>
+      {% elif has_location %}
         <h2>{{ results|length }} closest church{{ '' if results|length == 1 else 'es' }}</h2>
       {% elif selected_church_id or selected_church_name or selected_language or selected_when != 'any' %}
         <h2>{{ results|length }} matching church{{ '' if results|length == 1 else 'es' }}</h2>
@@ -138,7 +151,7 @@
             </div>
           </section>
         {% endfor %}
-        {% if has_location %}
+        {% if has_location and not selected_radius %}
           {% if not show_more and total_count > 3 %}
             <div class="nearby-toggle">
               <a class="button-outline" href="{{ url_for('nearby', lat=lat, lng=lng, ulat=user_lat, ulng=user_lng, q=place_query or None, language=selected_language or None, when=selected_when, church_id=selected_church_id or None, church_name=selected_church_name or None, more=1) }}">Show more</a>
@@ -151,7 +164,10 @@
         {% endif %}
       {% else %}
         <p class="empty-state">
-          {% if selected_language or selected_when != 'any' or selected_church_id or selected_church_name %}
+          {% if selected_radius %}
+            No churches within {{ selected_radius }} km{% if selected_language or selected_when != 'any' or selected_church_id or selected_church_name %} that match your filters{% endif %}.
+            {% if selected_radius < radius_options[-1] %}Try a bigger distance.{% endif %}
+          {% elif selected_language or selected_when != 'any' or selected_church_id or selected_church_name %}
             No churches match your filters.
           {% else %}
             No churches have been added yet.
@@ -195,6 +211,7 @@
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
             {% if selected_church_name %}params.set("church_name", {{ selected_church_name|tojson }});{% endif %}
             {% if show_more %}params.set("more", "1");{% endif %}
+            {% if selected_radius %}params.set("radius", "{{ selected_radius }}");{% endif %}
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {

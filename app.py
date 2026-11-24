@@ -8,13 +8,14 @@ from sqlalchemy import inspect, text
 from geo import haversine_km
 from geocoding import GeocodeUnavailable, geocode
 from models import db, Church, DAYS_OF_WEEK
-from routing import driving_distances_km
+from routing import MAX_DESTINATIONS, driving_distances_km
 from scheduling import next_mass, now_local, format_relative
 
 LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban", "Nepali", "Urdu", "Cantonese", "Filipino", "Kadazan"]
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 TOP_COUNT = 3  # churches shown once a location is known
 MORE_COUNT = 10  # churches shown after pressing "Show more"
+RADIUS_OPTIONS = (2, 5, 10)  # km choices in the Distance list; 10 km is the largest
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
@@ -125,6 +126,32 @@ def create_app():
     return app
 
 
+def churches_within_radius(results, centre, radius_km, from_user):
+    """Keep the churches within radius_km by road from centre, nearest first.
+
+    results must be sorted by straight-line distance (order_km). A road is never shorter than
+    the straight line, so churches beyond the radius in a straight line can be dropped before
+    asking the routing server. If routing is down, the straight-line distance decides.
+    from_user is True when centre is the user's own position, so the road distance can also be
+    shown on each card.
+    """
+    candidates = [r for r in results if r["order_km"] <= radius_km][:MAX_DESTINATIONS]
+    road_km = None
+    if candidates:
+        road_km = driving_distances_km(centre, [(r["church"].latitude, r["church"].longitude) for r in candidates])
+    kept = []
+    for i, r in enumerate(candidates):
+        km = road_km[i] if road_km else None
+        if km is not None and from_user:
+            r["distance_km"], r["distance_kind"] = km, "drive"
+        reach = km if km is not None else r["order_km"]
+        if reach <= radius_km:
+            r["reach_km"] = reach
+            kept.append(r)
+    kept.sort(key=lambda r: r["reach_km"])
+    return kept
+
+
 def register_routes(app):
     @app.route("/")
     def nearby():
@@ -134,6 +161,9 @@ def register_routes(app):
         user_lat = request.args.get("ulat", type=float)
         user_lng = request.args.get("ulng", type=float)
         show_more = request.args.get("more") == "1"
+        radius = request.args.get("radius", type=int)
+        if radius not in RADIUS_OPTIONS:
+            radius = None
         language = request.args.get("language", "").strip()
         when = request.args.get("when", "any").strip()
         if when not in WHEN_OPTIONS:
@@ -203,12 +233,26 @@ def register_routes(app):
             results.sort(key=lambda r: r["order_km"])
         total_count = len(results)
         limit = (MORE_COUNT if show_more else TOP_COUNT) if has_location else None
+        if radius and has_location:
+            show_more = False
+            results = churches_within_radius(results, (lat, lng), radius, from_user=not place_query)
+            total_count = len(results)
+            limit = None
 
         # Swap the straight-line figure for the road distance when routing answers; any
         # failure keeps the straight line. Straight-line order picks the candidates, then
         # (when measuring from the user, not an area) road distance decides the final order,
         # so a church across a river or highway doesn't beat one that is quicker to reach.
-        if user_pos and results:
+        if radius and has_location:
+            # Already measured by road from the search point; an area search still shows each
+            # church's distance from the user, who is somewhere else.
+            if place_query and user_pos and results:
+                road_km = driving_distances_km(user_pos, [(r["church"].latitude, r["church"].longitude) for r in results])
+                if road_km:
+                    for r, km in zip(results, road_km):
+                        if km is not None:
+                            r["distance_km"], r["distance_kind"] = km, "drive"
+        elif user_pos and results:
             if limit is None:
                 pool = results
             else:
@@ -234,6 +278,8 @@ def register_routes(app):
             user_lat=user_pos[0] if user_pos and place_query else None,
             user_lng=user_pos[1] if user_pos and place_query else None,
             show_more=show_more,
+            radius_options=RADIUS_OPTIONS,
+            selected_radius=radius if has_location else None,
             total_count=total_count,
             lat=lat,
             lng=lng,
