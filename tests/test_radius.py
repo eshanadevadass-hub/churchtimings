@@ -43,7 +43,19 @@ class RadiusTests(unittest.TestCase):
         for km in RADIUS_OPTIONS:
             self.assertIn(f"Within {km} km", html)
         self.assertIn("Closest 3", html)
-        self.assertNotIn('id="radius-select"', self.get())
+        self.assertIn("var hasLocation = true;", html)
+
+    def test_home_page_has_the_distance_list_too_and_asks_for_location_when_used(self):
+        html = self.get()
+        self.assertIn('id="radius-select"', html)
+        self.assertIn("Any distance", html)
+        self.assertNotIn("Closest 3", html)
+        for km in RADIUS_OPTIONS:
+            self.assertIn(f"Within {km} km", html)
+        # With no location yet, picking a distance runs the same location request as the button.
+        self.assertIn("var hasLocation = false;", html)
+        self.assertIn("locate(radiusSelect.value", html)
+        self.assertGreater(cards(html), 10)  # still lists every church until a distance is chosen
 
     def test_without_a_radius_it_is_still_the_closest_three(self):
         html = self.get(**KL_PARAMS)
@@ -109,9 +121,14 @@ class RadiusTests(unittest.TestCase):
         self.assertIn("within 5 km", html)
         self.assertGreater(cards(html), 0)
 
-    def test_location_button_keeps_the_chosen_radius(self):
-        self.assertIn('params.set("radius", "5")', self.get(radius="5", **KL_PARAMS))
-        self.assertNotIn('params.set("radius"', self.get(**KL_PARAMS))
+    def test_location_button_passes_on_the_chosen_distance(self):
+        for html in (self.get(), self.get(radius="5", **KL_PARAMS)):
+            self.assertIn('locate(document.getElementById("radius-select").value)', html)
+            self.assertIn('if (radius) params.set("radius", radius);', html)
+
+    def test_the_selected_distance_is_marked_on_the_list(self):
+        self.assertIn('<option value="5" selected>', self.get(radius="5", **KL_PARAMS))
+        self.assertNotIn("selected>Within", self.get(**KL_PARAMS))
 
 
 if __name__ == "__main__":

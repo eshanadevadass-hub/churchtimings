@@ -50,17 +50,17 @@
         {% endfor %}
       </select>
     </div>
-    {% if has_location %}
+    {# Shown on the home page too: with no location yet, choosing a distance asks the browser for
+       the user's location first (see the script below), then lists the churches within it. #}
     <div class="filter-row">
       <label class="filter-label" for="radius-select">Distance</label>
-      <select id="radius-select" name="radius" onchange="this.form.submit()">
-        <option value="">Closest 3</option>
+      <select id="radius-select" name="radius">
+        <option value="">{{ 'Closest 3' if has_location else 'Any distance' }}</option>
         {% for km in radius_options %}
           <option value="{{ km }}" {% if selected_radius == km %}selected{% endif %}>Within {{ km }} km</option>
         {% endfor %}
       </select>
     </div>
-    {% endif %}
     <div class="filter-row">
       <label class="filter-label" for="church-name-input">Church</label>
       {# Type to search by name or town, or pick from the list. The list is our own (not the browser's
@@ -195,9 +195,10 @@
 
       // Runs only when "Use my location" is pressed, so opening the home page lists every church
       // and only pressing the button narrows it to the closest few.
-      function locate() {
+      function locate(radius, onFail) {
         if (!("geolocation" in navigator)) {
           showStatus("Your browser doesn't support location.");
+          if (onFail) onFail();
           return;
         }
         showStatus("Getting your location...");
@@ -211,16 +212,32 @@
             {% if selected_church_id %}params.set("church_id", {{ selected_church_id|tojson }});{% endif %}
             {% if selected_church_name %}params.set("church_name", {{ selected_church_name|tojson }});{% endif %}
             {% if show_more %}params.set("more", "1");{% endif %}
-            {% if selected_radius %}params.set("radius", "{{ selected_radius }}");{% endif %}
+            if (radius) params.set("radius", radius);
             window.location.href = "{{ url_for('nearby') }}?" + params.toString();
           },
           function () {
             showStatus("Couldn't get your location. Please allow location access and try again.");
+            if (onFail) onFail();
           }
         );
       }
 
-      btn.addEventListener("click", locate);
+      btn.addEventListener("click", function () {
+        locate(document.getElementById("radius-select").value);
+      });
+
+      // Distance list. With a location already known, just search again. Without one (the home
+      // page), choosing a distance asks for the user's location first; if they refuse, the list
+      // goes back to "Any distance".
+      var radiusSelect = document.getElementById("radius-select");
+      var hasLocation = {{ 'true' if has_location else 'false' }};
+      radiusSelect.addEventListener("change", function () {
+        if (hasLocation) {
+          radiusSelect.form.submit();
+        } else if (radiusSelect.value) {
+          locate(radiusSelect.value, function () { radiusSelect.value = ""; });
+        }
+      });
 
       // Live countdown
       function updateCountdowns() {
