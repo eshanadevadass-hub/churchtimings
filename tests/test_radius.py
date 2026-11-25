@@ -34,6 +34,7 @@ class RadiusTests(unittest.TestCase):
         return self.client.get("/", query_string=params).get_data(as_text=True)
 
     def test_options_top_out_at_ten_km(self):
+        self.assertEqual(list(RADIUS_OPTIONS), list(range(1, 11)))
         self.assertEqual(max(RADIUS_OPTIONS), 10)
 
     def test_distance_list_appears_once_a_location_is_known(self):

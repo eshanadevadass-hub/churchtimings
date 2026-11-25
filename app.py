@@ -15,7 +15,7 @@ LANGUAGES = ["English", "Tamil", "Mandarin", "Bahasa Malaysia", "Burmese", "Iban
 WHEN_OPTIONS = ["today", "any"] + DAYS_OF_WEEK
 TOP_COUNT = 3  # churches shown once a location is known
 MORE_COUNT = 10  # churches shown after pressing "Show more"
-RADIUS_OPTIONS = (2, 5, 10)  # km choices in the Distance list; 10 km is the largest
+RADIUS_OPTIONS = tuple(range(1, 11))  # 1 to 10 km in the Distance list; 10 km is the largest
 ROAD_CANDIDATES = 10  # nearest-by-straight-line churches considered when ranking by road distance
 
 AREA_PATTERN = re.compile(r"\b\d{5}\s+([A-Za-z][A-Za-z .]*?)(?:,|$)")
