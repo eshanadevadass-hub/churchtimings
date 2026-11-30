@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Church Finder</title>
+  <meta name="description" content="See the closest Catholic churches in Malaysia and when their next Mass starts.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="./">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="38" height="38" aria-hidden="true">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="currentColor"/>
+          <rect x="11.1" y="5.5" width="1.8" height="7" rx="0.4" fill="#fff"/>
+          <rect x="8.5" y="8.1" width="7" height="1.8" rx="0.4" fill="#fff"/>
+        </svg>
+        Church Finder
+      </a>
+    </div>
+  </header>
+
+  <main class="container" id="app">
+    <h1>Find churches near me</h1>
+    <p class="subtitle">See the closest Catholic churches and when their next Mass starts.</p>
+    <p class="empty-state" id="loading">Loading churches&hellip;</p>
+    <noscript><p class="flash flash-error">Church Finder needs JavaScript. Please turn it on in your browser settings.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Church Finder &middot; Kuala Lumpur</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

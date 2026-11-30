@@ -69,3 +69,27 @@ There is no admin page. To change data:
 - Render deploys the `main` branch automatically. Do day-to-day work on `dev`.
 - The environment variables `ADMIN_PASSWORD`, `SECRET_KEY` and `CHURCH_NAME` are no longer used and can be removed from Render. `DATABASE_URL` is still required.
 - Render's free Postgres database expires 30 days after it is created. Before that happens, create a new database, point `DATABASE_URL` at it, and run `python scripts/import_data.py` against it.
+
+## Static version for GitHub Pages (in progress)
+
+`site/` holds a version of Church Finder that needs no server or database: the browser loads
+`churches.json` and does the searching itself (next Mass, filters, Show more, Distance, area search).
+Driving distances come straight from the public OSRM server and place search from OpenStreetMap
+Nominatim, both called from the visitor's browser. Page links work the same as the Flask app's
+(`?lat=&lng=`, `?q=`, `&language=`, `&when=`, `&church_name=`, `&more=1`, `&radius=`).
+
+Build and preview locally:
+
+```
+venv\Scripts\python.exe scripts\build_site.py
+venv\Scripts\python.exe -m http.server 8000 --directory _site
+```
+
+Then open http://localhost:8000. The build copies `site/`, `static/style.css` and `data/churches.json`
+into `_site/` (not committed). On GitHub Pages, editing `data/churches.json` and pushing is all it
+takes to update the site; there are no database scripts to run.
+
+Publishing: `.github/workflows/pages.yml` builds and publishes on every push to `main`, once
+GitHub Pages is switched on (Settings -> Pages -> Source: GitHub Actions). Optional repository
+variables: `SCHEDULES_UPDATED_LABEL` and `FEEDBACK_EMAIL`. `tests/test_static_site.py` checks that the
+static site's settings (languages, distances, result counts) still match the Flask app's.
