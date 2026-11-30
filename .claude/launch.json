@@ -4,8 +4,22 @@
     {
       "name": "church-app",
       "runtimeExecutable": "venv/Scripts/python.exe",
-      "runtimeArgs": ["app.py"],
+      "runtimeArgs": [
+        "app.py"
+      ],
       "port": 5000
+    },
+    {
+      "name": "church-static",
+      "runtimeExecutable": "venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8000",
+        "--directory",
+        "_site"
+      ],
+      "port": 8000
     }
   ]
 }
